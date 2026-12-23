@@ -65,6 +65,10 @@ This project utilizes `ethers.js` for interacting with the Ethereum blockchain. 
 
 This project is open-source. Please refer to the license file for details.
 
+Copyright (C) 2026 Barış Parlan. The code is licensed under the [GNU Affero General Public License v3.0](LICENSE). You can use, study, change and share it, also commercially. If you share a changed version, or let people use one over a network, you must offer them its source code under the same license.
+
+Packages in `node_modules` keep their own licenses. Contributions are welcome and are accepted under the same license.
+
 ## Disclaimer
 
 This software is provided "as is" without warranty. Always ensure proper security measures when dealing with cryptocurrencies.
