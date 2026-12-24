@@ -1,0 +1,259 @@
+{
+  "title": "BariaDAO | Decentralised Collective Intelligence",
+  "description": "BariaDAO is the governance layer of the ParlanTech ecosystem. See the BariaSAFE treasury live on Base. Agents execute. Humans decide.",
+  "skip": "Skip to content",
+  "slogan": "Decentralised Collective Intelligence",
+  "motto": [
+    "Local for autonomy.",
+    "Decentralised for coordination.",
+    "Cloud for leverage."
+  ],
+  "banner": [
+    "Collective",
+    "Intelligence"
+  ],
+  "support": {
+    "title": "Sign for Baria",
+    "body": "Add your wallet’s signature to show support. It is free: no gas and no transaction. Your address and signature become public and may be impossible to remove.",
+    "textLabel": "What you sign",
+    "walletNote": "Your wallet asks for an “Attest” signature and may show this text in encoded form.",
+    "button": "Connect wallet & sign",
+    "missing": "No wallet found here. On a phone, open this page in your wallet app’s browser.",
+    "waiting": "Check your wallet…",
+    "saving": "Saving your signature…",
+    "done": "Thank you. Your signature is public.",
+    "already": "This wallet has already signed. Thank you.",
+    "rejected": "Cancelled. Nothing was signed.",
+    "unsupported": "This type of smart wallet is not supported yet. Please try a regular wallet.",
+    "failed": "Something went wrong. Your signature was not saved.",
+    "list": "Supporters",
+    "none": "No signatures yet. Be the first.",
+    "count": "{n} signed",
+    "listFailed": "The list is unavailable right now.",
+    "view": "See all on EAS"
+  },
+  "about": {
+    "title": "Agents execute. Humans decide.",
+    "body": "BariaDAO is the governance layer of the ParlanTech ecosystem. We explore how people and AI agents can look after shared resources and a common treasury together. Technology should increase human agency, not dependence."
+  },
+  "safe": {
+    "title": "BariaSAFE",
+    "body": "Our shared treasury is a multi-signature Safe. On Base, where most of it is held, several signers must approve each transaction. Every transaction is public on-chain.",
+    "address": "Treasury address",
+    "approvals": "Approvals needed on Base",
+    "of": "{n} of {total}",
+    "executed": "Executed on Base",
+    "holdings": "Holdings",
+    "holdingsNote": "Base and Ethereum, highest value first. Assets under $1 are counted but not listed. ≈ is an estimate based on the underlying asset. Assets with no price are not in the total. Prices: DefiLlama.",
+    "signers": "Signers",
+    "recent": "Recent transactions",
+    "cancelled": "Cancelled transaction",
+    "generic": "Safe transaction",
+    "loading": "Loading live data…",
+    "updated": "Read live at {time}",
+    "failed": "Live data is unavailable right now. You can still check the Safe on the explorer.",
+    "explorer": "View on BaseScan",
+    "history": "Full history",
+    "total": "Total vault value",
+    "chart": "Vault value over time",
+    "chartNote": "Weekly value in US dollars at the prices of each date, rebuilt from public transfers. Money moved in or out also changes the line. Assets with no price are left out.",
+    "table": "Show as a table",
+    "date": "Date",
+    "asset": "Asset",
+    "amount": "Amount",
+    "value": "Value",
+    "noPrice": "no price",
+    "pricesFailed": "Prices are unavailable right now, so values are not shown.",
+    "snapshot": "Vault value as of {date}."
+  },
+  "protocols": {
+    "title": "Protocols we use",
+    "body": "Networks and protocols the treasury runs on, trades through or holds. Listing them does not imply a partnership."
+  },
+  "calculator": {
+    "title": "Own the Rails: Crypto Infrastructure Calculator | BariaDAO",
+    "description": "See what tokens of on-chain infrastructure projects such as Chainlink, Uniswap and Aave could be worth, what the projects earn today, and what must go right.",
+    "h1": "Own the Rails",
+    "subtitle": "A calculator for crypto infrastructure",
+    "intro": "The rails are the systems finance runs on. If more of finance moves to blockchains, the projects that carry it could grow with it. Test that idea here: choose projects, an amount and a future. Holding a token is not the same as owning a company.",
+    "back": "Back to BariaDAO",
+    "form": "Your test",
+    "start": "Start with ($)",
+    "monthly": "Add every month ($)",
+    "years": "Years",
+    "projects": "Projects, in equal parts",
+    "case": "Choose a future",
+    "cases": {
+      "repeat": {
+        "name": "The past repeats",
+        "text": "Each token keeps changing in price as it did over the last five years. Where there is no five-year price, the average of the others is used."
+      },
+      "slow": {
+        "name": "Slow growth",
+        "text": "On-chain finance grows 10% a year. Half of that reaches the tokens."
+      },
+      "strong": {
+        "name": "Strong growth",
+        "text": "On-chain finance grows 40% a year. Three quarters of that reaches the tokens."
+      },
+      "bank": {
+        "name": "Bank targets",
+        "text": "Every token reaches the price Standard Chartered has forecast for the end of 2030, then stays there."
+      }
+    },
+    "result": "Result after {years} years",
+    "paid": "You put in",
+    "real": "In today’s money, after 3% inflation a year",
+    "monthlyIncome": "At 4% a year, this would pay {amount} a month in today’s money.",
+    "chart": "Value over time",
+    "chartNote": "A smooth line is a simplification. These tokens have often lost more than 80% on the way.",
+    "needTitle": "What would have to be true",
+    "needBody": "The price alone hides the hard part. For each project: its value at the end, and the yearly income it would need to be valued like today.",
+    "project": "Project",
+    "multiple": "Price",
+    "value": "Total value",
+    "income": "Income needed",
+    "now": "now {amount}",
+    "noIncome": "no income",
+    "none": "Choose at least one project.",
+    "howTitle": "How it is calculated",
+    "how": [
+      "Sector growth: how fast on-chain finance grows. The yearly rate halves every five years, because fast growth does not last.",
+      "Share that reaches the token: a project can succeed while its token does not.",
+      "New tokens: supply grows at last year’s pace until its maximum. This lowers the value of each token.",
+      "Staking: rewards are added to your tokens where a project pays them. The rates can change.",
+      "Inflation: money loses value over time. The second result removes 3% a year, so you can compare it with prices today.",
+      "Not included: taxes, fees, hacks and mistakes with your own keys."
+    ],
+    "pastTitle": "What the last five years showed",
+    "pastBody": "Five years ago, {then} was held in on-chain finance. Today it is {now}. Useful projects grew, but most of these tokens lost value. The idea may still turn out right, but the past does not prove it.",
+    "pastHead": [
+      "Token",
+      "5 years ago",
+      "Today",
+      "Change"
+    ],
+    "noPrice": "not traded",
+    "factsTitle": "The projects",
+    "factsBody": "What each one does, what it earns and how that reaches the token. Income is for the last 12 months.",
+    "labels": {
+      "role": "Works like",
+      "route": "How value reaches the token",
+      "revenue": "Project income",
+      "holders": "Used to buy, burn or pay tokens",
+      "cap": "Market value",
+      "ratio": "Market value ÷ income",
+      "supply": "New tokens in the last year",
+      "stake": "Staking reward",
+      "target": "Bank forecast for 2030",
+      "visit": "Website",
+      "times": "{n} times",
+      "none": "none",
+      "year": "{n} a year"
+    },
+    "info": {
+      "bitcoin": {
+        "role": "Digital gold",
+        "route": "It has no income. Its value rests on limited supply and on people wanting to hold it.",
+        "risk": "Demand can fall, and nothing is paid while you wait."
+      },
+      "ethereum": {
+        "role": "A settlement network",
+        "route": "Users pay fees in ETH and part of them is destroyed. Stakers earn rewards.",
+        "risk": "Cheaper networks built on top now pay it very little."
+      },
+      "chainlink": {
+        "role": "A data provider for markets",
+        "route": "Income is used to buy LINK for a reserve. Stakers earn a separate reward, but places are limited.",
+        "risk": "Many new tokens still enter the market."
+      },
+      "uniswap": {
+        "role": "An exchange",
+        "route": "Part of the trading fees is used to destroy UNI.",
+        "risk": "Traders can move to a cheaper exchange quickly."
+      },
+      "aave": {
+        "role": "A bank for loans",
+        "route": "Income goes to a shared treasury, which can buy AAVE. The data shows no purchases since May 2026.",
+        "risk": "Bad loans or an attack can cause losses."
+      },
+      "morpho": {
+        "role": "Lending infrastructure",
+        "route": "Nothing reaches the token today. Holders could vote to switch on a fee.",
+        "risk": "The project can grow while the token earns nothing."
+      }
+    },
+    "risk": "Main risk",
+    "noteTitle": "Please read this",
+    "note": "BariaSAFE holds tokens of most of these projects, so we are not neutral. This is a teaching tool with invented futures. It is not a forecast, an offer or investment advice. You can lose everything. What you enter stays in your browser.",
+    "sources": "Sources",
+    "date": "Data from {date}",
+    "home": {
+      "title": "Own the Rails",
+      "body": "What do Chainlink, Uniswap, Aave and others earn, and what could their tokens be worth in 5, 10 or 20 years? Test the idea with your own numbers.",
+      "button": "Open the calculator"
+    },
+    "staking": "Staking rewards add {amount} of this.",
+    "noStaking": "None of the chosen projects pays a staking reward."
+  },
+  "roadmap": {
+    "title": "Roadmap",
+    "body": "Planned or being researched. None of this is available yet.",
+    "items": [
+      {
+        "title": "Governance",
+        "body": "Community forum, proposals and voting."
+      },
+      {
+        "title": "Treasury tools",
+        "body": "Market dashboard, vaults and rule-based rebalancing."
+      },
+      {
+        "title": "Long-term saving",
+        "body": "Self-custodial planning for retirement and for the next generation."
+      },
+      {
+        "title": "Education",
+        "body": "Lessons, a glossary and a newsletter."
+      },
+      {
+        "title": "Communication",
+        "body": "Private messaging and public chat."
+      },
+      {
+        "title": "BariaRealm",
+        "body": "Research into real-world assets and virtual events."
+      }
+    ]
+  },
+  "questions": {
+    "title": "Questions",
+    "items": [
+      {
+        "q": "What is BariaDAO?",
+        "a": "A community project by Barış Parlan that explores how people and AI agents can look after shared money and resources together. It is early: the treasury is real and small, and most tools are still on the roadmap."
+      },
+      {
+        "q": "What is BariaSAFE?",
+        "a": "The BariaDAO treasury. It is a Safe multi-signature wallet: on Base, 2 of its 7 signers must approve a transaction. Anyone can check its balance and history on-chain."
+      },
+      {
+        "q": "Is there a BariaDAO token?",
+        "a": "No. Be careful with anyone who offers you one."
+      },
+      {
+        "q": "Can I deposit or invest?",
+        "a": "No. This page does not accept deposits. The tokens shown are held by the treasury and are not recommendations."
+      },
+      {
+        "q": "How can I take part?",
+        "a": "Join the Telegram or Discord group, or sign the support statement on this page with a wallet. Signing is free and does not move funds."
+      }
+    ]
+  },
+  "join": {
+    "title": "Join Baria",
+    "body": "Follow the updates, ask questions or build with us."
+  },
+  "disclaimer": "For information only. This page does not accept deposits and is not investment advice."
+}

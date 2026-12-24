@@ -1,222 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Baria FinGuard Wallet</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-        integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
-        rel="stylesheet">
-  <script type="module" crossorigin src="/assets/index-CM8VZDy8.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-Zv1JTsiN.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BariaDAO | Decentralised Collective Intelligence</title>
+  <meta name="description" content="BariaDAO is the governance layer of the ParlanTech ecosystem. See the BariaSAFE treasury live on Base. Agents execute. Humans decide.">
+  <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://baria.bparlan.com/">
+  <link rel="alternate" hreflang="en" href="https://baria.bparlan.com/">
+  <link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/">
+  <link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/">
+  <link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/">
+  <link rel="alternate" type="text/markdown" href="https://baria.bparlan.com/index.md.txt">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BariaDAO">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:locale:alternate" content="el_GR">
+  <meta property="og:image" content="https://baria.bparlan.com/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BariaDAO. Decentralised Collective Intelligence">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://baria.bparlan.com/#organization","name":"BariaDAO","alternateName":["Baria","Baria DAO"],"url":"https://baria.bparlan.com/","description":"BariaDAO is the governance layer of the ParlanTech ecosystem. See the BariaSAFE treasury live on Base. Agents execute. Humans decide.","slogan":"Decentralised Collective Intelligence","logo":"https://baria.bparlan.com/icon.png","sameAs":["https://github.com/bparlan/baria","https://t.me/bariadao","https://discord.gg/CYndkWzBhP"],"founder":{"@type":"Person","@id":"https://bparlan.com/#person","name":"Barış Parlan","url":"https://bparlan.com/"}},{"@type":"WebSite","@id":"https://baria.bparlan.com/#website","name":"BariaDAO","url":"https://baria.bparlan.com/","inLanguage":["en","tr","el"],"publisher":{"@id":"https://baria.bparlan.com/#organization"}},{"@type":"WebPage","@id":"https://baria.bparlan.com/","url":"https://baria.bparlan.com/","name":"BariaDAO | Decentralised Collective Intelligence","description":"BariaDAO is the governance layer of the ParlanTech ecosystem. See the BariaSAFE treasury live on Base. Agents execute. Humans decide.","inLanguage":"en","isPartOf":{"@id":"https://baria.bparlan.com/#website"},"about":{"@id":"https://baria.bparlan.com/#organization"},"primaryImageOfPage":"https://baria.bparlan.com/share.png"}]}</script>
+  <meta property="og:title" content="BariaDAO | Decentralised Collective Intelligence">
+  <meta property="og:description" content="BariaDAO is the governance layer of the ParlanTech ecosystem. See the BariaSAFE treasury live on Base. Agents execute. Humans decide.">
+  <meta property="og:url" content="https://baria.bparlan.com/">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Playfair+Display:ital@0;1&display=swap">
+  <link rel="stylesheet" href="./styles.css?v=31e489fb">
 </head>
-
 <body>
-    <div class="wrapper"></div>
-    <div class="language-selector">
-        <button>EN</button>
-        <button>TR</button>
-        <button>GR</button>
-        <button>ES</button>
-    </div>
-    <div class="container">
-        <div class="baslik">
-            <h1 class="baria">BARIA</h1>
-            <font class="slogan">Decentralised Collective Intelligence</font>
-            <p>
-            <div id="walletAddress" class="wallet-info"></div>
-            <div id="walletBalance" class="wallet-info"></div>
-            </p>
-        </div>
-        <div class="option">
-            <h2>web3 login</h2>
-            <ul class="liste">
-                <li>Complete independency</li>
-                <li>Non-custodial Ownership</li>
-                <li>Private communication</li>
-                <li>Best experience</li>
-            </ul>
-            </p>
-            <div class="login">
-                <p><button id="connectWalletButton">Connect Wallet</button></p>
-                <p><button id="disconnectWalletButton">Disconnect</button></p>
-            </div>
-        </div>
-        <div class="option">
-            <h2>web2 login</h2>
-            <p>
-            <ul class="liste">
-                <li>No asset ownership</li>
-                <li>Dependent to giants</li>
-                <li>Limited experience</li>
-            </ul>
-            </p>
-        </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="backdrop" aria-hidden="true"></div>
+  <div class="top">
+  <nav class="languages" aria-label="Language">
+    <a href="./" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a>
+    <a href="./tr/" lang="tr" hreflang="tr" aria-label="Türkçe">TR</a>
+    <a href="./el/" lang="el" hreflang="el" aria-label="Ελληνικά">GR</a>
+  </nav>
+  <p class="social"><a class="icon" href="https://x.com/bparlan" target="_blank" rel="noopener noreferrer" aria-label="X"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a> <a class="icon" href="https://t.me/bariadao" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a> <a class="icon" href="https://discord.gg/CYndkWzBhP" target="_blank" rel="noopener noreferrer" aria-label="Discord"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg></a> <a class="icon" href="https://github.com/bparlan/baria" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a> <a class="icon" href="mailto:bparlan@bparlan.com"  aria-label="Email"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M2 4.5h20v15H2zM2 5l10 8.5L22 5"/></svg></a></p>
+  </div>
+  <main id="main" class="container">
+    <header class="box wide hero">
+      <h1>BARIA<span>DAO</span></h1>
+      <p class="slogan">Decentralised Collective Intelligence</p>
+      <p class="motto"><span>Local for autonomy.</span> <span>Decentralised for coordination.</span> <span>Cloud for leverage.</span></p>
+    </header>
 
-        <header class="thinheader">Collective&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp;&nbsp;
-        Intelligence</header>
+    <section class="box option" id="support">
+      <h2>Sign for Baria</h2>
+      <p>Add your wallet’s signature to show support. It is free: no gas and no transaction. Your address and signature become public and may be impossible to remove.</p>
+      <p class="label">What you sign</p>
+      <blockquote lang="en">I support BariaDAO: agents execute, humans decide. This signature gives no membership, token or spending permission.</blockquote>
+      <p class="note">Your wallet asks for an “Attest” signature and may show this text in encoded form.</p>
+      <p class="bottom"><button type="button" id="support-button">Connect wallet &amp; sign</button></p>
+      <p id="support-status" class="note" role="status"></p>
+    </section>
+    <section class="box option">
+      <h2>Supporters</h2>
+      <p id="support-count">–</p>
+      <ul class="rows" id="support-list"></ul>
+      <p class="bottom"><a class="button" href="https://base.easscan.org/address/0x37Dd1341c168Cf89d640331fDb527E67478A678d" target="_blank" rel="noopener noreferrer">See all on EAS</a></p>
+    </section>
 
+    <p class="banner" aria-hidden="true"><span>Collective</span><span>Intelligence</span></p>
 
-        <div class="option">
-            <h2>DAO Treasury Management</h2>
-            <p>Deposit USDC to become member of Trading Union</p>
-            <button>Treasury</button>
-        </div>
-        <div class="option">
-            <h2>Dashboard & Vaults</h2>
-            <ul class="liste">
-                <li>Halving BullBear</li>
-                <li>Fear and Greed Index</li>
-                <li>Crash Fishing Perp</li>
-                <li>High Risk\Reward Index</li>
-                <li>Onchain Data Dashboard</u></li>
-            </ul>
-            <ul class="liste">
-                <li>Vault \ TVL \ APR \ Age</li>
-                <li>Last7days Graph</li>
-                <li>Deposit & Withdraw</li>
-        </div>
-        <div class="pbox">
-            <p>Vault functions similarly to a liquidity pool, where DAOs, institutions, and
-                individuals alike
-                are welcomed to deposit funds to generate earnings. Vault managers utilize these funds for
-                trading and rebalancing
-                assets, with the treasury's profits and losses being evenly distributed among all depositors'
-                contributions. As compensation for managing the vault, manager team entitled to 10% of the
-                total
-                profits, though the distribution rate can be customized for each vault. Management of these
-                vaults
-                can either be undertaken by traders or automated through market makers. It's
-                crucial
-                for
-                users to carefully assess the risk and historical performance of a vault prior to making a deposit, as each vault comes with its unique set of risks.</p>
-        </div>
-        <div class="option">
-            <h2>Personal Retirement</h2>
-            <p>Plan and save for your future retirement in an independent manner.</p>
-            <button>Retirement</button>
-        </div>
-        <div class="option">
-            <h2>Childrens of the Future</h2>
-            <p>Early retirement investment for childrens.</p>
-            <ul class="liste"><li>Parla</li><li>Ada</li><li>Noa</li><li>Defne</li><li>Derin</li></ul>
-            <button>Childrens</button>
-        </div>
-        <div class="option">
-            <h2>Send & Receive Cash</h2>
-            <p>Securely store and manage your cash savings.</p>
-            <button>Wallet</button>
-        </div>
-        <div class="option">
-            <h2>History</h2>
-            <p>Transaction History, filtered by Deposit, Withdrawal, and Swaps.</p>
-            <button>Read Logs</button>
-        </div>
-        <header class="thinheader">Governance</header>
-        <div class="option">
-            <h2>Governance Forum</h2>
-            <p>Participate in community governance discussions.</p>
-            <button>Visit Forum</button>
-        </div>
-        <div class="option">
-            <h2>Proposals</h2>
-            <p>Submit and vote on community proposals.</p>
-            <ul class="liste">
-                <li>core team</li>
-                <li>community</li>
-            </ul>
-            <button>View Proposals</button>
-        </div>
-        <div class="option">
-            <h2>Education</h2>
-            <ul class="liste">
-                <li>Bankless Academy</li>
-                <li>slide + quiz</li>
-                <li>jargon sözlük</li>
-                <li>dijital gazete - newsletter</li>
-                <li>mobile notification</li>
-                <li>hazine komitesi</li>
-                <li>onboarding komitesi</li>
-                <li>core</li>
-            </ul>
-            <button>Learn</button>
-        </div>
-        <div class="option">
-            <h2>Smart Swarm</h2>
-            <ul class="liste">
-                <li>Walking the Territory</li>
-                <li>The Journal</li>
-                <li>Silent Quorum</li>
-                <li>Natural Dance</li>
-                <li>Wilderness Committee</li>
-                <li>Seasonal Governance</li>
-                <li>Independent Observation Posts</li>
-            </ul>
-            <button>Adapt</button>
-        </div>
+    <section class="box wide">
+      <h2>Agents execute. Humans decide.</h2>
+      <p>BariaDAO is the governance layer of the <a href="https://bparlan.com" target="_blank" rel="noopener noreferrer">ParlanTech</a> ecosystem. We explore how people and AI agents can look after shared resources and a common treasury together. Technology should increase human agency, not dependence.</p>
+    </section>
 
-        <header class="thinheader">Communication</header>
-        <div class="option">
-            <h2>dm | Private Messaging</h2>
-            <p>Send private messages to other users securely.</p>
-            <button>open DM</button>
+    <section class="box wide" id="safe">
+      <h2>BariaSAFE</h2>
+      <p>Our shared treasury is a multi-signature Safe. On Base, where most of it is held, several signers must approve each transaction. Every transaction is public on-chain.</p>
+      <p class="label">Treasury address</p>
+      <p><a class="mono address" href="https://basescan.org/address/0x37Dd1341c168Cf89d640331fDb527E67478A678d" target="_blank" rel="noopener noreferrer">0x37Dd1341c168Cf89d640331fDb527E67478A678d</a></p>
+      <p class="total" id="safe-total">$383.44</p>
+      <p class="label">Total vault value</p>
+      <h3>Vault value over time</h3>
+      <div class="chart" id="safe-chart"></div>
+      <p class="note">Weekly value in US dollars at the prices of each date, rebuilt from public transfers. Money moved in or out also changes the line. Assets with no price are left out.</p>
+      <details>
+        <summary>Show as a table</summary>
+        <div class="scroll"><table><thead><tr><th scope="col">Date</th><th scope="col">Value</th></tr></thead><tbody id="safe-chart-rows"><tr><td>Dec 24, 2026</td><td>$383.44</td></tr><tr><td>Dec 17, 2026</td><td>$348.65</td></tr><tr><td>Dec 10, 2026</td><td>$358.10</td></tr><tr><td>Dec 3, 2026</td><td>$383.55</td></tr><tr><td>Nov 26, 2026</td><td>$388.35</td></tr><tr><td>Nov 19, 2026</td><td>$400.44</td></tr><tr><td>Nov 12, 2026</td><td>$439.27</td></tr><tr><td>Nov 5, 2026</td><td>$277.56</td></tr><tr><td>Oct 29, 2026</td><td>$280.59</td></tr><tr><td>Oct 22, 2026</td><td>$300.06</td></tr><tr><td>Oct 15, 2026</td><td>$297.28</td></tr><tr><td>Oct 8, 2026</td><td>$307.12</td></tr><tr><td>Oct 1, 2026</td><td>$320.21</td></tr><tr><td>Sep 24, 2026</td><td>$310.86</td></tr><tr><td>Sep 17, 2026</td><td>$260.65</td></tr><tr><td>Sep 10, 2026</td><td>$264.60</td></tr><tr><td>Sep 3, 2026</td><td>$257.29</td></tr><tr><td>Aug 27, 2026</td><td>$249.98</td></tr><tr><td>Aug 20, 2026</td><td>$216.21</td></tr><tr><td>Aug 13, 2026</td><td>$197.20</td></tr><tr><td>Aug 6, 2026</td><td>$198.60</td></tr><tr><td>Jul 30, 2026</td><td>$198.85</td></tr><tr><td>Jul 23, 2026</td><td>$199.48</td></tr><tr><td>Jul 16, 2026</td><td>$243.06</td></tr><tr><td>Jul 9, 2026</td><td>$237.09</td></tr><tr><td>Jul 2, 2026</td><td>$234.57</td></tr><tr><td>Jun 25, 2026</td><td>$228.25</td></tr><tr><td>Jun 18, 2026</td><td>$241.25</td></tr><tr><td>Jun 11, 2026</td><td>$234.36</td></tr><tr><td>Jun 4, 2026</td><td>$237.10</td></tr><tr><td>May 28, 2026</td><td>$252.00</td></tr><tr><td>May 21, 2026</td><td>$255.02</td></tr><tr><td>May 14, 2026</td><td>$264.99</td></tr><tr><td>May 7, 2026</td><td>$272.26</td></tr><tr><td>Apr 30, 2026</td><td>$256.17</td></tr><tr><td>Apr 23, 2026</td><td>$259.07</td></tr><tr><td>Apr 16, 2026</td><td>$256.56</td></tr><tr><td>Apr 9, 2026</td><td>$244.31</td></tr><tr><td>Apr 2, 2026</td><td>$237.81</td></tr><tr><td>Mar 26, 2026</td><td>$244.71</td></tr><tr><td>Mar 19, 2026</td><td>$246.98</td></tr><tr><td>Mar 12, 2026</td><td>$246.17</td></tr><tr><td>Mar 5, 2026</td><td>$249.46</td></tr><tr><td>Feb 26, 2026</td><td>$246.46</td></tr><tr><td>Feb 19, 2026</td><td>$234.55</td></tr><tr><td>Feb 12, 2026</td><td>$227.47</td></tr><tr><td>Feb 5, 2026</td><td>$241.96</td></tr><tr><td>Jan 29, 2026</td><td>$278.62</td></tr><tr><td>Jan 22, 2026</td><td>$280.67</td></tr><tr><td>Jan 15, 2026</td><td>$298.74</td></tr><tr><td>Jan 8, 2026</td><td>$288.09</td></tr><tr><td>Jan 1, 2026</td><td>$274.86</td></tr><tr><td>Dec 25, 2025</td><td>$275.87</td></tr><tr><td>Dec 18, 2025</td><td>$271.51</td></tr><tr><td>Dec 11, 2025</td><td>$292.08</td></tr><tr><td>Dec 4, 2025</td><td>$290.95</td></tr><tr><td>Nov 27, 2025</td><td>$294.44</td></tr><tr><td>Nov 20, 2025</td><td>$301.25</td></tr><tr><td>Nov 13, 2025</td><td>$321.32</td></tr><tr><td>Nov 6, 2025</td><td>$318.67</td></tr><tr><td>Oct 30, 2025</td><td>$345.18</td></tr><tr><td>Oct 23, 2025</td><td>$337.05</td></tr><tr><td>Oct 16, 2025</td><td>$356.63</td></tr><tr><td>Oct 9, 2025</td><td>$360.69</td></tr><tr><td>Oct 2, 2025</td><td>$109.07</td></tr><tr><td>Sep 25, 2025</td><td>$50.90</td></tr><tr><td>Sep 18, 2025</td><td>$0.00</td></tr></tbody></table></div>
+      </details>
+      <dl class="facts">
+        <div><dt>Approvals needed on Base</dt><dd id="safe-threshold">–</dd></div>
+        <div><dt>Executed on Base</dt><dd id="safe-nonce">–</dd></div>
+      </dl>
+      <h3>Holdings</h3>
+      <table class="holdings">
+        <thead><tr><th scope="col">Asset</th><th scope="col">Amount</th><th scope="col">Value</th></tr></thead>
+        <tbody id="safe-holdings"><tr><td>–</td><td>–</td><td>–</td></tr></tbody>
+      </table>
+      <p class="note">Base and Ethereum, highest value first. Assets under $1 are counted but not listed. ≈ is an estimate based on the underlying asset. Assets with no price are not in the total. Prices: DefiLlama.</p>
+      <div class="columns">
+        <div>
+          <h3>Signers</h3>
+          <ul class="rows" id="safe-signers"><li><a href="https://x.com/bparlan" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>Parlan</a> <a class="mono" href="https://basescan.org/address/0xaD5d1F9e5B07ea8ABD262Ed16aAF21cfa9C8EB18" target="_blank" rel="noopener noreferrer">…EB18</a></li><li><a href="https://x.com/_Three3B" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>Bahriyeli</a> <a class="mono" href="https://basescan.org/address/0xD485d767F5fE963F842E65eb87a1d30E46216900" target="_blank" rel="noopener noreferrer">…6900</a></li><li><a href="https://x.com/0xburakEth" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>0xBurak</a> <a class="mono" href="https://basescan.org/address/0x845584ae7213A9D38d6A96bCF7ea64d5F573157E" target="_blank" rel="noopener noreferrer">…157E</a></li><li><a href="https://x.com/k4m34rth" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>Kem</a> <a class="mono" href="https://basescan.org/address/0x76aD8F84155eF88C6A78096a0f25e49BB3cAFd6C" target="_blank" rel="noopener noreferrer">…Fd6C</a></li><li><a href="https://x.com/soht0" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>Sohto</a> <a class="mono" href="https://basescan.org/address/0x67434E4F16fb70E59c91b8642522fAC5b0C292C1" target="_blank" rel="noopener noreferrer">…92C1</a></li><li><span class="mono">…67dc</span> <a class="mono" href="https://basescan.org/address/0x80ebf1121b09c33bd4f8095a366b57c04d3467dc" target="_blank" rel="noopener noreferrer">…67dc</a></li><li><span class="mono">…c793</span> <a class="mono" href="https://basescan.org/address/0x071b288268d06010a9aabdda2ee20bdba70cc793" target="_blank" rel="noopener noreferrer">…c793</a></li></ul>
         </div>
-        <div class="option">
-            <h2>mIRC | Public Chat</h2>
-            <p>Join public channels to discuss with the community.</p>
-            <button>join Chat</button>
+        <div>
+          <h3>Recent transactions</h3>
+          <ul class="rows" id="safe-recent"><li>–</li></ul>
         </div>
-        <div class="option">
-            <h2>Join Waitlist</h2>
-            <p>Be among the first ones of the Baria.</p>
-            <button>join Waitlist</button>
-        </div>
-        <div class="option">
-            <h2>Invite Code</h2>
-            <p>Already have an invite code?</p>
-            <button>redeem code</button>
-        </div>
+      </div>
+      <p class="note" id="safe-status" role="status">Vault value as of Dec 24, 2026.</p>
+      <p class="actions">
+        <a class="button" href="https://basescan.org/address/0x37Dd1341c168Cf89d640331fDb527E67478A678d" target="_blank" rel="noopener noreferrer">View on BaseScan</a>
+        <a class="button" href="https://app.safe.global/transactions/history?safe=base:0x37Dd1341c168Cf89d640331fDb527E67478A678d" target="_blank" rel="noopener noreferrer">Full history</a>
+      </p>
+    </section>
 
-        <header class="thinheader">Highly&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp;&nbsp;
-            Experimental</header>
-        
-        <div class="option">
-            <h2>Join to Baria</h2>
-            <p>In our Telegram, you can find updates and news, solutions to your problems and questions, and be a part of Baria.</p>
-            <div class="social-icons">
-                <a href="https://x.com/bparlan" target="_blank" aria-label="X" class="twitter">
-                    <i class="fab fa-twitter"></i>
-                </a>
-                <a href="https://t.me/zincirgezen" target="_blank" aria-label="Telegram" class="telegram">
-                    <i class="fab fa-telegram"></i>
-                </a>
-                <a href="https://discord.gg/CYndkWzBhP" target="_blank" aria-label="Discord" class="discord">
-                    <i class="fab fa-discord discord-icon"></i>
-                </a>
-                <a href="mailto:bparlan@bparlan.com" target="_blank" aria-label="EMail" class="email">
-                    <i class="fa-regular fa-envelope email-icon"></i>
-                </a>
-            </div>
-        </div>
-        <div class="option">
-            <h2>
-                <font class="parlan">parlan</font>
-                <font class="tech">tech</font>
-            </h2>
-            <p>v.0.3</p>
-            <button>CORE</button>
-        </div>
-    </div>
+    <section class="box wide">
+      <h2>Protocols we use</h2>
+      <p>Networks and protocols the treasury runs on, trades through or holds. Listing them does not imply a partnership.</p>
+      <ul class="logos">
+        <li><a href="https://safe.global" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons"><path fill="currentColor" d="M7.063 8.117c0-.583.472-1.055 1.055-1.055h7.76c.582 0 1.055-.472 1.055-1.055V4.055c0-.583-.473-1.055-1.055-1.055h-8.21c-.583 0-1.055.472-1.055 1.055V5.56c0 .583-.473 1.055-1.055 1.055H4.056A1.055 1.055 0 0 0 3 7.67v3.293c0 .583.475 1.031 1.058 1.031h1.951c.583 0 1.056-.472 1.056-1.055zm12.882 3.878h-1.952c-.583 0-1.055.472-1.055 1.055v2.833c0 .583-.472 1.055-1.055 1.055H8.118c-.583 0-1.055.472-1.055 1.055v1.952c0 .583.472 1.055 1.055 1.055h8.214a1.05 1.05 0 0 0 1.049-1.055v-1.566c0-.583.472-.996 1.055-.996h1.509c.582 0 1.055-.473 1.055-1.056v-3.29c0-.582-.473-1.042-1.055-1.042m-6.989-2.052h-1.874c-.61 0-1.107.496-1.107 1.107v1.874c0 .61.496 1.107 1.107 1.107h1.874c.61 0 1.107-.496 1.107-1.107V11.05c0-.61-.496-1.107-1.107-1.107"/></svg><span>Safe</span></a></li>
+        <li><a href="https://base.org" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons"><path fill="currentColor" d="M3 4.706c0-.585 0-.877.11-1.101.106-.215.28-.39.496-.495C3.83 3 4.122 3 4.706 3h14.588c.585 0 .876 0 1.101.11.215.105.389.28.494.495.111.225.111.517.111 1.101v14.588c0 .585 0 .876-.11 1.101-.106.215-.28.389-.495.494-.225.111-.517.111-1.101.111H4.706c-.585 0-.876 0-1.101-.11a1.08 1.08 0 0 1-.494-.495C3 20.17 3 19.878 3 19.294z"/></svg><span>Base</span></a></li>
+        <li><a href="https://arbitrum.io" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons"><path fill="currentColor" d="m13.353 13.368-.885 2.39a.3.3 0 0 0 0 .205l1.523 4.112 1.76-1.001-2.113-5.706a.152.152 0 0 0-.285 0m1.774-4.019a.152.152 0 0 0-.285 0l-.885 2.39a.3.3 0 0 0 0 .205l2.494 6.732 1.761-1.001z"/><path fill="currentColor" d="M11.998 4.115a.3.3 0 0 1 .126.033l6.715 3.818a.25.25 0 0 1 .126.214v7.635c0 .089-.048.17-.126.214l-6.715 3.819a.25.25 0 0 1-.126.032.3.3 0 0 1-.125-.032l-6.715-3.815a.25.25 0 0 1-.126-.215V8.182c0-.089.048-.17.126-.215l6.715-3.818a.26.26 0 0 1 .125-.034m0-1.115c-.238 0-.478.06-.692.183L4.593 7A1.36 1.36 0 0 0 3.9 8.182v7.635c0 .487.264.938.693 1.181l6.714 3.819a1.41 1.41 0 0 0 1.386 0l6.714-3.818a1.36 1.36 0 0 0 .693-1.182V8.182A1.36 1.36 0 0 0 19.407 7l-6.716-3.817A1.4 1.4 0 0 0 11.998 3"/><path fill="currentColor" d="m7.559 18.685.617-1.666 1.244 1.018-1.163 1.046zm3.874-11.05H9.731a.3.3 0 0 0-.285.197l-3.649 9.852 1.761 1.001 4.018-10.849a.15.15 0 0 0-.143-.2"/><path fill="currentColor" d="M14.412 7.635h-1.703a.3.3 0 0 0-.284.197l-4.167 11.25 1.761 1 4.535-12.246a.15.15 0 0 0-.142-.2"/></svg><span>Arbitrum</span></a></li>
+        <li><a href="https://aerodrome.finance" target="_blank" rel="noopener noreferrer"><span class="textmark" aria-hidden="true">A</span><span>Aerodrome</span></a></li>
+        <li><a href="https://cow.fi" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons"><path fill="currentColor" fill-rule="evenodd" d="M9.827 18a2.005 2.005 0 0 1-1.912-1.395l-1.36-4.272H5.72a2.01 2.01 0 0 1-1.912-1.396L3 8.4h3.029L4.431 6H19.57l-1.6 2.4H21l-.808 2.538a2.005 2.005 0 0 1-1.912 1.395h-.835l-1.36 4.272A2.005 2.005 0 0 1 14.173 18zM8.8 11.166c0 .645.482 1.168 1.078 1.168.595 0 1.078-.523 1.078-1.168 0-.643-.483-1.166-1.078-1.166S8.8 10.523 8.8 11.166m6.4 0c0 .645-.482 1.168-1.078 1.168-.595 0-1.078-.523-1.078-1.168 0-.643.483-1.166 1.078-1.166s1.078.523 1.078 1.166"/></svg><span>CoW Swap</span></a></li>
+        <li><a href="https://uniswap.org" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons"><path fill="currentColor" d="M17.206 5.72c.024-.425.082-.705.198-.962.046-.101.09-.184.096-.184a.6.6 0 0 1-.044.166c-.085.249-.099.59-.04.985.073.502.115.575.648 1.117.25.255.54.575.646.713l.191.25-.191-.178c-.234-.22-.773-.646-.892-.707-.08-.041-.092-.04-.141.008-.045.045-.055.113-.061.432-.01.498-.078.818-.242 1.138-.09.172-.104.136-.023-.06.06-.145.066-.21.066-.691-.001-.969-.117-1.202-.793-1.6a7 7 0 0 0-.628-.325 2.4 2.4 0 0 1-.307-.149c.02-.019.68.173.945.275.395.151.46.171.508.153.032-.013.048-.106.064-.38"/><path fill="currentColor" d="M8.857 4.312c-.235-.037-.245-.04-.134-.058.211-.032.71.012 1.054.093.803.19 1.534.677 2.314 1.54l.207.23.297-.048c1.249-.2 2.519-.04 3.582.448.292.134.753.401.81.47.019.022.053.163.075.313.08.52.04.92-.12 1.217-.087.163-.092.214-.034.353.047.11.177.192.306.192.264 0 .549-.425.68-1.015l.053-.235.103.117c.569.64 1.015 1.514 1.092 2.136l.02.162-.096-.148a1.8 1.8 0 0 0-.54-.565c-.382-.251-.786-.337-1.854-.393-.964-.05-1.51-.132-2.051-.308-.921-.298-1.386-.696-2.48-2.124-.486-.634-.786-.985-1.085-1.267-.678-.642-1.346-.979-2.2-1.11m.456 3.07c-.476-.651-.77-1.65-.707-2.397l.02-.232.108.02c.204.037.555.167.719.266.45.272.646.63.844 1.551.058.27.135.575.17.678.056.166.27.555.443.807.125.181.042.268-.234.243-.422-.038-.994-.43-1.363-.936m7.316 4.85c-2.224-.89-3.008-1.664-3.008-2.968 0-.192.007-.35.015-.35s.094.064.191.142c.451.36.956.513 2.354.716.823.12 1.286.216 1.713.357 1.358.447 2.197 1.356 2.398 2.594.058.36.024 1.034-.07 1.389-.075.28-.302.787-.363.806-.016.006-.033-.058-.037-.145-.023-.465-.259-.917-.655-1.256-.451-.385-1.057-.692-2.538-1.285m-1.561.37a4 4 0 0 0-.108-.468l-.057-.168.106.117c.146.163.26.371.359.649.074.212.082.275.082.619 0 .338-.01.409-.079.6-.108.3-.243.513-.47.742-.405.411-.928.639-1.681.733-.131.017-.513.044-.849.062-.846.043-1.403.134-1.903.309a.4.4 0 0 1-.143.034c-.02-.02.32-.222.602-.357.397-.19.792-.294 1.676-.44.438-.073.889-.16 1.004-.196 1.082-.33 1.639-1.182 1.46-2.236"/><path fill="currentColor" d="M16.086 14.403c-.295-.632-.363-1.242-.201-1.811.017-.06.045-.11.061-.11a.6.6 0 0 1 .155.083c.137.091.41.245 1.137.639.908.492 1.426.874 1.778 1.31.308.38.499.815.59 1.345.053.3.022 1.022-.055 1.324-.244.953-.812 1.701-1.62 2.138a2 2 0 0 1-.237.116c-.012 0 .031-.109.096-.242.272-.566.303-1.117.097-1.73-.126-.375-.383-.832-.902-1.606-.603-.9-.75-1.14-.899-1.456m-8.353 3.408c.825-.693 1.852-1.185 2.787-1.336.403-.065 1.075-.04 1.448.055.598.153 1.134.494 1.412.9.272.398.389.744.51 1.514.048.304.1.609.116.678.091.399.269.718.49.878.349.255.95.27 1.542.04a.8.8 0 0 1 .194-.06c.022.022-.276.22-.487.325-.283.14-.508.195-.807.195-.542 0-.992-.274-1.368-.834-.074-.11-.24-.44-.37-.733-.396-.9-.591-1.173-1.052-1.473-.4-.261-.918-.308-1.306-.119-.511.25-.654.899-.288 1.31.145.164.416.305.638.332a.68.68 0 0 0 .771-.679c0-.27-.104-.425-.367-.543-.36-.161-.746.027-.744.363 0 .143.064.233.208.298.092.042.095.045.02.03-.33-.068-.408-.464-.143-.726.319-.315.977-.176 1.203.254.095.18.106.54.023.757-.185.487-.726.742-1.274.603-.373-.095-.524-.197-.974-.658-.782-.8-1.085-.956-2.212-1.13l-.216-.034z"/><path fill="currentColor" fill-rule="evenodd" d="M4.065 3.479c2.61 3.15 4.408 4.45 4.608 4.726.165.226.103.43-.18.59-.157.089-.48.179-.642.179-.183 0-.246-.07-.246-.07-.106-.1-.165-.083-.71-1.045a166 166 0 0 0-1.407-2.151c-.04-.038-.039-.037 1.33 2.399.22.508.044.694.044.766 0 .147-.04.225-.223.427-.304.338-.44.717-.538 1.501-.11.88-.42 1.501-1.277 2.565-.502.622-.584.736-.71.987-.16.316-.204.493-.222.892-.019.422.018.695.148 1.098.113.353.231.586.534 1.052.261.403.412.702.412.819 0 .093.018.093.423.002.968-.217 1.755-.6 2.197-1.069.274-.29.338-.45.34-.848.002-.26-.007-.315-.078-.465-.115-.243-.325-.446-.787-.76-.605-.411-.863-.743-.935-1.198-.058-.374.01-.638.345-1.336.346-.722.432-1.03.49-1.758.038-.47.09-.656.225-.805.142-.155.27-.208.62-.255.572-.078.936-.225 1.236-.5.26-.237.368-.467.385-.812l.012-.261-.145-.169C8.79 7.371 3.714 3 3.681 3c-.007 0 .166.216.384.479m1.216 12.244a.46.46 0 0 0-.143-.61c-.188-.124-.48-.066-.48.096 0 .05.028.085.09.117.104.053.111.113.03.236-.084.124-.077.233.018.307.154.12.371.054.485-.146M9.82 9.859c-.268.082-.53.365-.61.662-.05.18-.021.498.053.596.119.159.234.2.546.198.612-.004 1.143-.265 1.205-.59.05-.268-.183-.638-.504-.801-.166-.084-.52-.117-.69-.065m.715.556c.094-.133.053-.277-.107-.375-.306-.185-.768-.032-.768.255 0 .143.241.299.462.299.147 0 .348-.087.413-.18"/></svg><span>Uniswap</span></a></li>
+        <li><a href="https://yo.xyz" target="_blank" rel="noopener noreferrer"><span class="textmark" aria-hidden="true">Y</span><span>YO</span></a></li>
+        <li><a href="https://aave.com" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons"><path fill="currentColor" d="M9.61 16.5c1.012 0 1.831-.786 1.831-1.755 0-.97-.82-1.755-1.83-1.755-1.012 0-1.831.786-1.831 1.755 0 .97.82 1.755 1.83 1.755m4.786 0c1.01 0 1.83-.786 1.83-1.755 0-.97-.82-1.755-1.83-1.755s-1.831.786-1.831 1.755c0 .97.82 1.755 1.83 1.755"/><path fill="currentColor" d="M12 7.5c-4.971 0-9.001 3.937-9 8.792h2.3c0-3.638 2.976-6.588 6.7-6.588s6.7 2.95 6.7 6.588H21c0-4.855-4.03-8.792-9-8.792"/></svg><span>Aave</span></a></li>
+        <li><a href="https://morpho.org" target="_blank" rel="noopener noreferrer"><span class="textmark" aria-hidden="true">M</span><span>Morpho</span></a></li>
+      </ul>
+    </section>
 
-    <script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+    <section class="box wide">
+      <h2>Own the Rails</h2>
+      <p>What do Chainlink, Uniswap, Aave and others earn, and what could their tokens be worth in 5, 10 or 20 years? Test the idea with your own numbers.</p>
+      <p class="actions"><a class="button" href="./calculator/">Open the calculator</a></p>
+    </section>
 
+    <section class="wide roadmap">
+      <div class="heading"><h2>Roadmap</h2><p>Planned or being researched. None of this is available yet.</p></div>
+      <div class="box"><h3>Governance</h3><p>Community forum, proposals and voting.</p></div>
+      <div class="box"><h3>Treasury tools</h3><p>Market dashboard, vaults and rule-based rebalancing.</p></div>
+      <div class="box"><h3>Long-term saving</h3><p>Self-custodial planning for retirement and for the next generation.</p></div>
+      <div class="box"><h3>Education</h3><p>Lessons, a glossary and a newsletter.</p></div>
+      <div class="box"><h3>Communication</h3><p>Private messaging and public chat.</p></div>
+      <div class="box"><h3>BariaRealm</h3><p>Research into real-world assets and virtual events.</p></div>
+    </section>
+
+    <section class="box wide questions">
+      <h2>Questions</h2>
+      <h3>What is BariaDAO?</h3>
+      <p>A community project by Barış Parlan that explores how people and AI agents can look after shared money and resources together. It is early: the treasury is real and small, and most tools are still on the roadmap.</p>
+      <h3>What is BariaSAFE?</h3>
+      <p>The BariaDAO treasury. It is a Safe multi-signature wallet: on Base, 2 of its 7 signers must approve a transaction. Anyone can check its balance and history on-chain.</p>
+      <h3>Is there a BariaDAO token?</h3>
+      <p>No. Be careful with anyone who offers you one.</p>
+      <h3>Can I deposit or invest?</h3>
+      <p>No. This page does not accept deposits. The tokens shown are held by the treasury and are not recommendations.</p>
+      <h3>How can I take part?</h3>
+      <p>Join the Telegram or Discord group, or sign the support statement on this page with a wallet. Signing is free and does not move funds.</p>
+    </section>
+
+    <section class="box wide">
+      <h2>Join Baria</h2>
+      <p>Follow the updates, ask questions or build with us.</p>
+      <p class="actions"><a class="button" href="https://x.com/bparlan" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>X</a> <a class="button" href="https://t.me/bariadao" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>Telegram</a> <a class="button" href="https://discord.gg/CYndkWzBhP" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg>Discord</a> <a class="button" href="https://github.com/bparlan/baria" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a> <a class="button" href="mailto:bparlan@bparlan.com" ><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M2 4.5h20v15H2zM2 5l10 8.5L22 5"/></svg>Email</a></p>
+    </section>
+
+    <footer class="wide">
+      <p class="brand"><a href="https://bparlan.com" target="_blank" rel="noopener noreferrer"><b>parlan</b>tech</a></p>
+      <p class="note">For information only. This page does not accept deposits and is not investment advice.</p>
+    </footer>
+  </main>
+  <script type="application/json" id="page-data">{"lang":"en","safe":{"address":"0x37Dd1341c168Cf89d640331fDb527E67478A678d","chains":{"base":{"rpc":["https://base-rpc.publicnode.com","https://mainnet.base.org"],"explorer":"https://basescan.org"},"eth":{"name":"Ethereum","rpc":["https://ethereum-rpc.publicnode.com","https://gateway.tenderly.co/public/mainnet"],"explorer":"https://etherscan.io"}},"prices":"https://coins.llama.fi/prices/current/","api":"https://api.safe.global/tx-service/base/api/v2","explorer":"https://basescan.org","app":"https://app.safe.global/transactions/history?safe=base:0x37Dd1341c168Cf89d640331fDb527E67478A678d","tokens":[{"symbol":"ETH","chain":"base","address":"native","decimals":18,"price":"coingecko:ethereum"},{"symbol":"USDC","chain":"base","address":"0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913","decimals":6,"price":"base:0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"},{"symbol":"AAVE","chain":"base","address":"0x63706e401c06ac8513145b7687A14804d17f814b","decimals":18,"price":"base:0x63706e401c06ac8513145b7687A14804d17f814b"},{"symbol":"LINK","chain":"base","address":"0x88Fb150BDc53A65fe94Dea0c9BA0a6dAf8C6e196","decimals":18,"price":"base:0x88Fb150BDc53A65fe94Dea0c9BA0a6dAf8C6e196"},{"symbol":"MORPHO","chain":"base","address":"0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842","decimals":18,"price":"base:0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842"},{"symbol":"CRV","chain":"base","address":"0x8Ee73c484A26e0A5df2Ee2a4960B789967dd0415","decimals":18,"price":"base:0x8Ee73c484A26e0A5df2Ee2a4960B789967dd0415"},{"symbol":"AERO","chain":"base","address":"0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee","decimals":18,"price":"base:0x940181a94A35A4569E4529A3CDfB74e38FD98631"},{"symbol":"YO","chain":"base","address":"0x1925450f5e5fB974b0AaE1F3408cF5286FBD1A72","decimals":18},{"symbol":"yoBTC","chain":"base","address":"0xbCbc8cb4D1e8ED048a6276a5E94A3e952660BcbC","decimals":8,"price":"base:0xbCbc8cb4D1e8ED048a6276a5E94A3e952660BcbC"},{"symbol":"sAERO Maxi","chain":"base","address":"0x1aF2695aA808dCf725B6B1Cffb482c8C32107CCE","decimals":18,"price":"base:0x940181a94A35A4569E4529A3CDfB74e38FD98631","estimate":true},{"symbol":"yoETH (Euler)","chain":"base","address":"0xf4480166d66CFb9c5E12C843A8F844F512989289","decimals":18,"price":"base:0x3A43AEC53490CB9Fa922847385D82fe25d0E9De7","estimate":true},{"symbol":"UNI","chain":"eth","address":"0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984","decimals":18,"price":"ethereum:0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984"},{"symbol":"ETH","chain":"eth","address":"native","decimals":18,"price":"coingecko:ethereum"}],"signers":[{"name":"Parlan","x":"bparlan","address":"0xaD5d1F9e5B07ea8ABD262Ed16aAF21cfa9C8EB18"},{"name":"Bahriyeli","x":"_Three3B","address":"0xD485d767F5fE963F842E65eb87a1d30E46216900"},{"name":"0xBurak","x":"0xburakEth","address":"0x845584ae7213A9D38d6A96bCF7ea64d5F573157E"},{"name":"Kem","x":"k4m34rth","address":"0x76aD8F84155eF88C6A78096a0f25e49BB3cAFd6C"},{"name":"Sohto","x":"soht0","address":"0x67434E4F16fb70E59c91b8642522fAC5b0C292C1"},{"address":"0x80ebf1121b09c33bd4f8095a366b57c04d3467dc"},{"address":"0x071b288268d06010a9aabdda2ee20bdba70cc793"}]},"support":{"statement":"I support BariaDAO: agents execute, humans decide. This signature gives no membership, token or spending permission.","schema":"0xf58b8b212ef75ee8cd7e8d803c37c03e0519890502d5e99ee2412aae1456cafe","recipient":"0x37Dd1341c168Cf89d640331fDb527E67478A678d","domain":{"name":"EAS Attestation","version":"1.0.1","chainId":8453,"verifyingContract":"0x4200000000000000000000000000000000000021"},"api":"https://base.easscan.org","view":"https://base.easscan.org/address/0x37Dd1341c168Cf89d640331fDb527E67478A678d"},"history":[["2025-09-18",0],["2025-09-25",50.9],["2025-10-02",109.07],["2025-10-09",360.69],["2025-10-16",356.63],["2025-10-23",337.05],["2025-10-30",345.18],["2025-11-06",318.67],["2025-11-13",321.32],["2025-11-20",301.25],["2025-11-27",294.44],["2025-12-04",290.95],["2025-12-11",292.08],["2025-12-18",271.51],["2025-12-25",275.87],["2026-01-01",274.86],["2026-01-08",288.09],["2026-01-15",298.74],["2026-01-22",280.67],["2026-01-29",278.62],["2026-02-05",241.96],["2026-02-12",227.47],["2026-02-19",234.55],["2026-02-26",246.46],["2026-03-05",249.46],["2026-03-12",246.17],["2026-03-19",246.98],["2026-03-26",244.71],["2026-04-02",237.81],["2026-04-09",244.31],["2026-04-16",256.56],["2026-04-23",259.07],["2026-04-30",256.17],["2026-05-07",272.26],["2026-05-14",264.99],["2026-05-21",255.02],["2026-05-28",252],["2026-06-04",237.1],["2026-06-11",234.36],["2026-06-18",241.25],["2026-06-25",228.25],["2026-07-02",234.57],["2026-07-09",237.09],["2026-07-16",243.06],["2026-07-23",199.48],["2026-07-30",198.85],["2026-08-06",198.6],["2026-08-13",197.2],["2026-08-20",216.21],["2026-08-27",249.98],["2026-09-03",257.29],["2026-09-10",264.6],["2026-09-17",260.65],["2026-09-24",310.86],["2026-10-01",320.21],["2026-10-08",307.12],["2026-10-15",297.28],["2026-10-22",300.06],["2026-10-29",280.59],["2026-11-05",277.56],["2026-11-12",439.27],["2026-11-19",400.44],["2026-11-26",388.35],["2026-12-03",383.55],["2026-12-10",358.1],["2026-12-17",348.65],["2026-12-24",383.44]],"t":{"title":"BariaSAFE","body":"Our shared treasury is a multi-signature Safe. On Base, where most of it is held, several signers must approve each transaction. Every transaction is public on-chain.","address":"Treasury address","approvals":"Approvals needed on Base","of":"{n} of {total}","executed":"Executed on Base","holdings":"Holdings","holdingsNote":"Base and Ethereum, highest value first. Assets under $1 are counted but not listed. ≈ is an estimate based on the underlying asset. Assets with no price are not in the total. Prices: DefiLlama.","signers":"Signers","recent":"Recent transactions","cancelled":"Cancelled transaction","generic":"Safe transaction","loading":"Loading live data…","updated":"Read live at {time}","failed":"Live data is unavailable right now. You can still check the Safe on the explorer.","explorer":"View on BaseScan","history":"Full history","total":"Total vault value","chart":"Vault value over time","chartNote":"Weekly value in US dollars at the prices of each date, rebuilt from public transfers. Money moved in or out also changes the line. Assets with no price are left out.","table":"Show as a table","date":"Date","asset":"Asset","amount":"Amount","value":"Value","noPrice":"no price","pricesFailed":"Prices are unavailable right now, so values are not shown.","snapshot":"Vault value as of Dec 24, 2026.","support":{"title":"Sign for Baria","body":"Add your wallet’s signature to show support. It is free: no gas and no transaction. Your address and signature become public and may be impossible to remove.","textLabel":"What you sign","walletNote":"Your wallet asks for an “Attest” signature and may show this text in encoded form.","button":"Connect wallet & sign","missing":"No wallet found here. On a phone, open this page in your wallet app’s browser.","waiting":"Check your wallet…","saving":"Saving your signature…","done":"Thank you. Your signature is public.","already":"This wallet has already signed. Thank you.","rejected":"Cancelled. Nothing was signed.","unsupported":"This type of smart wallet is not supported yet. Please try a regular wallet.","failed":"Something went wrong. Your signature was not saved.","list":"Supporters","none":"No signatures yet. Be the first.","count":"{n} signed","listFailed":"The list is unavailable right now.","view":"See all on EAS"}}}</script>
+  <script type="module" src="./app.js?v=31e489fb"></script>
 </body>
-
 </html>

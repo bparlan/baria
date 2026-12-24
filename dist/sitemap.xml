@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://baria.bparlan.com/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/calculator/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/calculator/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/calculator/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/calculator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/calculator/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/calculator/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/calculator/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/calculator/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/calculator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/calculator/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/calculator/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/calculator/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/calculator/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/calculator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/calculator/"/>
+  </url>
+</urlset>

@@ -1,0 +1,76 @@
+{
+  "url": "https://baria.bparlan.com",
+  "languages": [
+    { "code": "en", "locale": "en_GB", "label": "EN", "name": "English", "path": "" },
+    { "code": "tr", "locale": "tr_TR", "label": "TR", "name": "Türkçe", "path": "tr/" },
+    { "code": "el", "locale": "el_GR", "label": "GR", "name": "Ελληνικά", "path": "el/" }
+  ],
+  "safe": {
+    "address": "0x37Dd1341c168Cf89d640331fDb527E67478A678d",
+    "chains": {
+      "base": {
+        "rpc": ["https://base-rpc.publicnode.com", "https://mainnet.base.org"],
+        "explorer": "https://basescan.org"
+      },
+      "eth": {
+        "name": "Ethereum",
+        "rpc": ["https://ethereum-rpc.publicnode.com", "https://gateway.tenderly.co/public/mainnet"],
+        "explorer": "https://etherscan.io"
+      }
+    },
+    "prices": "https://coins.llama.fi/prices/current/",
+    "api": "https://api.safe.global/tx-service/base/api/v2",
+    "explorer": "https://basescan.org",
+    "app": "https://app.safe.global/transactions/history?safe=base:0x37Dd1341c168Cf89d640331fDb527E67478A678d",
+    "tokens": [
+      { "symbol": "ETH", "chain": "base", "address": "native", "decimals": 18, "price": "coingecko:ethereum" },
+      { "symbol": "USDC", "chain": "base", "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913", "decimals": 6, "price": "base:0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913" },
+      { "symbol": "AAVE", "chain": "base", "address": "0x63706e401c06ac8513145b7687A14804d17f814b", "decimals": 18, "price": "base:0x63706e401c06ac8513145b7687A14804d17f814b" },
+      { "symbol": "LINK", "chain": "base", "address": "0x88Fb150BDc53A65fe94Dea0c9BA0a6dAf8C6e196", "decimals": 18, "price": "base:0x88Fb150BDc53A65fe94Dea0c9BA0a6dAf8C6e196" },
+      { "symbol": "MORPHO", "chain": "base", "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842", "decimals": 18, "price": "base:0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842" },
+      { "symbol": "CRV", "chain": "base", "address": "0x8Ee73c484A26e0A5df2Ee2a4960B789967dd0415", "decimals": 18, "price": "base:0x8Ee73c484A26e0A5df2Ee2a4960B789967dd0415" },
+      { "symbol": "AERO", "chain": "base", "address": "0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee", "decimals": 18, "price": "base:0x940181a94A35A4569E4529A3CDfB74e38FD98631" },
+      { "symbol": "YO", "chain": "base", "address": "0x1925450f5e5fB974b0AaE1F3408cF5286FBD1A72", "decimals": 18 },
+      { "symbol": "yoBTC", "chain": "base", "address": "0xbCbc8cb4D1e8ED048a6276a5E94A3e952660BcbC", "decimals": 8, "price": "base:0xbCbc8cb4D1e8ED048a6276a5E94A3e952660BcbC" },
+      { "symbol": "sAERO Maxi", "chain": "base", "address": "0x1aF2695aA808dCf725B6B1Cffb482c8C32107CCE", "decimals": 18, "price": "base:0x940181a94A35A4569E4529A3CDfB74e38FD98631", "estimate": true },
+      { "symbol": "yoETH (Euler)", "chain": "base", "address": "0xf4480166d66CFb9c5E12C843A8F844F512989289", "decimals": 18, "price": "base:0x3A43AEC53490CB9Fa922847385D82fe25d0E9De7", "estimate": true },
+      { "symbol": "UNI", "chain": "eth", "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984", "decimals": 18, "price": "ethereum:0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984" },
+      { "symbol": "ETH", "chain": "eth", "address": "native", "decimals": 18, "price": "coingecko:ethereum" }
+    ],
+    "signers": [
+      { "name": "Parlan", "x": "bparlan", "address": "0xaD5d1F9e5B07ea8ABD262Ed16aAF21cfa9C8EB18" },
+      { "name": "Bahriyeli", "x": "_Three3B", "address": "0xD485d767F5fE963F842E65eb87a1d30E46216900" },
+      { "name": "0xBurak", "x": "0xburakEth", "address": "0x845584ae7213A9D38d6A96bCF7ea64d5F573157E" },
+      { "name": "Kem", "x": "k4m34rth", "address": "0x76aD8F84155eF88C6A78096a0f25e49BB3cAFd6C" },
+      { "name": "Sohto", "x": "soht0", "address": "0x67434E4F16fb70E59c91b8642522fAC5b0C292C1" },
+      { "address": "0x80ebf1121b09c33bd4f8095a366b57c04d3467dc" },
+      { "address": "0x071b288268d06010a9aabdda2ee20bdba70cc793" }
+    ]
+  },
+  "support": {
+    "statement": "I support BariaDAO: agents execute, humans decide. This signature gives no membership, token or spending permission.",
+    "schema": "0xf58b8b212ef75ee8cd7e8d803c37c03e0519890502d5e99ee2412aae1456cafe",
+    "recipient": "0x37Dd1341c168Cf89d640331fDb527E67478A678d",
+    "domain": { "name": "EAS Attestation", "version": "1.0.1", "chainId": 8453, "verifyingContract": "0x4200000000000000000000000000000000000021" },
+    "api": "https://base.easscan.org",
+    "view": "https://base.easscan.org/address/0x37Dd1341c168Cf89d640331fDb527E67478A678d"
+  },
+  "protocols": [
+    { "name": "Safe", "url": "https://safe.global", "logo": "safe" },
+    { "name": "Base", "url": "https://base.org", "logo": "base" },
+    { "name": "Arbitrum", "url": "https://arbitrum.io", "logo": "arbitrum" },
+    { "name": "Aerodrome", "url": "https://aerodrome.finance", "logo": "aerodrome" },
+    { "name": "CoW Swap", "url": "https://cow.fi", "logo": "cowswap" },
+    { "name": "Uniswap", "url": "https://uniswap.org", "logo": "uniswap" },
+    { "name": "YO", "url": "https://yo.xyz", "logo": "yo" },
+    { "name": "Aave", "url": "https://aave.com", "logo": "aave" },
+    { "name": "Morpho", "url": "https://morpho.org", "logo": "morpho" }
+  ],
+  "links": [
+    { "name": "X", "url": "https://x.com/bparlan", "icon": "x" },
+    { "name": "Telegram", "url": "https://t.me/bariadao", "icon": "telegram" },
+    { "name": "Discord", "url": "https://discord.gg/CYndkWzBhP", "icon": "discord" },
+    { "name": "GitHub", "url": "https://github.com/bparlan/baria", "icon": "github" },
+    { "name": "Email", "url": "mailto:bparlan@bparlan.com", "icon": "email" }
+  ]
+}

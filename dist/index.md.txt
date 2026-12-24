@@ -1,0 +1,111 @@
+# BariaDAO | Decentralised Collective Intelligence
+
+Source: https://baria.bparlan.com/
+
+> BariaDAO is the governance layer of the ParlanTech ecosystem. See the BariaSAFE treasury live on Base. Agents execute. Humans decide.
+
+Local for autonomy. Decentralised for coordination. Cloud for leverage.
+
+## Agents execute. Humans decide.
+
+BariaDAO is the governance layer of the ParlanTech ecosystem. We explore how people and AI agents can look after shared resources and a common treasury together. Technology should increase human agency, not dependence.
+
+## BariaSAFE
+
+Our shared treasury is a multi-signature Safe. On Base, where most of it is held, several signers must approve each transaction. Every transaction is public on-chain.
+
+- Treasury address: [0x37Dd1341c168Cf89d640331fDb527E67478A678d](https://basescan.org/address/0x37Dd1341c168Cf89d640331fDb527E67478A678d)
+- Total vault value: $383.44 (2026-12-24)
+- Signers: [Parlan](https://x.com/bparlan) […EB18](https://basescan.org/address/0xaD5d1F9e5B07ea8ABD262Ed16aAF21cfa9C8EB18), [Bahriyeli](https://x.com/_Three3B) […6900](https://basescan.org/address/0xD485d767F5fE963F842E65eb87a1d30E46216900), [0xBurak](https://x.com/0xburakEth) […157E](https://basescan.org/address/0x845584ae7213A9D38d6A96bCF7ea64d5F573157E), [Kem](https://x.com/k4m34rth) […Fd6C](https://basescan.org/address/0x76aD8F84155eF88C6A78096a0f25e49BB3cAFd6C), [Sohto](https://x.com/soht0) […92C1](https://basescan.org/address/0x67434E4F16fb70E59c91b8642522fAC5b0C292C1), […67dc](https://basescan.org/address/0x80ebf1121b09c33bd4f8095a366b57c04d3467dc), […c793](https://basescan.org/address/0x071b288268d06010a9aabdda2ee20bdba70cc793)
+- [Full history](https://app.safe.global/transactions/history?safe=base:0x37Dd1341c168Cf89d640331fDb527E67478A678d)
+
+### Vault value over time
+
+Weekly value in US dollars at the prices of each date, rebuilt from public transfers. Money moved in or out also changes the line. Assets with no price are left out.
+
+| Date | Value |
+|---|---|
+| 2025-10-02 | $109.07 |
+| 2025-10-30 | $345.18 |
+| 2025-11-27 | $294.44 |
+| 2025-12-25 | $275.87 |
+| 2026-01-22 | $280.67 |
+| 2026-02-19 | $234.55 |
+| 2026-03-19 | $246.98 |
+| 2026-04-16 | $256.56 |
+| 2026-05-14 | $264.99 |
+| 2026-06-11 | $234.36 |
+| 2026-07-09 | $237.09 |
+| 2026-08-06 | $198.60 |
+| 2026-09-03 | $257.29 |
+| 2026-10-01 | $320.21 |
+| 2026-10-29 | $280.59 |
+| 2026-11-26 | $388.35 |
+| 2026-12-24 | $383.44 |
+
+## Sign for Baria
+
+Add your wallet’s signature to show support. It is free: no gas and no transaction. Your address and signature become public and may be impossible to remove.
+
+What you sign: "I support BariaDAO: agents execute, humans decide. This signature gives no membership, token or spending permission."
+
+[See all on EAS](https://base.easscan.org/address/0x37Dd1341c168Cf89d640331fDb527E67478A678d)
+
+## Protocols we use
+
+Networks and protocols the treasury runs on, trades through or holds. Listing them does not imply a partnership.
+
+- [Safe](https://safe.global)
+- [Base](https://base.org)
+- [Arbitrum](https://arbitrum.io)
+- [Aerodrome](https://aerodrome.finance)
+- [CoW Swap](https://cow.fi)
+- [Uniswap](https://uniswap.org)
+- [YO](https://yo.xyz)
+- [Aave](https://aave.com)
+- [Morpho](https://morpho.org)
+
+## Roadmap
+
+Planned or being researched. None of this is available yet.
+
+- Governance: Community forum, proposals and voting.
+- Treasury tools: Market dashboard, vaults and rule-based rebalancing.
+- Long-term saving: Self-custodial planning for retirement and for the next generation.
+- Education: Lessons, a glossary and a newsletter.
+- Communication: Private messaging and public chat.
+- BariaRealm: Research into real-world assets and virtual events.
+
+## Questions
+
+### What is BariaDAO?
+
+A community project by Barış Parlan that explores how people and AI agents can look after shared money and resources together. It is early: the treasury is real and small, and most tools are still on the roadmap.
+
+### What is BariaSAFE?
+
+The BariaDAO treasury. It is a Safe multi-signature wallet: on Base, 2 of its 7 signers must approve a transaction. Anyone can check its balance and history on-chain.
+
+### Is there a BariaDAO token?
+
+No. Be careful with anyone who offers you one.
+
+### Can I deposit or invest?
+
+No. This page does not accept deposits. The tokens shown are held by the treasury and are not recommendations.
+
+### How can I take part?
+
+Join the Telegram or Discord group, or sign the support statement on this page with a wallet. Signing is free and does not move funds.
+
+## Join Baria
+
+Follow the updates, ask questions or build with us.
+
+- [X](https://x.com/bparlan)
+- [Telegram](https://t.me/bariadao)
+- [Discord](https://discord.gg/CYndkWzBhP)
+- [GitHub](https://github.com/bparlan/baria)
+- [Email](mailto:bparlan@bparlan.com)
+
+For information only. This page does not accept deposits and is not investment advice.
