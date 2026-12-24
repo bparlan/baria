@@ -16,7 +16,7 @@ Source: https://baria.bparlan.com/el/
 
 - Διεύθυνση ταμείου: [0x37Dd1341c168Cf89d640331fDb527E67478A678d](https://basescan.org/address/0x37Dd1341c168Cf89d640331fDb527E67478A678d)
 - Συνολική αξία ταμείου: $383.44 (2026-12-24)
-- Υπογράφοντες: [Parlan](https://x.com/bparlan) […EB18](https://basescan.org/address/0xaD5d1F9e5B07ea8ABD262Ed16aAF21cfa9C8EB18), [Bahriyeli](https://x.com/_Three3B) […6900](https://basescan.org/address/0xD485d767F5fE963F842E65eb87a1d30E46216900), [0xBurak](https://x.com/0xburakEth) […157E](https://basescan.org/address/0x845584ae7213A9D38d6A96bCF7ea64d5F573157E), [Kem](https://x.com/k4m34rth) […Fd6C](https://basescan.org/address/0x76aD8F84155eF88C6A78096a0f25e49BB3cAFd6C), [Sohto](https://x.com/soht0) […92C1](https://basescan.org/address/0x67434E4F16fb70E59c91b8642522fAC5b0C292C1), […67dc](https://basescan.org/address/0x80ebf1121b09c33bd4f8095a366b57c04d3467dc), […c793](https://basescan.org/address/0x071b288268d06010a9aabdda2ee20bdba70cc793)
+- Υπογράφοντες: [Parlan](https://x.com/bparlan) […EB18](https://basescan.org/address/0xaD5d1F9e5B07ea8ABD262Ed16aAF21cfa9C8EB18), [Bahriyeli](https://x.com/_Three3B) […6900](https://basescan.org/address/0xD485d767F5fE963F842E65eb87a1d30E46216900), [0xBurak](https://x.com/0xburakEth) […157E](https://basescan.org/address/0x845584ae7213A9D38d6A96bCF7ea64d5F573157E), [Kam](https://x.com/k4m34rth) […Fd6C](https://basescan.org/address/0x76aD8F84155eF88C6A78096a0f25e49BB3cAFd6C), [Sohto](https://x.com/soht0) […92C1](https://basescan.org/address/0x67434E4F16fb70E59c91b8642522fAC5b0C292C1), […67dc](https://basescan.org/address/0x80ebf1121b09c33bd4f8095a366b57c04d3467dc), […c793](https://basescan.org/address/0x071b288268d06010a9aabdda2ee20bdba70cc793)
 - [Πλήρες ιστορικό](https://app.safe.global/transactions/history?safe=base:0x37Dd1341c168Cf89d640331fDb527E67478A678d)
 
 ### Η αξία του ταμείου στον χρόνο
@@ -98,7 +98,7 @@ Source: https://baria.bparlan.com/el/
 
 Μπείτε στην ομάδα στο Telegram ή στο Discord, ή υπογράψτε το κείμενο στήριξης αυτής της σελίδας με ένα πορτοφόλι. Η υπογραφή είναι δωρεάν και δεν μετακινεί χρήματα.
 
-## Γίνετε μέλος της Baria
+## Ελάτε στην Baria
 
 Ακολουθήστε τα νέα, κάντε ερωτήσεις ή δημιουργήστε μαζί μας.
 

@@ -75,7 +75,7 @@
     "description": "See what tokens of on-chain infrastructure projects such as Chainlink, Uniswap and Aave could be worth, what the projects earn today, and what must go right.",
     "h1": "Own the Rails",
     "subtitle": "A calculator for crypto infrastructure",
-    "intro": "The rails are the systems finance runs on. If more of finance moves to blockchains, the projects that carry it could grow with it. Test that idea here: choose projects, an amount and a future. Holding a token is not the same as owning a company.",
+    "intro": "The rails are the systems finance runs on. If more of finance moves to blockchains, the projects that carry it could grow with it. Test that idea here: choose projects, an amount and a future.",
     "back": "Back to BariaDAO",
     "form": "Your test",
     "start": "Start with ($)",
@@ -104,7 +104,7 @@
     "result": "Result after {years} years",
     "paid": "You put in",
     "real": "In today’s money, after 3% inflation a year",
-    "monthlyIncome": "At 4% a year, this would pay {amount} a month in today’s money.",
+    "monthlyIncome": "Taking out 4% a year would give {amount} a month in today’s money.",
     "chart": "Value over time",
     "chartNote": "A smooth line is a simplification. These tokens have often lost more than 80% on the way.",
     "needTitle": "What would have to be true",
@@ -126,7 +126,7 @@
       "Not included: taxes, fees, hacks and mistakes with your own keys."
     ],
     "pastTitle": "What the last five years showed",
-    "pastBody": "Five years ago, {then} was held in on-chain finance. Today it is {now}. Useful projects grew, but most of these tokens lost value. The idea may still turn out right, but the past does not prove it.",
+    "pastBody": "Five years ago, {then} was held in on-chain finance. Today it is {now}. Some projects grew, but most of these tokens lost value. The idea may still turn out right, but the past does not prove it.",
     "pastHead": [
       "Token",
       "5 years ago",
@@ -138,6 +138,7 @@
     "factsBody": "What each one does, what it earns and how that reaches the token. Income is for the last 12 months.",
     "labels": {
       "role": "Works like",
+      "owns": "What holding it gives you",
       "route": "How value reaches the token",
       "revenue": "Project income",
       "holders": "Used to buy, burn or pay tokens",
@@ -154,38 +155,44 @@
     "info": {
       "bitcoin": {
         "role": "Digital gold",
+        "owns": "The coin itself. No income and no vote.",
         "route": "It has no income. Its value rests on limited supply and on people wanting to hold it.",
         "risk": "Demand can fall, and nothing is paid while you wait."
       },
       "ethereum": {
         "role": "A settlement network",
+        "owns": "It pays network fees and can be staked for rewards. No formal vote on changes.",
         "route": "Users pay fees in ETH and part of them is destroyed. Stakers earn rewards.",
         "risk": "Cheaper networks built on top now pay it very little."
       },
       "chainlink": {
         "role": "A data provider for markets",
+        "owns": "It can be staked for a reward when places are free. No vote and no direct share of income.",
         "route": "Income is used to buy LINK for a reserve. Stakers earn a separate reward, but places are limited.",
         "risk": "Many new tokens still enter the market."
       },
       "uniswap": {
         "role": "An exchange",
+        "owns": "Votes on the project’s rules, fees and treasury. No direct payment, but destroyed tokens make yours a larger share.",
         "route": "Part of the trading fees is used to destroy UNI.",
         "risk": "Traders can move to a cheaper exchange quickly."
       },
       "aave": {
         "role": "A bank for loans",
+        "owns": "Votes on the project’s rules and treasury. No direct payment.",
         "route": "Income goes to a shared treasury, which can buy AAVE. The data shows no purchases since May 2026.",
         "risk": "Bad loans or an attack can cause losses."
       },
       "morpho": {
         "role": "Lending infrastructure",
+        "owns": "Votes on the project, including whether to switch on its fee. No income today.",
         "route": "Nothing reaches the token today. Holders could vote to switch on a fee.",
         "risk": "The project can grow while the token earns nothing."
       }
     },
     "risk": "Main risk",
     "noteTitle": "Please read this",
-    "note": "BariaSAFE holds tokens of most of these projects, so we are not neutral. This is a teaching tool with invented futures. It is not a forecast, an offer or investment advice. You can lose everything. What you enter stays in your browser.",
+    "note": "BariaSAFE holds tokens of most of these projects, so we are not neutral. The futures are expectations built on data and on the assumptions listed above, not promises. This is information, not an offer or investment advice. You can lose everything. What you enter stays in your browser.",
     "sources": "Sources",
     "date": "Data from {date}",
     "home": {

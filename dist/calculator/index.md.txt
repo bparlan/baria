@@ -4,7 +4,7 @@ Source: https://baria.bparlan.com/calculator/
 
 > See what tokens of on-chain infrastructure projects such as Chainlink, Uniswap and Aave could be worth, what the projects earn today, and what must go right.
 
-The rails are the systems finance runs on. If more of finance moves to blockchains, the projects that carry it could grow with it. Test that idea here: choose projects, an amount and a future. Holding a token is not the same as owning a company.
+The rails are the systems finance runs on. If more of finance moves to blockchains, the projects that carry it could grow with it. Test that idea here: choose projects, an amount and a future.
 
 ## How it is calculated
 
@@ -22,7 +22,7 @@ The rails are the systems finance runs on. If more of finance moves to blockchai
 
 ## What the last five years showed
 
-Five years ago, $170B was held in on-chain finance. Today it is $60.2B. Useful projects grew, but most of these tokens lost value. The idea may still turn out right, but the past does not prove it.
+Five years ago, $170B was held in on-chain finance. Today it is $60.2B. Some projects grew, but most of these tokens lost value. The idea may still turn out right, but the past does not prove it.
 
 | Token | 5 years ago | Today | Change |
 |---|---|---|---|
@@ -40,6 +40,7 @@ What each one does, what it earns and how that reaches the token. Income is for 
 ### Bitcoin (BTC)
 
 - Works like: Digital gold
+- What holding it gives you: The coin itself. No income and no vote.
 - How value reaches the token: It has no income. Its value rests on limited supply and on people wanting to hold it.
 - Main risk: Demand can fall, and nothing is paid while you wait.
 - Market value: $985B
@@ -52,6 +53,7 @@ What each one does, what it earns and how that reaches the token. Income is for 
 ### Ethereum (ETH)
 
 - Works like: A settlement network
+- What holding it gives you: It pays network fees and can be staked for rewards. No formal vote on changes.
 - How value reaches the token: Users pay fees in ETH and part of them is destroyed. Stakers earn rewards.
 - Main risk: Cheaper networks built on top now pay it very little.
 - Market value: $190B
@@ -65,6 +67,7 @@ What each one does, what it earns and how that reaches the token. Income is for 
 ### Chainlink (LINK)
 
 - Works like: A data provider for markets
+- What holding it gives you: It can be staked for a reward when places are free. No vote and no direct share of income.
 - How value reaches the token: Income is used to buy LINK for a reserve. Stakers earn a separate reward, but places are limited.
 - Main risk: Many new tokens still enter the market.
 - Market value: $6.15B
@@ -78,6 +81,7 @@ What each one does, what it earns and how that reaches the token. Income is for 
 ### Uniswap (UNI)
 
 - Works like: An exchange
+- What holding it gives you: Votes on the project’s rules, fees and treasury. No direct payment, but destroyed tokens make yours a larger share.
 - How value reaches the token: Part of the trading fees is used to destroy UNI.
 - Main risk: Traders can move to a cheaper exchange quickly.
 - Market value: $2.68B
@@ -91,6 +95,7 @@ What each one does, what it earns and how that reaches the token. Income is for 
 ### Aave (AAVE)
 
 - Works like: A bank for loans
+- What holding it gives you: Votes on the project’s rules and treasury. No direct payment.
 - How value reaches the token: Income goes to a shared treasury, which can buy AAVE. The data shows no purchases since May 2026.
 - Main risk: Bad loans or an attack can cause losses.
 - Market value: $1.45B
@@ -104,6 +109,7 @@ What each one does, what it earns and how that reaches the token. Income is for 
 ### Morpho (MORPHO)
 
 - Works like: Lending infrastructure
+- What holding it gives you: Votes on the project, including whether to switch on its fee. No income today.
 - How value reaches the token: Nothing reaches the token today. Holders could vote to switch on a fee.
 - Main risk: The project can grow while the token earns nothing.
 - Market value: $1.09B
@@ -115,7 +121,7 @@ What each one does, what it earns and how that reaches the token. Income is for 
 
 ## Please read this
 
-BariaSAFE holds tokens of most of these projects, so we are not neutral. This is a teaching tool with invented futures. It is not a forecast, an offer or investment advice. You can lose everything. What you enter stays in your browser.
+BariaSAFE holds tokens of most of these projects, so we are not neutral. The futures are expectations built on data and on the assumptions listed above, not promises. This is information, not an offer or investment advice. You can lose everything. What you enter stays in your browser.
 
 Data from 2026-12-24
 

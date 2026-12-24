@@ -19,6 +19,7 @@ export function renderCalculator({ lang, t, site, calculator, facts, icons, vers
     return `      <div class="box project">
         <h3>${esc(p.name)} <span class="mono">${p.symbol}</span></h3>
         <p><b>${esc(l.role)}:</b> ${esc(info.role)}</p>
+        <p><b>${esc(l.owns)}:</b> ${esc(info.owns)}</p>
         <p><b>${esc(l.route)}:</b> ${esc(info.route)}</p>
         <p><b>${esc(c.risk)}:</b> ${esc(info.risk)}</p>
         <dl>
