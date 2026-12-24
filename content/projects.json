@@ -1,74 +1,74 @@
 {
   "date": "2026-12-24",
   "sector": {
-    "now": 60238420681,
+    "now": 60335185418,
     "past": 170248031682
   },
   "facts": {
     "bitcoin": {
-      "price": 48940,
-      "marketCap": 984896023490,
+      "price": 49087,
+      "marketCap": 987842451300,
       "supply": 20124390.625,
       "maxSupply": 21000000,
       "supplyGrowth": 0.76,
       "revenue": null,
       "toHolders": null,
-      "price1y": 87400.60084818323,
-      "price5y": 51063.95822590254
+      "price1y": 87322.63172475321,
+      "price5y": 50974.70563250357
     },
     "ethereum": {
-      "price": 1554.46,
-      "marketCap": 190159987896,
+      "price": 1557.46,
+      "marketCap": 190527657343,
       "supply": 122332152.42829268,
       "maxSupply": null,
       "supplyGrowth": 0.83,
       "revenue": 54988338,
       "toHolders": 54988338,
-      "price1y": 2940.3491843597526,
-      "price5y": 4095.369743682822
+      "price1y": 2940.206597956857,
+      "price5y": 4089.652742621086
     },
     "chainlink": {
-      "price": 7.9,
-      "marketCap": 6145037948,
+      "price": 7.91,
+      "marketCap": 6158089708,
       "supply": 778099970.424884,
       "maxSupply": 1000000000,
       "supplyGrowth": 9.88,
       "revenue": 58598986,
       "toHolders": 58598986,
-      "price1y": 12.217578755169306,
-      "price5y": 22.07619008408787
+      "price1y": 12.182538838435217,
+      "price5y": 22.05211524499184
     },
     "uniswap": {
-      "price": 4.43,
-      "marketCap": 2684805597,
+      "price": 4.44,
+      "marketCap": 2687048292,
       "supply": 605419632.0275135,
       "maxSupply": 883704265.4297156,
       "supplyGrowth": 0.92,
       "revenue": 72732927,
       "toHolders": 72732927,
-      "price1y": 5.859798228152513,
-      "price5y": 18.030184071089785
+      "price1y": 5.827794202253701,
+      "price5y": 17.972569303123098
     },
     "aave": {
-      "price": 93.92,
-      "marketCap": 1450723455,
-      "supply": 15446979.80188817,
+      "price": 94.28,
+      "marketCap": 1456387055,
+      "supply": 15446979.82185228,
       "maxSupply": 16000000,
       "supplyGrowth": 1.61,
       "revenue": 100010110,
       "toHolders": 13258843,
-      "price1y": 149.12167322569516,
-      "price5y": 273.5660677229238
+      "price1y": 148.7594676584933,
+      "price5y": 275.5202977022896
     },
     "morpho": {
-      "price": 1.53,
-      "marketCap": 1085590836,
-      "supply": 710234400.5931933,
+      "price": 1.54,
+      "marketCap": 1094731353,
+      "supply": 710235311.6866056,
       "maxSupply": 1000000000,
       "supplyGrowth": 31.12,
       "revenue": 0,
       "toHolders": 0,
-      "price1y": 1.1532382650192317,
+      "price1y": 1.1526496131414974,
       "price5y": null
     }
   }

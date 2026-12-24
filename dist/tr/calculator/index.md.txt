@@ -22,16 +22,16 @@ Source: https://baria.bparlan.com/tr/calculator/
 
 ## Son beş yıl ne gösterdi?
 
-Beş yıl önce zincir üstü finansta $170B vardı. Bugün $60.2B var. Bazı projeler büyüdü ama bu tokenların çoğu değer kaybetti. Fikir yine de doğru çıkabilir, ancak geçmiş bunu kanıtlamıyor.
+Beş yıl önce zincir üstü finansta $170B vardı. Bugün $60.3B var. Bazı projeler büyüdü ama bu tokenların çoğu değer kaybetti. Fikir yine de doğru çıkabilir, ancak geçmiş bunu kanıtlamıyor.
 
 | Token | 5 yıl önce | Bugün | Değişim |
 |---|---|---|---|
-| BTC | $51063.96 | $48940 | -4% |
-| ETH | $4095.37 | $1554.46 | -62% |
-| LINK | $22.08 | $7.9 | -64% |
-| UNI | $18.03 | $4.43 | -75% |
-| AAVE | $273.57 | $93.92 | -66% |
-| MORPHO | fiyat yok | $1.53 | – |
+| BTC | $50974.71 | $49087 | -4% |
+| ETH | $4089.65 | $1557.46 | -62% |
+| LINK | $22.05 | $7.91 | -64% |
+| UNI | $17.97 | $4.44 | -75% |
+| AAVE | $275.52 | $94.28 | -66% |
+| MORPHO | fiyat yok | $1.54 | – |
 
 ## Projeler
 
@@ -43,7 +43,7 @@ Her biri ne yapıyor, ne kazanıyor ve bu tokena nasıl yansıyor? Gelirler son 
 - Sahibine ne sağlar: Paranın kendisi. Geliri ve oy hakkı yoktur.
 - Değer tokena nasıl ulaşır: Geliri yoktur. Değeri sınırlı arzına ve insanların onu elinde tutmak istemesine dayanır.
 - Ana risk: Talep azalabilir ve beklerken hiçbir ödeme yapılmaz.
-- Piyasa değeri: $985B
+- Piyasa değeri: $988B
 - Proje geliri: yok
 - Token alımı, yakımı veya ödemesi için kullanılan: yok
 - Son bir yılda yeni token: 0.76%
@@ -56,10 +56,10 @@ Her biri ne yapıyor, ne kazanıyor ve bu tokena nasıl yansıyor? Gelirler son 
 - Sahibine ne sağlar: Ağ ücretlerini öder ve ödül için stake edilebilir. Değişikliklerde resmî bir oy hakkı yoktur.
 - Değer tokena nasıl ulaşır: Kullanıcılar ücretleri ETH ile öder ve bir bölümü yakılır (yok edilir). Stake edenler ödül kazanır.
 - Ana risk: Üzerine kurulan ucuz ağlar artık ona çok az ödüyor.
-- Piyasa değeri: $190B
+- Piyasa değeri: $191B
 - Proje geliri: $55M
 - Token alımı, yakımı veya ödemesi için kullanılan: $55M
-- Piyasa değeri ÷ gelir: 3458 kat
+- Piyasa değeri ÷ gelir: 3465 kat
 - Son bir yılda yeni token: 0.83%
 - Stake ödülü: 2.8%
 - [Bankanın 2030 tahmini](https://finance.yahoo.com/news/ether-hit-40-000-2030-151200956.html): $40000
@@ -70,7 +70,7 @@ Her biri ne yapıyor, ne kazanıyor ve bu tokena nasıl yansıyor? Gelirler son 
 - Sahibine ne sağlar: Yer olduğunda ödül için stake edilebilir. Oy hakkı ve gelirden doğrudan pay yoktur.
 - Değer tokena nasıl ulaşır: Gelir, bir rezerv için LINK almakta kullanılır. Stake edenler ayrı bir ödül kazanır ama yer sınırlıdır.
 - Ana risk: Piyasaya hâlâ çok sayıda yeni token giriyor.
-- Piyasa değeri: $6.15B
+- Piyasa değeri: $6.16B
 - Proje geliri: $58.6M
 - Token alımı, yakımı veya ödemesi için kullanılan: $58.6M
 - Piyasa değeri ÷ gelir: 105 kat
@@ -84,7 +84,7 @@ Her biri ne yapıyor, ne kazanıyor ve bu tokena nasıl yansıyor? Gelirler son 
 - Sahibine ne sağlar: Projenin kuralları, ücretleri ve hazinesi için oy hakkı. Doğrudan ödeme yoktur, ancak yakılan tokenlar senin payını büyütür.
 - Değer tokena nasıl ulaşır: İşlem ücretlerinin bir bölümü UNI yakmak için kullanılır.
 - Ana risk: Kullanıcılar hızla daha ucuz bir borsaya geçebilir.
-- Piyasa değeri: $2.68B
+- Piyasa değeri: $2.69B
 - Proje geliri: $72.7M
 - Token alımı, yakımı veya ödemesi için kullanılan: $72.7M
 - Piyasa değeri ÷ gelir: 37 kat
@@ -98,7 +98,7 @@ Her biri ne yapıyor, ne kazanıyor ve bu tokena nasıl yansıyor? Gelirler son 
 - Sahibine ne sağlar: Projenin kuralları ve hazinesi için oy hakkı. Doğrudan ödeme yoktur.
 - Değer tokena nasıl ulaşır: Gelir, AAVE satın alabilen ortak bir hazineye gider. Verilere göre Mayıs 2026’dan beri alım yok.
 - Ana risk: Batık krediler veya bir saldırı zarara yol açabilir.
-- Piyasa değeri: $1.45B
+- Piyasa değeri: $1.46B
 - Proje geliri: $100M
 - Token alımı, yakımı veya ödemesi için kullanılan: $13.3M
 - Piyasa değeri ÷ gelir: 15 kat

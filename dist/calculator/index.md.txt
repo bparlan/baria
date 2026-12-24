@@ -22,16 +22,16 @@ The rails are the systems finance runs on. If more of finance moves to blockchai
 
 ## What the last five years showed
 
-Five years ago, $170B was held in on-chain finance. Today it is $60.2B. Some projects grew, but most of these tokens lost value. The idea may still turn out right, but the past does not prove it.
+Five years ago, $170B was held in on-chain finance. Today it is $60.3B. Some projects grew, but most of these tokens lost value. The idea may still turn out right, but the past does not prove it.
 
 | Token | 5 years ago | Today | Change |
 |---|---|---|---|
-| BTC | $51063.96 | $48940 | -4% |
-| ETH | $4095.37 | $1554.46 | -62% |
-| LINK | $22.08 | $7.9 | -64% |
-| UNI | $18.03 | $4.43 | -75% |
-| AAVE | $273.57 | $93.92 | -66% |
-| MORPHO | not traded | $1.53 | – |
+| BTC | $50974.71 | $49087 | -4% |
+| ETH | $4089.65 | $1557.46 | -62% |
+| LINK | $22.05 | $7.91 | -64% |
+| UNI | $17.97 | $4.44 | -75% |
+| AAVE | $275.52 | $94.28 | -66% |
+| MORPHO | not traded | $1.54 | – |
 
 ## The projects
 
@@ -43,7 +43,7 @@ What each one does, what it earns and how that reaches the token. Income is for 
 - What holding it gives you: The coin itself. No income and no vote.
 - How value reaches the token: It has no income. Its value rests on limited supply and on people wanting to hold it.
 - Main risk: Demand can fall, and nothing is paid while you wait.
-- Market value: $985B
+- Market value: $988B
 - Project income: none
 - Used to buy, burn or pay tokens: none
 - New tokens in the last year: 0.76%
@@ -56,10 +56,10 @@ What each one does, what it earns and how that reaches the token. Income is for 
 - What holding it gives you: It pays network fees and can be staked for rewards. No formal vote on changes.
 - How value reaches the token: Users pay fees in ETH and part of them is destroyed. Stakers earn rewards.
 - Main risk: Cheaper networks built on top now pay it very little.
-- Market value: $190B
+- Market value: $191B
 - Project income: $55M
 - Used to buy, burn or pay tokens: $55M
-- Market value ÷ income: 3458 times
+- Market value ÷ income: 3465 times
 - New tokens in the last year: 0.83%
 - Staking reward: 2.8%
 - [Bank forecast for 2030](https://finance.yahoo.com/news/ether-hit-40-000-2030-151200956.html): $40000
@@ -70,7 +70,7 @@ What each one does, what it earns and how that reaches the token. Income is for 
 - What holding it gives you: It can be staked for a reward when places are free. No vote and no direct share of income.
 - How value reaches the token: Income is used to buy LINK for a reserve. Stakers earn a separate reward, but places are limited.
 - Main risk: Many new tokens still enter the market.
-- Market value: $6.15B
+- Market value: $6.16B
 - Project income: $58.6M
 - Used to buy, burn or pay tokens: $58.6M
 - Market value ÷ income: 105 times
@@ -84,7 +84,7 @@ What each one does, what it earns and how that reaches the token. Income is for 
 - What holding it gives you: Votes on the project’s rules, fees and treasury. No direct payment, but destroyed tokens make yours a larger share.
 - How value reaches the token: Part of the trading fees is used to destroy UNI.
 - Main risk: Traders can move to a cheaper exchange quickly.
-- Market value: $2.68B
+- Market value: $2.69B
 - Project income: $72.7M
 - Used to buy, burn or pay tokens: $72.7M
 - Market value ÷ income: 37 times
@@ -98,7 +98,7 @@ What each one does, what it earns and how that reaches the token. Income is for 
 - What holding it gives you: Votes on the project’s rules and treasury. No direct payment.
 - How value reaches the token: Income goes to a shared treasury, which can buy AAVE. The data shows no purchases since May 2026.
 - Main risk: Bad loans or an attack can cause losses.
-- Market value: $1.45B
+- Market value: $1.46B
 - Project income: $100M
 - Used to buy, burn or pay tokens: $13.3M
 - Market value ÷ income: 15 times
