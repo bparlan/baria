@@ -28,6 +28,8 @@ npm test
 
 This rebuilds `dist/`, which is the published site, then checks that the languages match and that internal links resolve. `npm run build` only rebuilds. `npm run history` refreshes the chart data from public sources, then rebuilds; run it every week or so. `npm run projects` does the same for the calculator, in about two minutes. The page adds today's value by itself. Commit `dist/` along with your changes.
 
+GitHub does this every Monday (`.github/workflows/refresh.yml`): it refreshes both, runs the tests and commits the result. The run fails, and GitHub sends an email, if the Safe holds a token worth more than $1 that `site.json` does not list. Staking rates and bank targets stay manual.
+
 ## Own the Rails, the calculator
 
 `src/model.js` holds all the maths and `test/model.test.mjs` checks it. It multiplies sector growth, the share of it that reaches the token, new token supply and staking rewards. The results are invented futures, not forecasts: keep the past prices, the risks and the note about BariaSAFE's own holdings on the page.

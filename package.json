@@ -8,6 +8,7 @@
     "build": "node build.mjs",
     "history": "node scripts/history.mjs && node build.mjs",
     "projects": "node scripts/projects.mjs && node build.mjs",
+    "check-tokens": "node scripts/check-tokens.mjs",
     "indexnow": "node scripts/indexnow.mjs",
     "test": "node --test test/*.test.mjs"
   }

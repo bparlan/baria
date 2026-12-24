@@ -75,6 +75,7 @@ export function calculatorText({ lang, t, site, calculator, facts }) {
         `### ${p.name} (${p.symbol})`,
         list([
           `${l.role}: ${c.info[p.id].role}`,
+          `${l.owns}: ${c.info[p.id].owns}`,
           `${l.route}: ${c.info[p.id].route}`,
           `${c.risk}: ${c.info[p.id].risk}`,
           `${l.cap}: ${big(f.marketCap)}`,
