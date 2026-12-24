@@ -1,0 +1,122 @@
+# Own the Rails: Kripto Altyapı Hesaplayıcısı | BariaDAO
+
+Source: https://baria.bparlan.com/tr/calculator/
+
+> Chainlink, Uniswap ve Aave gibi zincir üstü altyapı projelerinin tokenları ne kadar edebilir, projeler bugün ne kazanıyor ve bunun için neler gerçekleşmeli?
+
+“Rails”, yani raylar, finansın üzerinde çalıştığı sistemlerdir. Finansın daha büyük bir bölümü blokzincirlere taşınırsa, onu taşıyan projeler de büyüyebilir. Bu fikri burada sına: projeleri, tutarı ve bir gelecek seç. Token sahibi olmak, bir şirkete ortak olmak değildir.
+
+## Nasıl hesaplanıyor?
+
+- Sektör büyümesi: zincir üstü finansın büyüme hızı. Hızlı büyüme kalıcı olmadığından yıllık oran her beş yılda yarıya iner.
+- Tokena yansıyan pay: bir proje başarılı olurken tokenı başarılı olmayabilir.
+- Yeni tokenlar: arz, üst sınırına kadar geçen yılki hızla artar. Bu, her bir tokenın değerini düşürür.
+- Stake: ödül veren projelerde ödüller tokenlarına eklenir. Oranlar değişebilir.
+- Enflasyon: para zamanla değer kaybeder. İkinci sonuçtan yılda %3 düşülür, böylece bugünkü fiyatlarla karşılaştırabilirsin.
+- Dahil olmayanlar: vergiler, ücretler, saldırılar ve kendi anahtarlarınla yapacağın hatalar.
+
+- Geçmiş tekrarlanır: Her tokenın fiyatı son beş yıldaki gibi değişmeye devam eder. Beş yıllık fiyatı olmayanlar için diğerlerinin ortalaması kullanılır.
+- Yavaş büyüme: Zincir üstü finans yılda %10 büyür. Bunun yarısı tokenlara yansır.
+- Güçlü büyüme: Zincir üstü finans yılda %40 büyür. Bunun dörtte üçü tokenlara yansır.
+- Banka hedefleri: Her token, Standard Chartered’ın 2030 sonu için tahmin ettiği fiyata ulaşır ve orada kalır.
+
+## Son beş yıl ne gösterdi?
+
+Beş yıl önce zincir üstü finansta $170B vardı. Bugün $60.2B var. Yararlı projeler büyüdü ama bu tokenların çoğu değer kaybetti. Fikir yine de doğru çıkabilir, ancak geçmiş bunu kanıtlamıyor.
+
+| Token | 5 yıl önce | Bugün | Değişim |
+|---|---|---|---|
+| BTC | $51063.96 | $48940 | -4% |
+| ETH | $4095.37 | $1554.46 | -62% |
+| LINK | $22.08 | $7.9 | -64% |
+| UNI | $18.03 | $4.43 | -75% |
+| AAVE | $273.57 | $93.92 | -66% |
+| MORPHO | fiyat yok | $1.53 | – |
+
+## Projeler
+
+Her biri ne yapıyor, ne kazanıyor ve bu tokena nasıl yansıyor? Gelirler son 12 aya aittir.
+
+### Bitcoin (BTC)
+
+- Benzediği yapı: Dijital altın
+- Değer tokena nasıl ulaşır: Geliri yoktur. Değeri sınırlı arzına ve insanların onu elinde tutmak istemesine dayanır.
+- Ana risk: Talep azalabilir ve beklerken hiçbir ödeme yapılmaz.
+- Piyasa değeri: $985B
+- Proje geliri: yok
+- Token alımı, yakımı veya ödemesi için kullanılan: yok
+- Son bir yılda yeni token: 0.76%
+- Stake ödülü: yok
+- [Bankanın 2030 tahmini](https://finance.yahoo.com/markets/crypto/articles/standard-chartered-bank-predicts-500k-105132729.html): $500000
+
+### Ethereum (ETH)
+
+- Benzediği yapı: Takas ve mutabakat ağı
+- Değer tokena nasıl ulaşır: Kullanıcılar ücretleri ETH ile öder ve bir bölümü yok edilir. Stake edenler ödül kazanır.
+- Ana risk: Üzerine kurulan ucuz ağlar artık ona çok az ödüyor.
+- Piyasa değeri: $190B
+- Proje geliri: $55M
+- Token alımı, yakımı veya ödemesi için kullanılan: $55M
+- Piyasa değeri ÷ gelir: 3458 kat
+- Son bir yılda yeni token: 0.83%
+- Stake ödülü: 2.8%
+- [Bankanın 2030 tahmini](https://finance.yahoo.com/news/ether-hit-40-000-2030-151200956.html): $40000
+
+### Chainlink (LINK)
+
+- Benzediği yapı: Piyasalar için veri sağlayıcısı
+- Değer tokena nasıl ulaşır: Gelir, bir rezerv için LINK almakta kullanılır. Stake edenler ayrı bir ödül kazanır ama yer sınırlıdır.
+- Ana risk: Piyasaya hâlâ çok sayıda yeni token giriyor.
+- Piyasa değeri: $6.15B
+- Proje geliri: $58.6M
+- Token alımı, yakımı veya ödemesi için kullanılan: $58.6M
+- Piyasa değeri ÷ gelir: 105 kat
+- Son bir yılda yeni token: 9.88%
+- Stake ödülü: 4.3%
+- [Bankanın 2030 tahmini](https://finance.yahoo.com/markets/crypto/articles/standard-chartered-sees-4t-tokenization-101906337.html): $200
+
+### Uniswap (UNI)
+
+- Benzediği yapı: Borsa
+- Değer tokena nasıl ulaşır: İşlem ücretlerinin bir bölümü UNI yok etmek için kullanılır.
+- Ana risk: Yatırımcılar hızla daha ucuz bir borsaya geçebilir.
+- Piyasa değeri: $2.68B
+- Proje geliri: $72.7M
+- Token alımı, yakımı veya ödemesi için kullanılan: $72.7M
+- Piyasa değeri ÷ gelir: 37 kat
+- Son bir yılda yeni token: 0.92%
+- Stake ödülü: yok
+- [Bankanın 2030 tahmini](https://cryptonews.net/news/altcoins/33273228/): $100
+
+### Aave (AAVE)
+
+- Benzediği yapı: Kredi bankası
+- Değer tokena nasıl ulaşır: Gelir, AAVE satın alabilen ortak bir hazineye gider. Verilere göre Mayıs 2026’dan beri alım yok.
+- Ana risk: Batık krediler veya bir saldırı zarara yol açabilir.
+- Piyasa değeri: $1.45B
+- Proje geliri: $100M
+- Token alımı, yakımı veya ödemesi için kullanılan: $13.3M
+- Piyasa değeri ÷ gelir: 15 kat
+- Son bir yılda yeni token: 1.61%
+- Stake ödülü: yok
+- [Bankanın 2030 tahmini](https://cryptonews.net/news/altcoins/33273228/): $3500
+
+### Morpho (MORPHO)
+
+- Benzediği yapı: Kredi altyapısı
+- Değer tokena nasıl ulaşır: Bugün tokena hiçbir şey ulaşmıyor. Sahipleri oylamayla bir ücreti devreye alabilir.
+- Ana risk: Token hiçbir şey kazanmazken proje büyüyebilir.
+- Piyasa değeri: $1.09B
+- Proje geliri: yok
+- Token alımı, yakımı veya ödemesi için kullanılan: yok
+- Son bir yılda yeni token: 31.12%
+- Stake ödülü: yok
+- [Bankanın 2030 tahmini](https://cryptonews.net/news/altcoins/33273228/): $60
+
+## Lütfen oku
+
+BariaSAFE bu projelerin çoğunun tokenlarını tutuyor, yani tarafsız değiliz. Bu, varsayımsal geleceklerle çalışan bir öğrenme aracıdır. Tahmin, teklif veya yatırım tavsiyesi değildir. Paranın tamamını kaybedebilirsin. Girdiğin bilgiler tarayıcında kalır.
+
+Veri tarihi: 2026-12-24
+
+Kaynaklar: [DefiLlama](https://defillama.com), [CoinGecko](https://www.coingecko.com), [BCG and Ripple, Tokenized Assets](https://media-publications.bcg.com/Tokenized-Assets.pdf)

@@ -1,0 +1,259 @@
+{
+  "title": "BariaDAO | Merkeziyetsiz Kolektif Zekâ",
+  "description": "BariaDAO, ParlanTech ekosisteminin yönetişim katmanıdır. BariaSAFE hazinesini Base üzerinde canlı izleyin. Ajanlar uygular. İnsanlar karar verir.",
+  "skip": "İçeriğe geç",
+  "slogan": "Merkeziyetsiz Kolektif Zekâ",
+  "motto": [
+    "Özerklik için yerel.",
+    "Koordinasyon için merkeziyetsiz.",
+    "Güç çarpanı olarak bulut."
+  ],
+  "banner": [
+    "Kolektif",
+    "Zekâ"
+  ],
+  "support": {
+    "title": "Baria için imzala",
+    "body": "Desteğini göstermek için cüzdanınla imza at. Ücretsizdir: gas ücreti ve işlem yoktur. Adresin ve imzan herkese açık olur ve silinmesi mümkün olmayabilir.",
+    "textLabel": "İmzaladığın metin (İngilizce)",
+    "walletNote": "Metnin anlamı: “BariaDAO’yu destekliyorum: ajanlar uygular, insanlar karar verir. Bu imza üyelik, token veya harcama izni vermez.” Cüzdanın “Attest” imzası ister ve metni kodlanmış olarak gösterebilir.",
+    "button": "Cüzdan bağla ve imzala",
+    "missing": "Burada cüzdan bulunamadı. Telefondaysan bu sayfayı cüzdan uygulamanın tarayıcısında aç.",
+    "waiting": "Cüzdanını kontrol et…",
+    "saving": "İmzan kaydediliyor…",
+    "done": "Teşekkürler. İmzan herkese açık.",
+    "already": "Bu cüzdan zaten imzalamış. Teşekkürler.",
+    "rejected": "İptal edildi. Hiçbir şey imzalanmadı.",
+    "unsupported": "Bu akıllı cüzdan türü henüz desteklenmiyor. Lütfen standart bir cüzdan dene.",
+    "failed": "Bir sorun oluştu. İmzan kaydedilmedi.",
+    "list": "Destekçiler",
+    "none": "Henüz imza yok. İlk sen ol.",
+    "count": "{n} imza",
+    "listFailed": "Listeye şu anda ulaşılamıyor.",
+    "view": "Tümünü EAS’te gör"
+  },
+  "about": {
+    "title": "Ajanlar uygular. İnsanlar karar verir.",
+    "body": "BariaDAO, ParlanTech ekosisteminin yönetişim katmanıdır. İnsanların ve yapay zekâ ajanlarının paylaşılan kaynakları ve ortak bir hazineyi birlikte nasıl yönetebileceğini araştırıyoruz. Teknoloji bağımlılığı değil, insanın kendi kararını verme gücünü artırmalı."
+  },
+  "safe": {
+    "title": "BariaSAFE",
+    "body": "Ortak hazinemiz çok imzalı bir Safe cüzdanıdır. Büyük bölümünün tutulduğu Base’de her işlemi birden fazla imzacının onaylaması gerekir. Tüm işlemler zincir üzerinde herkese açıktır.",
+    "address": "Hazine adresi",
+    "approvals": "Base’de gereken onay",
+    "of": "{n} / {total}",
+    "executed": "Base’de gerçekleşen işlem",
+    "holdings": "Varlıklar",
+    "holdingsNote": "Base ve Ethereum, en yüksek değerden başlayarak. 1 doların altındaki varlıklar toplama dahildir ama listelenmez. ≈, dayanak varlığa göre tahmindir. Fiyatı olmayan varlıklar toplama dahil değildir. Fiyatlar: DefiLlama.",
+    "signers": "İmzacılar",
+    "recent": "Son işlemler",
+    "cancelled": "İptal edilen işlem",
+    "generic": "Safe işlemi",
+    "loading": "Canlı veriler yükleniyor…",
+    "updated": "Canlı okundu: {time}",
+    "failed": "Canlı verilere şu anda ulaşılamıyor. Safe’i blok gezgininden inceleyebilirsiniz.",
+    "explorer": "BaseScan’de görüntüle",
+    "history": "Tüm geçmiş",
+    "total": "Toplam kasa değeri",
+    "chart": "Kasa değerinin seyri",
+    "chartNote": "Herkese açık transferlerden, her tarihin kendi fiyatlarıyla hesaplanan haftalık ABD doları değeri. Kasaya giren ve çıkan para da çizgiyi değiştirir. Fiyatı olmayan varlıklar dahil değildir.",
+    "table": "Tablo olarak göster",
+    "date": "Tarih",
+    "asset": "Varlık",
+    "amount": "Miktar",
+    "value": "Değer",
+    "noPrice": "fiyat yok",
+    "pricesFailed": "Fiyatlara şu anda ulaşılamadığı için değerler gösterilmiyor.",
+    "snapshot": "Kasa değeri {date} tarihine aittir."
+  },
+  "protocols": {
+    "title": "Kullandığımız protokoller",
+    "body": "Hazinenin üzerinde çalıştığı, işlem yaptığı veya varlığını tuttuğu ağlar ve protokoller. Burada yer almaları ortaklık anlamına gelmez."
+  },
+  "calculator": {
+    "title": "Own the Rails: Kripto Altyapı Hesaplayıcısı | BariaDAO",
+    "description": "Chainlink, Uniswap ve Aave gibi zincir üstü altyapı projelerinin tokenları ne kadar edebilir, projeler bugün ne kazanıyor ve bunun için neler gerçekleşmeli?",
+    "h1": "Own the Rails",
+    "subtitle": "Kripto altyapısı için bir hesaplayıcı",
+    "intro": "“Rails”, yani raylar, finansın üzerinde çalıştığı sistemlerdir. Finansın daha büyük bir bölümü blokzincirlere taşınırsa, onu taşıyan projeler de büyüyebilir. Bu fikri burada sına: projeleri, tutarı ve bir gelecek seç. Token sahibi olmak, bir şirkete ortak olmak değildir.",
+    "back": "BariaDAO’ya dön",
+    "form": "Senin testin",
+    "start": "Başlangıç tutarı ($)",
+    "monthly": "Her ay eklenen ($)",
+    "years": "Yıl",
+    "projects": "Projeler, eşit paylarla",
+    "case": "Bir gelecek seç",
+    "cases": {
+      "repeat": {
+        "name": "Geçmiş tekrarlanır",
+        "text": "Her tokenın fiyatı son beş yıldaki gibi değişmeye devam eder. Beş yıllık fiyatı olmayanlar için diğerlerinin ortalaması kullanılır."
+      },
+      "slow": {
+        "name": "Yavaş büyüme",
+        "text": "Zincir üstü finans yılda %10 büyür. Bunun yarısı tokenlara yansır."
+      },
+      "strong": {
+        "name": "Güçlü büyüme",
+        "text": "Zincir üstü finans yılda %40 büyür. Bunun dörtte üçü tokenlara yansır."
+      },
+      "bank": {
+        "name": "Banka hedefleri",
+        "text": "Her token, Standard Chartered’ın 2030 sonu için tahmin ettiği fiyata ulaşır ve orada kalır."
+      }
+    },
+    "result": "{years} yıl sonraki sonuç",
+    "paid": "Yatırdığın",
+    "real": "Bugünün parasıyla, yılda %3 enflasyondan sonra",
+    "monthlyIncome": "Yılda %4 ile bu, bugünün parasıyla ayda {amount} eder.",
+    "chart": "Değerin seyri",
+    "chartNote": "Düz bir çizgi basitleştirmedir. Bu tokenlar yol boyunca sık sık %80’den fazla değer kaybetti.",
+    "needTitle": "Bunun için ne gerekir?",
+    "needBody": "Fiyat tek başına işin zor kısmını gizler. Her proje için: dönem sonundaki değeri ve bugünkü gibi değerlenmesi için gereken yıllık gelir.",
+    "project": "Proje",
+    "multiple": "Fiyat",
+    "value": "Toplam değer",
+    "income": "Gereken gelir",
+    "now": "şu an {amount}",
+    "noIncome": "gelir yok",
+    "none": "En az bir proje seç.",
+    "howTitle": "Nasıl hesaplanıyor?",
+    "how": [
+      "Sektör büyümesi: zincir üstü finansın büyüme hızı. Hızlı büyüme kalıcı olmadığından yıllık oran her beş yılda yarıya iner.",
+      "Tokena yansıyan pay: bir proje başarılı olurken tokenı başarılı olmayabilir.",
+      "Yeni tokenlar: arz, üst sınırına kadar geçen yılki hızla artar. Bu, her bir tokenın değerini düşürür.",
+      "Stake: ödül veren projelerde ödüller tokenlarına eklenir. Oranlar değişebilir.",
+      "Enflasyon: para zamanla değer kaybeder. İkinci sonuçtan yılda %3 düşülür, böylece bugünkü fiyatlarla karşılaştırabilirsin.",
+      "Dahil olmayanlar: vergiler, ücretler, saldırılar ve kendi anahtarlarınla yapacağın hatalar."
+    ],
+    "pastTitle": "Son beş yıl ne gösterdi?",
+    "pastBody": "Beş yıl önce zincir üstü finansta {then} vardı. Bugün {now} var. Yararlı projeler büyüdü ama bu tokenların çoğu değer kaybetti. Fikir yine de doğru çıkabilir, ancak geçmiş bunu kanıtlamıyor.",
+    "pastHead": [
+      "Token",
+      "5 yıl önce",
+      "Bugün",
+      "Değişim"
+    ],
+    "noPrice": "fiyat yok",
+    "factsTitle": "Projeler",
+    "factsBody": "Her biri ne yapıyor, ne kazanıyor ve bu tokena nasıl yansıyor? Gelirler son 12 aya aittir.",
+    "labels": {
+      "role": "Benzediği yapı",
+      "route": "Değer tokena nasıl ulaşır",
+      "revenue": "Proje geliri",
+      "holders": "Token alımı, yakımı veya ödemesi için kullanılan",
+      "cap": "Piyasa değeri",
+      "ratio": "Piyasa değeri ÷ gelir",
+      "supply": "Son bir yılda yeni token",
+      "stake": "Stake ödülü",
+      "target": "Bankanın 2030 tahmini",
+      "visit": "Web sitesi",
+      "times": "{n} kat",
+      "none": "yok",
+      "year": "yılda {n}"
+    },
+    "info": {
+      "bitcoin": {
+        "role": "Dijital altın",
+        "route": "Geliri yoktur. Değeri sınırlı arzına ve insanların onu elinde tutmak istemesine dayanır.",
+        "risk": "Talep azalabilir ve beklerken hiçbir ödeme yapılmaz."
+      },
+      "ethereum": {
+        "role": "Takas ve mutabakat ağı",
+        "route": "Kullanıcılar ücretleri ETH ile öder ve bir bölümü yok edilir. Stake edenler ödül kazanır.",
+        "risk": "Üzerine kurulan ucuz ağlar artık ona çok az ödüyor."
+      },
+      "chainlink": {
+        "role": "Piyasalar için veri sağlayıcısı",
+        "route": "Gelir, bir rezerv için LINK almakta kullanılır. Stake edenler ayrı bir ödül kazanır ama yer sınırlıdır.",
+        "risk": "Piyasaya hâlâ çok sayıda yeni token giriyor."
+      },
+      "uniswap": {
+        "role": "Borsa",
+        "route": "İşlem ücretlerinin bir bölümü UNI yok etmek için kullanılır.",
+        "risk": "Yatırımcılar hızla daha ucuz bir borsaya geçebilir."
+      },
+      "aave": {
+        "role": "Kredi bankası",
+        "route": "Gelir, AAVE satın alabilen ortak bir hazineye gider. Verilere göre Mayıs 2026’dan beri alım yok.",
+        "risk": "Batık krediler veya bir saldırı zarara yol açabilir."
+      },
+      "morpho": {
+        "role": "Kredi altyapısı",
+        "route": "Bugün tokena hiçbir şey ulaşmıyor. Sahipleri oylamayla bir ücreti devreye alabilir.",
+        "risk": "Token hiçbir şey kazanmazken proje büyüyebilir."
+      }
+    },
+    "risk": "Ana risk",
+    "noteTitle": "Lütfen oku",
+    "note": "BariaSAFE bu projelerin çoğunun tokenlarını tutuyor, yani tarafsız değiliz. Bu, varsayımsal geleceklerle çalışan bir öğrenme aracıdır. Tahmin, teklif veya yatırım tavsiyesi değildir. Paranın tamamını kaybedebilirsin. Girdiğin bilgiler tarayıcında kalır.",
+    "sources": "Kaynaklar",
+    "date": "Veri tarihi: {date}",
+    "home": {
+      "title": "Own the Rails",
+      "body": "Chainlink, Uniswap, Aave ve diğerleri ne kazanıyor, tokenları 5, 10 veya 20 yıl sonra ne kadar edebilir? Fikri kendi sayılarınla sına.",
+      "button": "Hesaplayıcıyı aç"
+    },
+    "staking": "Bunun {amount} kadarı stake ödüllerinden gelir.",
+    "noStaking": "Seçilen projelerin hiçbiri stake ödülü vermiyor."
+  },
+  "roadmap": {
+    "title": "Yol haritası",
+    "body": "Planlanan veya araştırılan konular. Hiçbiri henüz kullanımda değil.",
+    "items": [
+      {
+        "title": "Yönetişim",
+        "body": "Topluluk forumu, öneriler ve oylama."
+      },
+      {
+        "title": "Hazine araçları",
+        "body": "Piyasa paneli, kasalar ve kurallı yeniden dengeleme."
+      },
+      {
+        "title": "Uzun vadeli birikim",
+        "body": "Emeklilik ve gelecek nesil için, varlıkların sizde kaldığı planlama."
+      },
+      {
+        "title": "Eğitim",
+        "body": "Dersler, jargon sözlüğü ve bülten."
+      },
+      {
+        "title": "İletişim",
+        "body": "Özel mesajlaşma ve herkese açık sohbet."
+      },
+      {
+        "title": "BariaRealm",
+        "body": "Gerçek dünya varlıkları ve sanal etkinlikler üzerine araştırma."
+      }
+    ]
+  },
+  "questions": {
+    "title": "Sorular",
+    "items": [
+      {
+        "q": "BariaDAO nedir?",
+        "a": "Barış Parlan’ın başlattığı, insanların ve yapay zekâ ajanlarının ortak parayı ve kaynakları birlikte nasıl yönetebileceğini araştıran bir topluluk projesi. Henüz erken aşamada: hazine gerçek ama küçük, araçların çoğu ise yol haritasında."
+      },
+      {
+        "q": "BariaSAFE nedir?",
+        "a": "BariaDAO’nun hazinesi. Çok imzalı bir Safe cüzdanıdır: Base’de bir işlemi 7 imzacıdan 2’sinin onaylaması gerekir. Bakiyesini ve geçmişini herkes zincir üzerinde inceleyebilir."
+      },
+      {
+        "q": "BariaDAO’nun token’ı var mı?",
+        "a": "Hayır. Size böyle bir token sunan olursa dikkatli olun."
+      },
+      {
+        "q": "Para yatırabilir miyim?",
+        "a": "Hayır. Bu sayfa para yatırma kabul etmez. Gösterilen tokenlar hazineye aittir ve tavsiye değildir."
+      },
+      {
+        "q": "Nasıl katılabilirim?",
+        "a": "Telegram veya Discord grubuna katılabilir ya da bu sayfadaki destek metnini cüzdanınızla imzalayabilirsiniz. İmza ücretsizdir ve para hareketi yapmaz."
+      }
+    ]
+  },
+  "join": {
+    "title": "Baria’ya katıl",
+    "body": "Gelişmeleri takip et, soru sor veya bizimle birlikte üret."
+  },
+  "disclaimer": "Yalnızca bilgilendirme amaçlıdır. Bu sayfa para yatırma kabul etmez ve yatırım tavsiyesi değildir."
+}

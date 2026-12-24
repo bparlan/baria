@@ -1,0 +1,23 @@
+{
+  "cases": {
+    "repeat": { "past": true },
+    "slow": { "growth": 10, "reach": 50 },
+    "strong": { "growth": 40, "reach": 75 },
+    "bank": { "targets": true }
+  },
+  "defaults": { "start": 1000, "monthly": 50, "years": 10, "inflation": 3 },
+  "targetDate": "2030-12-31",
+  "projects": [
+    { "id": "bitcoin", "symbol": "BTC", "name": "Bitcoin", "url": "https://bitcoin.org", "stake": 0, "target": 500000, "targetSource": "https://finance.yahoo.com/markets/crypto/articles/standard-chartered-bank-predicts-500k-105132729.html" },
+    { "id": "ethereum", "symbol": "ETH", "name": "Ethereum", "url": "https://ethereum.org", "fees": "ethereum", "stake": 2.8, "stakeSource": "https://defillama.com/yields?project=lido", "target": 40000, "targetSource": "https://finance.yahoo.com/news/ether-hit-40-000-2030-151200956.html" },
+    { "id": "chainlink", "symbol": "LINK", "name": "Chainlink", "url": "https://chain.link", "fees": "chainlink", "stake": 4.3, "stakeSource": "https://nutshellcrypto.com/tools/chainlink-staking-calculator/", "target": 200, "targetSource": "https://finance.yahoo.com/markets/crypto/articles/standard-chartered-sees-4t-tokenization-101906337.html" },
+    { "id": "uniswap", "symbol": "UNI", "name": "Uniswap", "url": "https://uniswap.org", "fees": "uniswap", "stake": 0, "target": 100, "targetSource": "https://cryptonews.net/news/altcoins/33273228/" },
+    { "id": "aave", "symbol": "AAVE", "name": "Aave", "url": "https://aave.com", "fees": "aave", "stake": 0, "target": 3500, "targetSource": "https://cryptonews.net/news/altcoins/33273228/" },
+    { "id": "morpho", "symbol": "MORPHO", "name": "Morpho", "url": "https://morpho.org", "fees": "morpho", "stake": 0, "target": 60, "targetSource": "https://cryptonews.net/news/altcoins/33273228/" }
+  ],
+  "sources": [
+    { "name": "DefiLlama", "url": "https://defillama.com" },
+    { "name": "CoinGecko", "url": "https://www.coingecko.com" },
+    { "name": "BCG and Ripple, Tokenized Assets", "url": "https://media-publications.bcg.com/Tokenized-Assets.pdf" }
+  ]
+}
