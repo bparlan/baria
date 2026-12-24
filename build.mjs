@@ -1,0 +1,46 @@
+// Builds the static site into dist/. No dependencies: `npm run build`.
+import { createHash } from "node:crypto";
+import { cpSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { renderCalculator } from "./src/calculator-page.mjs";
+import { calculatorText, llmsText, pageText, robotsText, sitemap, textAddress } from "./src/discovery.mjs";
+import { renderPage } from "./src/page.mjs";
+
+const here = (path) => new URL(path, import.meta.url);
+const text = (path) => readFileSync(here(path), "utf8");
+const json = (path) => JSON.parse(text(path));
+
+const site = json("content/site.json");
+const history = json("content/history.json");
+const calculator = json("content/calculator.json");
+const facts = json("content/projects.json");
+const svgs = (dir) =>
+  Object.fromEntries(
+    readdirSync(here(dir))
+      .filter((f) => f.endsWith(".svg"))
+      .map((f) => [f.slice(0, -4), text(dir + f).trim().replace("<svg", '<svg aria-hidden="true"').replaceAll('"#fff"', '"currentColor"')]),
+  );
+const logos = svgs("src/logos/");
+const icons = svgs("src/icons/");
+const scripts = ["app.js", "calculator.js", "chart.js", "eas.js", "model.js", "support.js"];
+// Changes whenever the script or styles change, so caches never serve an old copy.
+const version = createHash("sha256").update([...scripts, "styles.css"].map((f) => text(`src/${f}`)).join("")).digest("hex").slice(0, 8);
+
+rmSync(here("dist/"), { recursive: true, force: true });
+const texts = Object.fromEntries(site.languages.map((l) => [l.code, json(`content/${l.code}.json`)]));
+for (const lang of site.languages) {
+  mkdirSync(here(`dist/${lang.path}calculator/`), { recursive: true });
+  writeFileSync(here(`dist/${lang.path}index.html`), renderPage({ lang, t: texts[lang.code], site, history, logos, icons, version }));
+  writeFileSync(here(`dist/${lang.path}calculator/index.html`), renderCalculator({ lang, t: texts[lang.code], site, calculator, facts, icons, version }));
+}
+for (const lang of site.languages) {
+  const t = texts[lang.code];
+  writeFileSync(here(`dist/${textAddress(lang)}`), pageText({ lang, t, site, history }));
+  writeFileSync(here(`dist/${textAddress(lang, "calculator/")}`), calculatorText({ lang, t, site, calculator, facts }));
+}
+writeFileSync(here("dist/llms.txt"), llmsText({ site, texts, history }));
+writeFileSync(here("dist/robots.txt"), robotsText(site));
+writeFileSync(here("dist/sitemap.xml"), sitemap({ site, pages: [{ slug: "", updated: history.at(-1)[0] }, { slug: "calculator/", updated: facts.date }] }));
+cpSync(here("src/public/"), here("dist/"), { recursive: true }); // Share image, icon and IndexNow key
+for (const file of ["styles.css", "favicon.svg"]) cpSync(here(`src/${file}`), here(`dist/${file}`));
+for (const file of scripts) writeFileSync(here(`dist/${file}`), text(`src/${file}`).replace(/from "(\.\/[a-z]+\.js)"/g, `from "$1?v=${version}"`));
+console.log(`Built ${site.languages.length} languages (version ${version})`);

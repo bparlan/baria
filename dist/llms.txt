@@ -1,0 +1,25 @@
+# BariaDAO
+
+> BariaDAO is the governance layer of the ParlanTech ecosystem. See the BariaSAFE treasury live on Base. Agents execute. Humans decide.
+
+- By: [Barış Parlan](https://bparlan.com), ParlanTech
+- Treasury (BariaSAFE, a Safe on Base): 0x37Dd1341c168Cf89d640331fDb527E67478A678d, $383.44 on 2026-12-24
+- Token: none. Deposits: not accepted
+- Status: early. Roadmap items are not available yet
+
+## Pages
+
+- [BariaDAO | Decentralised Collective Intelligence](https://baria.bparlan.com/index.md.txt): English
+- [Own the Rails: Crypto Infrastructure Calculator | BariaDAO](https://baria.bparlan.com/calculator/index.md.txt): English
+- [BariaDAO | Merkeziyetsiz Kolektif Zekâ](https://baria.bparlan.com/tr/index.md.txt): Türkçe
+- [Own the Rails: Kripto Altyapı Hesaplayıcısı | BariaDAO](https://baria.bparlan.com/tr/calculator/index.md.txt): Türkçe
+- [BariaDAO | Αποκεντρωμένη Συλλογική Νοημοσύνη](https://baria.bparlan.com/el/index.md.txt): Ελληνικά
+- [Own the Rails: Υπολογιστής υποδομών crypto | BariaDAO](https://baria.bparlan.com/el/calculator/index.md.txt): Ελληνικά
+
+## Links
+
+- [X](https://x.com/bparlan)
+- [Telegram](https://t.me/bariadao)
+- [Discord](https://discord.gg/CYndkWzBhP)
+- [GitHub](https://github.com/bparlan/baria)
+- [Email](mailto:bparlan@bparlan.com)

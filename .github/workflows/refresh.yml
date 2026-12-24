@@ -1,0 +1,27 @@
+name: Refresh data
+on:
+  schedule:
+    - cron: "17 6 * * 1" # Mondays, 06:17 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm run history
+      - run: npm run projects
+        continue-on-error: true # The free price service is sometimes busy; the old data stays
+      - run: npm test
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content dist
+          git diff --cached --quiet || git commit -m "data: weekly refresh"
+          git push
+      - run: npm run check-tokens

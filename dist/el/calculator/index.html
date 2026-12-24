@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Own the Rails: Υπολογιστής υποδομών crypto | BariaDAO</title>
+  <meta name="description" content="Δείτε πόσο θα μπορούσαν να αξίζουν τα token έργων υποδομής όπως τα Chainlink, Uniswap και Aave, τι κερδίζουν σήμερα τα έργα και τι πρέπει να πάει καλά.">
+  <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://baria.bparlan.com/el/calculator/">
+  <link rel="alternate" hreflang="en" href="https://baria.bparlan.com/calculator/">
+  <link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/calculator/">
+  <link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/calculator/">
+  <link rel="alternate" type="text/markdown" href="https://baria.bparlan.com/el/calculator/index.md.txt">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BariaDAO">
+  <meta property="og:locale" content="el_GR">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:image" content="https://baria.bparlan.com/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BariaDAO. Αποκεντρωμένη Συλλογική Νοημοσύνη">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://baria.bparlan.com/#organization","name":"BariaDAO","alternateName":["Baria","Baria DAO"],"url":"https://baria.bparlan.com/","description":"Το BariaDAO είναι το επίπεδο διακυβέρνησης του οικοσυστήματος ParlanTech. Δείτε ζωντανά το ταμείο BariaSAFE στο Base. Οι πράκτορες εκτελούν. Οι άνθρωποι αποφασίζουν.","slogan":"Αποκεντρωμένη Συλλογική Νοημοσύνη","logo":"https://baria.bparlan.com/icon.png","sameAs":["https://github.com/bparlan/baria","https://t.me/bariadao","https://discord.gg/CYndkWzBhP"],"founder":{"@type":"Person","@id":"https://bparlan.com/#person","name":"Barış Parlan","url":"https://bparlan.com/"}},{"@type":"WebSite","@id":"https://baria.bparlan.com/#website","name":"BariaDAO","url":"https://baria.bparlan.com/","inLanguage":["en","tr","el"],"publisher":{"@id":"https://baria.bparlan.com/#organization"}},{"@type":"WebPage","@id":"https://baria.bparlan.com/el/calculator/","url":"https://baria.bparlan.com/el/calculator/","name":"Own the Rails: Υπολογιστής υποδομών crypto | BariaDAO","description":"Δείτε πόσο θα μπορούσαν να αξίζουν τα token έργων υποδομής όπως τα Chainlink, Uniswap και Aave, τι κερδίζουν σήμερα τα έργα και τι πρέπει να πάει καλά.","inLanguage":"el","isPartOf":{"@id":"https://baria.bparlan.com/#website"},"about":{"@id":"https://baria.bparlan.com/#organization"},"primaryImageOfPage":"https://baria.bparlan.com/share.png"}]}</script>
+  <meta property="og:title" content="Own the Rails: Υπολογιστής υποδομών crypto | BariaDAO">
+  <meta property="og:description" content="Δείτε πόσο θα μπορούσαν να αξίζουν τα token έργων υποδομής όπως τα Chainlink, Uniswap και Aave, τι κερδίζουν σήμερα τα έργα και τι πρέπει να πάει καλά.">
+  <meta property="og:url" content="https://baria.bparlan.com/el/calculator/">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Noto+Serif+Display:ital@0;1&display=swap">
+  <link rel="stylesheet" href="../../styles.css?v=31e489fb">
+</head>
+<body>
+  <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
+  <div class="backdrop" aria-hidden="true"></div>
+  <div class="top">
+  <nav class="languages" aria-label="Language">
+    <a href="../../calculator/" lang="en" hreflang="en" aria-label="English">EN</a>
+    <a href="../../tr/calculator/" lang="tr" hreflang="tr" aria-label="Türkçe">TR</a>
+    <a href="../../el/calculator/" lang="el" hreflang="el" aria-label="Ελληνικά" aria-current="page">GR</a>
+  </nav>
+  <p class="social"><a class="icon" href="https://x.com/bparlan" target="_blank" rel="noopener noreferrer" aria-label="X"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a> <a class="icon" href="https://t.me/bariadao" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a> <a class="icon" href="https://discord.gg/CYndkWzBhP" target="_blank" rel="noopener noreferrer" aria-label="Discord"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg></a> <a class="icon" href="https://github.com/bparlan/baria" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a> <a class="icon" href="mailto:bparlan@bparlan.com"  aria-label="Email"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M2 4.5h20v15H2zM2 5l10 8.5L22 5"/></svg></a></p>
+  </div>
+  <main id="main" class="container">
+    <header class="box wide calc-title">
+      <p><a class="button back" href="../"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21 12H4M11 5l-7 7 7 7"/></svg>Πίσω στο BariaDAO</a></p>
+      <h1 lang="en">Own the Rails</h1>
+      <p class="slogan">Ένας υπολογιστής για τις υποδομές crypto</p>
+      <p>«Rails», δηλαδή ράγες, είναι τα συστήματα πάνω στα οποία λειτουργούν τα χρηματοοικονομικά. Αν μεγαλύτερο μέρος τους περάσει σε blockchain, τα έργα που τα στηρίζουν μπορεί να μεγαλώσουν μαζί τους. Δοκιμάστε την ιδέα εδώ: επιλέξτε έργα, ποσό και ένα μέλλον.</p>
+    </header>
+
+    <form class="box wide" id="calculator">
+      <h2>Η δοκιμή σας</h2>
+      <div class="fields">
+        <div><label for="start">Αρχικό ποσό ($)</label><input id="start" name="start" type="number" inputmode="decimal" min="0" max="100000000" step="1" value="1000"></div>
+        <div><label for="monthly">Προσθήκη κάθε μήνα ($)</label><input id="monthly" name="monthly" type="number" inputmode="decimal" min="0" max="1000000" step="1" value="50"></div>
+        <div><label for="years">Έτη</label><input id="years" name="years" type="number" inputmode="decimal" min="1" max="20" step="1" value="10"></div>
+      </div>
+      <fieldset><legend>Έργα, σε ίσα μέρη</legend>
+        <label class="check"><input type="checkbox" name="project" value="bitcoin" checked> Bitcoin</label>
+        <label class="check"><input type="checkbox" name="project" value="ethereum" checked> Ethereum</label>
+        <label class="check"><input type="checkbox" name="project" value="chainlink" checked> Chainlink</label>
+        <label class="check"><input type="checkbox" name="project" value="uniswap" checked> Uniswap</label>
+        <label class="check"><input type="checkbox" name="project" value="aave" checked> Aave</label>
+        <label class="check"><input type="checkbox" name="project" value="morpho" checked> Morpho</label>
+      </fieldset>
+    </form>
+
+    <section class="box wide">
+      <fieldset class="cases"><legend>Επιλέξτε ένα μέλλον</legend>
+        <label><input type="radio" name="case" value="repeat"><span>Το παρελθόν επαναλαμβάνεται<b id="case-repeat">–</b></span></label>
+        <label><input type="radio" name="case" value="slow" checked><span>Αργή ανάπτυξη<b id="case-slow">–</b></span></label>
+        <label><input type="radio" name="case" value="strong"><span>Ισχυρή ανάπτυξη<b id="case-strong">–</b></span></label>
+        <label><input type="radio" name="case" value="bank"><span>Στόχοι τράπεζας<b id="case-bank">–</b></span></label>
+      </fieldset>
+      <p id="result-case"></p>
+      <h2 id="result-title">Αποτέλεσμα μετά από 10 έτη</h2>
+      <p class="total" id="result" role="status">–</p>
+      <p id="staking"></p>
+      <dl class="facts">
+        <div><dt>Βάλατε</dt><dd id="paid">–</dd></div>
+        <div><dt>Σε σημερινά χρήματα, μετά από πληθωρισμό 3% τον χρόνο</dt><dd id="real">–</dd></div>
+      </dl>
+      <p id="income"></p>
+      <h3>Η αξία στον χρόνο</h3>
+      <div class="chart" id="chart"></div>
+      <p class="note">Η ομαλή γραμμή είναι απλούστευση. Αυτά τα token έχουν χάσει συχνά πάνω από 80% στην πορεία.</p>
+      <details>
+        <summary>Εμφάνιση ως πίνακα</summary>
+        <div class="scroll"><table><thead><tr><th scope="col">Ημερομηνία</th><th scope="col">Αξία</th></tr></thead><tbody id="chart-rows"></tbody></table></div>
+      </details>
+    </section>
+
+    <section class="box wide">
+      <h2>Τι θα έπρεπε να ισχύει</h2>
+      <p>Η τιμή από μόνη της κρύβει το δύσκολο μέρος. Για κάθε έργο: η αξία του στο τέλος και το ετήσιο εισόδημα που θα χρειαζόταν για να αποτιμάται όπως σήμερα.</p>
+      <table class="need">
+        <thead><tr><th scope="col">Έργο</th><th scope="col">Τιμή</th><th scope="col">Συνολική αξία</th><th scope="col">Εισόδημα που χρειάζεται</th></tr></thead>
+        <tbody id="need"></tbody>
+      </table>
+    </section>
+
+    <section class="box wide">
+      <h2>Τι έδειξαν τα τελευταία πέντε χρόνια</h2>
+      <p>Πριν από πέντε χρόνια, τα on-chain χρηματοοικονομικά κρατούσαν 170 δισ. $. Σήμερα κρατούν 60,2 δισ. $. Κάποια έργα μεγάλωσαν, αλλά τα περισσότερα από αυτά τα token έχασαν αξία. Η ιδέα μπορεί και πάλι να βγει σωστή, όμως το παρελθόν δεν την αποδεικνύει.</p>
+      <table>
+        <thead><tr><th scope="col">Token</th><th scope="col">Πριν 5 έτη</th><th scope="col">Σήμερα</th><th scope="col">Μεταβολή</th></tr></thead>
+        <tbody><tr><td>BTC</td><td>51.064 $</td><td>48.940 $</td><td>-4%</td></tr><tr><td>ETH</td><td>4.095 $</td><td>1.554 $</td><td>-62%</td></tr><tr><td>LINK</td><td>22,08 $</td><td>7,90 $</td><td>-64%</td></tr><tr><td>UNI</td><td>18,03 $</td><td>4,43 $</td><td>-75%</td></tr><tr><td>AAVE</td><td>273,57 $</td><td>93,92 $</td><td>-66%</td></tr><tr><td>MORPHO</td><td>χωρίς τιμή</td><td>1,53 $</td><td>–</td></tr></tbody>
+      </table>
+    </section>
+
+    <section class="wide roadmap">
+      <div class="heading"><h2>Τα έργα</h2><p>Τι κάνει το καθένα, τι κερδίζει και πώς φτάνει αυτό στο token. Τα εισοδήματα αφορούν τους τελευταίους 12 μήνες.</p></div>
+      <div class="box project">
+        <h3>Bitcoin <span class="mono">BTC</span></h3>
+        <p><b>Μοιάζει με:</b> Ψηφιακός χρυσός</p>
+        <p><b>Τι σας δίνει η κατοχή του:</b> Το ίδιο το νόμισμα. Χωρίς εισόδημα και χωρίς ψήφο.</p>
+        <p><b>Πώς φτάνει η αξία στο token:</b> Δεν έχει εισόδημα. Η αξία του στηρίζεται στην περιορισμένη προσφορά και στην επιθυμία των ανθρώπων να το κρατούν.</p>
+        <p><b>Κύριος κίνδυνος:</b> Η ζήτηση μπορεί να πέσει και δεν πληρώνεστε όσο περιμένετε.</p>
+        <dl>
+          <div><dt>Κεφαλαιοποίηση</dt><dd>985 δισ. $</dd></div>
+          <div><dt>Εισόδημα έργου</dt><dd>καμία</dd></div>
+          <div><dt>Για αγορά, καταστροφή ή πληρωμή token</dt><dd>καμία</dd></div>
+          <div><dt>Κεφαλαιοποίηση ÷ εισόδημα</dt><dd>–</dd></div>
+          <div><dt>Νέα token το τελευταίο έτος</dt><dd>0,8%</dd></div>
+          <div><dt>Ανταμοιβή staking</dt><dd>καμία</dd></div>
+          <div><dt>Πρόβλεψη τράπεζας για το 2030</dt><dd><a href="https://finance.yahoo.com/markets/crypto/articles/standard-chartered-bank-predicts-500k-105132729.html" target="_blank" rel="noopener noreferrer">500.000 $</a></dd></div>
+        </dl>
+        <p class="actions"><a class="button" href="https://bitcoin.org" target="_blank" rel="noopener noreferrer">Ιστότοπος</a></p>
+      </div>
+      <div class="box project">
+        <h3>Ethereum <span class="mono">ETH</span></h3>
+        <p><b>Μοιάζει με:</b> Δίκτυο διακανονισμού</p>
+        <p><b>Τι σας δίνει η κατοχή του:</b> Πληρώνει τις προμήθειες του δικτύου και μπορεί να γίνει staking για ανταμοιβές. Χωρίς επίσημη ψήφο για αλλαγές.</p>
+        <p><b>Πώς φτάνει η αξία στο token:</b> Οι χρήστες πληρώνουν προμήθειες σε ETH και μέρος τους καταστρέφεται. Όσοι κάνουν staking κερδίζουν ανταμοιβές.</p>
+        <p><b>Κύριος κίνδυνος:</b> Τα φθηνότερα δίκτυα που χτίστηκαν πάνω του του πληρώνουν πια πολύ λίγα.</p>
+        <dl>
+          <div><dt>Κεφαλαιοποίηση</dt><dd>190 δισ. $</dd></div>
+          <div><dt>Εισόδημα έργου</dt><dd>55 εκ. $</dd></div>
+          <div><dt>Για αγορά, καταστροφή ή πληρωμή token</dt><dd>55 εκ. $</dd></div>
+          <div><dt>Κεφαλαιοποίηση ÷ εισόδημα</dt><dd>3.458 φορές</dd></div>
+          <div><dt>Νέα token το τελευταίο έτος</dt><dd>0,8%</dd></div>
+          <div><dt>Ανταμοιβή staking</dt><dd><a href="https://defillama.com/yields?project=lido" target="_blank" rel="noopener noreferrer">2,8% τον χρόνο</a></dd></div>
+          <div><dt>Πρόβλεψη τράπεζας για το 2030</dt><dd><a href="https://finance.yahoo.com/news/ether-hit-40-000-2030-151200956.html" target="_blank" rel="noopener noreferrer">40.000 $</a></dd></div>
+        </dl>
+        <p class="actions"><a class="button" href="https://ethereum.org" target="_blank" rel="noopener noreferrer">Ιστότοπος</a></p>
+      </div>
+      <div class="box project">
+        <h3>Chainlink <span class="mono">LINK</span></h3>
+        <p><b>Μοιάζει με:</b> Πάροχος δεδομένων για αγορές</p>
+        <p><b>Τι σας δίνει η κατοχή του:</b> Μπορεί να γίνει staking για ανταμοιβή όταν υπάρχουν θέσεις. Χωρίς ψήφο και χωρίς άμεσο μερίδιο εισοδήματος.</p>
+        <p><b>Πώς φτάνει η αξία στο token:</b> Το εισόδημα χρησιμοποιείται για αγορά LINK σε ένα αποθεματικό. Όσοι κάνουν staking παίρνουν ξεχωριστή ανταμοιβή, αλλά οι θέσεις είναι περιορισμένες.</p>
+        <p><b>Κύριος κίνδυνος:</b> Πολλά νέα token μπαίνουν ακόμη στην αγορά.</p>
+        <dl>
+          <div><dt>Κεφαλαιοποίηση</dt><dd>6,15 δισ. $</dd></div>
+          <div><dt>Εισόδημα έργου</dt><dd>58,6 εκ. $</dd></div>
+          <div><dt>Για αγορά, καταστροφή ή πληρωμή token</dt><dd>58,6 εκ. $</dd></div>
+          <div><dt>Κεφαλαιοποίηση ÷ εισόδημα</dt><dd>105 φορές</dd></div>
+          <div><dt>Νέα token το τελευταίο έτος</dt><dd>9,9%</dd></div>
+          <div><dt>Ανταμοιβή staking</dt><dd><a href="https://nutshellcrypto.com/tools/chainlink-staking-calculator/" target="_blank" rel="noopener noreferrer">4,3% τον χρόνο</a></dd></div>
+          <div><dt>Πρόβλεψη τράπεζας για το 2030</dt><dd><a href="https://finance.yahoo.com/markets/crypto/articles/standard-chartered-sees-4t-tokenization-101906337.html" target="_blank" rel="noopener noreferrer">200,00 $</a></dd></div>
+        </dl>
+        <p class="actions"><a class="button" href="https://chain.link" target="_blank" rel="noopener noreferrer">Ιστότοπος</a></p>
+      </div>
+      <div class="box project">
+        <h3>Uniswap <span class="mono">UNI</span></h3>
+        <p><b>Μοιάζει με:</b> Ανταλλακτήριο</p>
+        <p><b>Τι σας δίνει η κατοχή του:</b> Ψήφος για τους κανόνες, τις προμήθειες και το ταμείο του έργου. Χωρίς άμεση πληρωμή, αλλά τα token που καταστρέφονται μεγαλώνουν το μερίδιό σας.</p>
+        <p><b>Πώς φτάνει η αξία στο token:</b> Μέρος των προμηθειών συναλλαγών χρησιμοποιείται για την καταστροφή UNI.</p>
+        <p><b>Κύριος κίνδυνος:</b> Οι χρήστες μπορούν να μετακινηθούν γρήγορα σε φθηνότερο ανταλλακτήριο.</p>
+        <dl>
+          <div><dt>Κεφαλαιοποίηση</dt><dd>2,68 δισ. $</dd></div>
+          <div><dt>Εισόδημα έργου</dt><dd>72,7 εκ. $</dd></div>
+          <div><dt>Για αγορά, καταστροφή ή πληρωμή token</dt><dd>72,7 εκ. $</dd></div>
+          <div><dt>Κεφαλαιοποίηση ÷ εισόδημα</dt><dd>37 φορές</dd></div>
+          <div><dt>Νέα token το τελευταίο έτος</dt><dd>0,9%</dd></div>
+          <div><dt>Ανταμοιβή staking</dt><dd>καμία</dd></div>
+          <div><dt>Πρόβλεψη τράπεζας για το 2030</dt><dd><a href="https://cryptonews.net/news/altcoins/33273228/" target="_blank" rel="noopener noreferrer">100,00 $</a></dd></div>
+        </dl>
+        <p class="actions"><a class="button" href="https://uniswap.org" target="_blank" rel="noopener noreferrer">Ιστότοπος</a></p>
+      </div>
+      <div class="box project">
+        <h3>Aave <span class="mono">AAVE</span></h3>
+        <p><b>Μοιάζει με:</b> Τράπεζα δανείων</p>
+        <p><b>Τι σας δίνει η κατοχή του:</b> Ψήφος για τους κανόνες και το ταμείο του έργου. Χωρίς άμεση πληρωμή.</p>
+        <p><b>Πώς φτάνει η αξία στο token:</b> Το εισόδημα πηγαίνει σε κοινό ταμείο που μπορεί να αγοράζει AAVE. Τα δεδομένα δεν δείχνουν αγορές από τον Μάιο του 2026.</p>
+        <p><b>Κύριος κίνδυνος:</b> Επισφαλή δάνεια ή μια επίθεση μπορούν να φέρουν ζημιές.</p>
+        <dl>
+          <div><dt>Κεφαλαιοποίηση</dt><dd>1,45 δισ. $</dd></div>
+          <div><dt>Εισόδημα έργου</dt><dd>100 εκ. $</dd></div>
+          <div><dt>Για αγορά, καταστροφή ή πληρωμή token</dt><dd>13,3 εκ. $</dd></div>
+          <div><dt>Κεφαλαιοποίηση ÷ εισόδημα</dt><dd>15 φορές</dd></div>
+          <div><dt>Νέα token το τελευταίο έτος</dt><dd>1,6%</dd></div>
+          <div><dt>Ανταμοιβή staking</dt><dd>καμία</dd></div>
+          <div><dt>Πρόβλεψη τράπεζας για το 2030</dt><dd><a href="https://cryptonews.net/news/altcoins/33273228/" target="_blank" rel="noopener noreferrer">3.500 $</a></dd></div>
+        </dl>
+        <p class="actions"><a class="button" href="https://aave.com" target="_blank" rel="noopener noreferrer">Ιστότοπος</a></p>
+      </div>
+      <div class="box project">
+        <h3>Morpho <span class="mono">MORPHO</span></h3>
+        <p><b>Μοιάζει με:</b> Υποδομή δανεισμού</p>
+        <p><b>Τι σας δίνει η κατοχή του:</b> Ψήφος για το έργο, ακόμη και για την ενεργοποίηση της προμήθειάς του. Σήμερα δεν έχει εισόδημα.</p>
+        <p><b>Πώς φτάνει η αξία στο token:</b> Σήμερα τίποτα δεν φτάνει στο token. Οι κάτοχοι θα μπορούσαν να ψηφίσουν την ενεργοποίηση προμήθειας.</p>
+        <p><b>Κύριος κίνδυνος:</b> Το έργο μπορεί να μεγαλώνει ενώ το token δεν κερδίζει τίποτα.</p>
+        <dl>
+          <div><dt>Κεφαλαιοποίηση</dt><dd>1,09 δισ. $</dd></div>
+          <div><dt>Εισόδημα έργου</dt><dd>καμία</dd></div>
+          <div><dt>Για αγορά, καταστροφή ή πληρωμή token</dt><dd>καμία</dd></div>
+          <div><dt>Κεφαλαιοποίηση ÷ εισόδημα</dt><dd>–</dd></div>
+          <div><dt>Νέα token το τελευταίο έτος</dt><dd>31,1%</dd></div>
+          <div><dt>Ανταμοιβή staking</dt><dd>καμία</dd></div>
+          <div><dt>Πρόβλεψη τράπεζας για το 2030</dt><dd><a href="https://cryptonews.net/news/altcoins/33273228/" target="_blank" rel="noopener noreferrer">60,00 $</a></dd></div>
+        </dl>
+        <p class="actions"><a class="button" href="https://morpho.org" target="_blank" rel="noopener noreferrer">Ιστότοπος</a></p>
+      </div>
+    </section>
+
+    <section class="box wide">
+      <h2>Πώς υπολογίζεται</h2>
+      <ul class="how"><li>Ανάπτυξη κλάδου: πόσο γρήγορα μεγαλώνουν τα on-chain χρηματοοικονομικά. Ο ετήσιος ρυθμός μειώνεται στο μισό κάθε πέντε χρόνια, γιατί η γρήγορη ανάπτυξη δεν διαρκεί.</li><li>Μερίδιο που φτάνει στο token: ένα έργο μπορεί να πετύχει χωρίς να πετύχει το token του.</li><li>Νέα token: η προσφορά αυξάνεται με τον περσινό ρυθμό μέχρι το ανώτατο όριό της. Αυτό μειώνει την αξία κάθε token.</li><li>Staking: οι ανταμοιβές προστίθενται στα token σας όπου τις δίνει ένα έργο. Τα ποσοστά μπορεί να αλλάξουν.</li><li>Πληθωρισμός: το χρήμα χάνει αξία με τον χρόνο. Το δεύτερο αποτέλεσμα αφαιρεί 3% τον χρόνο, ώστε να το συγκρίνετε με τις σημερινές τιμές.</li><li>Δεν περιλαμβάνονται: φόροι, προμήθειες, επιθέσεις και λάθη με τα δικά σας κλειδιά.</li></ul>
+    </section>
+
+    <section class="box wide">
+      <h2>Διαβάστε το αυτό</h2>
+      <p>Το BariaSAFE κρατά token των περισσότερων από αυτά τα έργα, άρα δεν είμαστε ουδέτεροι. Τα μέλλοντα είναι προσδοκίες που βασίζονται σε δεδομένα και στις παραπάνω υποθέσεις, όχι υποσχέσεις. Η σελίδα ενημερώνει· δεν είναι προσφορά ή επενδυτική συμβουλή. Μπορεί να χάσετε τα πάντα. Ό,τι εισάγετε μένει στον browser σας.</p>
+      <p class="note">Δεδομένα: 24 Δεκ 2026. Πηγές: <a href="https://defillama.com" target="_blank" rel="noopener noreferrer">DefiLlama</a>, <a href="https://www.coingecko.com" target="_blank" rel="noopener noreferrer">CoinGecko</a>, <a href="https://media-publications.bcg.com/Tokenized-Assets.pdf" target="_blank" rel="noopener noreferrer">BCG and Ripple, Tokenized Assets</a></p>
+    </section>
+
+    <p class="wide back-row"><a class="button back" href="../"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21 12H4M11 5l-7 7 7 7"/></svg>Πίσω στο BariaDAO</a></p>
+
+    <footer class="wide">
+      <p class="brand"><a href="https://bparlan.com" target="_blank" rel="noopener noreferrer"><b>parlan</b>tech</a></p>
+      <p class="note">Μόνο για ενημέρωση. Η σελίδα δεν δέχεται καταθέσεις και δεν αποτελεί επενδυτική συμβουλή.</p>
+    </footer>
+  </main>
+  <script type="application/json" id="page-data">{"lang":"el","today":"2026-12-24","targetDate":"2030-12-31","cases":{"repeat":{"past":true},"slow":{"growth":10,"reach":50},"strong":{"growth":40,"reach":75},"bank":{"targets":true}},"inflation":3,"projects":[{"id":"bitcoin","symbol":"BTC","stake":0,"target":500000,"price":48940,"marketCap":984896023490,"supply":20124390.625,"maxSupply":21000000,"supplyGrowth":0.76,"revenue":null,"toHolders":null,"price1y":87400.60084818323,"price5y":51063.95822590254},{"id":"ethereum","symbol":"ETH","stake":2.8,"target":40000,"price":1554.46,"marketCap":190159987896,"supply":122332152.42829268,"maxSupply":null,"supplyGrowth":0.83,"revenue":54988338,"toHolders":54988338,"price1y":2940.3491843597526,"price5y":4095.369743682822},{"id":"chainlink","symbol":"LINK","stake":4.3,"target":200,"price":7.9,"marketCap":6145037948,"supply":778099970.424884,"maxSupply":1000000000,"supplyGrowth":9.88,"revenue":58598986,"toHolders":58598986,"price1y":12.217578755169306,"price5y":22.07619008408787},{"id":"uniswap","symbol":"UNI","stake":0,"target":100,"price":4.43,"marketCap":2684805597,"supply":605419632.0275135,"maxSupply":883704265.4297156,"supplyGrowth":0.92,"revenue":72732927,"toHolders":72732927,"price1y":5.859798228152513,"price5y":18.030184071089785},{"id":"aave","symbol":"AAVE","stake":0,"target":3500,"price":93.92,"marketCap":1450723455,"supply":15446979.80188817,"maxSupply":16000000,"supplyGrowth":1.61,"revenue":100010110,"toHolders":13258843,"price1y":149.12167322569516,"price5y":273.5660677229238},{"id":"morpho","symbol":"MORPHO","stake":0,"target":60,"price":1.53,"marketCap":1085590836,"supply":710234400.5931933,"maxSupply":1000000000,"supplyGrowth":31.12,"revenue":0,"toHolders":0,"price1y":1.1532382650192317,"price5y":null}],"t":{"cases":{"repeat":{"name":"Το παρελθόν επαναλαμβάνεται","text":"Η τιμή κάθε token συνεχίζει να αλλάζει όπως τα τελευταία πέντε χρόνια. Όπου δεν υπάρχει τιμή πενταετίας, χρησιμοποιείται ο μέσος όρος των άλλων."},"slow":{"name":"Αργή ανάπτυξη","text":"Τα χρηματοοικονομικά on-chain μεγαλώνουν 10% τον χρόνο. Το μισό φτάνει στα token."},"strong":{"name":"Ισχυρή ανάπτυξη","text":"Τα χρηματοοικονομικά on-chain μεγαλώνουν 40% τον χρόνο. Τα τρία τέταρτα φτάνουν στα token."},"bank":{"name":"Στόχοι τράπεζας","text":"Κάθε token φτάνει στην τιμή που προβλέπει η Standard Chartered για το τέλος του 2030 και μένει εκεί."}},"staking":"Οι ανταμοιβές staking προσθέτουν {amount} σε αυτό.","noStaking":"Κανένα από τα επιλεγμένα έργα δεν δίνει ανταμοιβή staking.","result":"Αποτέλεσμα μετά από {years} έτη","monthlyIncome":"Αν αποσύρετε 4% τον χρόνο, θα παίρνετε {amount} τον μήνα σε σημερινά χρήματα.","chart":"Η αξία στον χρόνο","now":"τώρα {amount}","noIncome":"χωρίς εισόδημα","none":"Επιλέξτε τουλάχιστον ένα έργο."}}</script>
+  <script type="module" src="../../calculator.js?v=31e489fb"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+# Own the Rails: Crypto Infrastructure Calculator | BariaDAO
+
+Source: https://baria.bparlan.com/calculator/
+
+> See what tokens of on-chain infrastructure projects such as Chainlink, Uniswap and Aave could be worth, what the projects earn today, and what must go right.
+
+The rails are the systems finance runs on. If more of finance moves to blockchains, the projects that carry it could grow with it. Test that idea here: choose projects, an amount and a future.
+
+## How it is calculated
+
+- Sector growth: how fast on-chain finance grows. The yearly rate halves every five years, because fast growth does not last.
+- Share that reaches the token: a project can succeed while its token does not.
+- New tokens: supply grows at last year’s pace until its maximum. This lowers the value of each token.
+- Staking: rewards are added to your tokens where a project pays them. The rates can change.
+- Inflation: money loses value over time. The second result removes 3% a year, so you can compare it with prices today.
+- Not included: taxes, fees, hacks and mistakes with your own keys.
+
+- The past repeats: Each token keeps changing in price as it did over the last five years. Where there is no five-year price, the average of the others is used.
+- Slow growth: On-chain finance grows 10% a year. Half of that reaches the tokens.
+- Strong growth: On-chain finance grows 40% a year. Three quarters of that reaches the tokens.
+- Bank targets: Every token reaches the price Standard Chartered has forecast for the end of 2030, then stays there.
+
+## What the last five years showed
+
+Five years ago, $170B was held in on-chain finance. Today it is $60.2B. Some projects grew, but most of these tokens lost value. The idea may still turn out right, but the past does not prove it.
+
+| Token | 5 years ago | Today | Change |
+|---|---|---|---|
+| BTC | $51063.96 | $48940 | -4% |
+| ETH | $4095.37 | $1554.46 | -62% |
+| LINK | $22.08 | $7.9 | -64% |
+| UNI | $18.03 | $4.43 | -75% |
+| AAVE | $273.57 | $93.92 | -66% |
+| MORPHO | not traded | $1.53 | – |
+
+## The projects
+
+What each one does, what it earns and how that reaches the token. Income is for the last 12 months.
+
+### Bitcoin (BTC)
+
+- Works like: Digital gold
+- What holding it gives you: The coin itself. No income and no vote.
+- How value reaches the token: It has no income. Its value rests on limited supply and on people wanting to hold it.
+- Main risk: Demand can fall, and nothing is paid while you wait.
+- Market value: $985B
+- Project income: none
+- Used to buy, burn or pay tokens: none
+- New tokens in the last year: 0.76%
+- Staking reward: none
+- [Bank forecast for 2030](https://finance.yahoo.com/markets/crypto/articles/standard-chartered-bank-predicts-500k-105132729.html): $500000
+
+### Ethereum (ETH)
+
+- Works like: A settlement network
+- What holding it gives you: It pays network fees and can be staked for rewards. No formal vote on changes.
+- How value reaches the token: Users pay fees in ETH and part of them is destroyed. Stakers earn rewards.
+- Main risk: Cheaper networks built on top now pay it very little.
+- Market value: $190B
+- Project income: $55M
+- Used to buy, burn or pay tokens: $55M
+- Market value ÷ income: 3458 times
+- New tokens in the last year: 0.83%
+- Staking reward: 2.8%
+- [Bank forecast for 2030](https://finance.yahoo.com/news/ether-hit-40-000-2030-151200956.html): $40000
+
+### Chainlink (LINK)
+
+- Works like: A data provider for markets
+- What holding it gives you: It can be staked for a reward when places are free. No vote and no direct share of income.
+- How value reaches the token: Income is used to buy LINK for a reserve. Stakers earn a separate reward, but places are limited.
+- Main risk: Many new tokens still enter the market.
+- Market value: $6.15B
+- Project income: $58.6M
+- Used to buy, burn or pay tokens: $58.6M
+- Market value ÷ income: 105 times
+- New tokens in the last year: 9.88%
+- Staking reward: 4.3%
+- [Bank forecast for 2030](https://finance.yahoo.com/markets/crypto/articles/standard-chartered-sees-4t-tokenization-101906337.html): $200
+
+### Uniswap (UNI)
+
+- Works like: An exchange
+- What holding it gives you: Votes on the project’s rules, fees and treasury. No direct payment, but destroyed tokens make yours a larger share.
+- How value reaches the token: Part of the trading fees is used to destroy UNI.
+- Main risk: Traders can move to a cheaper exchange quickly.
+- Market value: $2.68B
+- Project income: $72.7M
+- Used to buy, burn or pay tokens: $72.7M
+- Market value ÷ income: 37 times
+- New tokens in the last year: 0.92%
+- Staking reward: none
+- [Bank forecast for 2030](https://cryptonews.net/news/altcoins/33273228/): $100
+
+### Aave (AAVE)
+
+- Works like: A bank for loans
+- What holding it gives you: Votes on the project’s rules and treasury. No direct payment.
+- How value reaches the token: Income goes to a shared treasury, which can buy AAVE. The data shows no purchases since May 2026.
+- Main risk: Bad loans or an attack can cause losses.
+- Market value: $1.45B
+- Project income: $100M
+- Used to buy, burn or pay tokens: $13.3M
+- Market value ÷ income: 15 times
+- New tokens in the last year: 1.61%
+- Staking reward: none
+- [Bank forecast for 2030](https://cryptonews.net/news/altcoins/33273228/): $3500
+
+### Morpho (MORPHO)
+
+- Works like: Lending infrastructure
+- What holding it gives you: Votes on the project, including whether to switch on its fee. No income today.
+- How value reaches the token: Nothing reaches the token today. Holders could vote to switch on a fee.
+- Main risk: The project can grow while the token earns nothing.
+- Market value: $1.09B
+- Project income: none
+- Used to buy, burn or pay tokens: none
+- New tokens in the last year: 31.12%
+- Staking reward: none
+- [Bank forecast for 2030](https://cryptonews.net/news/altcoins/33273228/): $60
+
+## Please read this
+
+BariaSAFE holds tokens of most of these projects, so we are not neutral. The futures are expectations built on data and on the assumptions listed above, not promises. This is information, not an offer or investment advice. You can lose everything. What you enter stays in your browser.
+
+Data from 2026-12-24
+
+Sources: [DefiLlama](https://defillama.com), [CoinGecko](https://www.coingecko.com), [BCG and Ripple, Tokenized Assets](https://media-publications.bcg.com/Tokenized-Assets.pdf)

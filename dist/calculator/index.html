@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Own the Rails: Crypto Infrastructure Calculator | BariaDAO</title>
+  <meta name="description" content="See what tokens of on-chain infrastructure projects such as Chainlink, Uniswap and Aave could be worth, what the projects earn today, and what must go right.">
+  <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://baria.bparlan.com/calculator/">
+  <link rel="alternate" hreflang="en" href="https://baria.bparlan.com/calculator/">
+  <link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/calculator/">
+  <link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/calculator/">
+  <link rel="alternate" type="text/markdown" href="https://baria.bparlan.com/calculator/index.md.txt">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BariaDAO">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:locale:alternate" content="el_GR">
+  <meta property="og:image" content="https://baria.bparlan.com/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BariaDAO. Decentralised Collective Intelligence">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://baria.bparlan.com/#organization","name":"BariaDAO","alternateName":["Baria","Baria DAO"],"url":"https://baria.bparlan.com/","description":"BariaDAO is the governance layer of the ParlanTech ecosystem. See the BariaSAFE treasury live on Base. Agents execute. Humans decide.","slogan":"Decentralised Collective Intelligence","logo":"https://baria.bparlan.com/icon.png","sameAs":["https://github.com/bparlan/baria","https://t.me/bariadao","https://discord.gg/CYndkWzBhP"],"founder":{"@type":"Person","@id":"https://bparlan.com/#person","name":"Barış Parlan","url":"https://bparlan.com/"}},{"@type":"WebSite","@id":"https://baria.bparlan.com/#website","name":"BariaDAO","url":"https://baria.bparlan.com/","inLanguage":["en","tr","el"],"publisher":{"@id":"https://baria.bparlan.com/#organization"}},{"@type":"WebPage","@id":"https://baria.bparlan.com/calculator/","url":"https://baria.bparlan.com/calculator/","name":"Own the Rails: Crypto Infrastructure Calculator | BariaDAO","description":"See what tokens of on-chain infrastructure projects such as Chainlink, Uniswap and Aave could be worth, what the projects earn today, and what must go right.","inLanguage":"en","isPartOf":{"@id":"https://baria.bparlan.com/#website"},"about":{"@id":"https://baria.bparlan.com/#organization"},"primaryImageOfPage":"https://baria.bparlan.com/share.png"}]}</script>
+  <meta property="og:title" content="Own the Rails: Crypto Infrastructure Calculator | BariaDAO">
+  <meta property="og:description" content="See what tokens of on-chain infrastructure projects such as Chainlink, Uniswap and Aave could be worth, what the projects earn today, and what must go right.">
+  <meta property="og:url" content="https://baria.bparlan.com/calculator/">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Playfair+Display:ital@0;1&display=swap">
+  <link rel="stylesheet" href="../styles.css?v=31e489fb">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="backdrop" aria-hidden="true"></div>
+  <div class="top">
+  <nav class="languages" aria-label="Language">
+    <a href="../calculator/" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a>
+    <a href="../tr/calculator/" lang="tr" hreflang="tr" aria-label="Türkçe">TR</a>
+    <a href="../el/calculator/" lang="el" hreflang="el" aria-label="Ελληνικά">GR</a>
+  </nav>
+  <p class="social"><a class="icon" href="https://x.com/bparlan" target="_blank" rel="noopener noreferrer" aria-label="X"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a> <a class="icon" href="https://t.me/bariadao" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a> <a class="icon" href="https://discord.gg/CYndkWzBhP" target="_blank" rel="noopener noreferrer" aria-label="Discord"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg></a> <a class="icon" href="https://github.com/bparlan/baria" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a> <a class="icon" href="mailto:bparlan@bparlan.com"  aria-label="Email"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M2 4.5h20v15H2zM2 5l10 8.5L22 5"/></svg></a></p>
+  </div>
+  <main id="main" class="container">
+    <header class="box wide calc-title">
+      <p><a class="button back" href="../"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21 12H4M11 5l-7 7 7 7"/></svg>Back to BariaDAO</a></p>
+      <h1 lang="en">Own the Rails</h1>
+      <p class="slogan">A calculator for crypto infrastructure</p>
+      <p>The rails are the systems finance runs on. If more of finance moves to blockchains, the projects that carry it could grow with it. Test that idea here: choose projects, an amount and a future.</p>
+    </header>
+
+    <form class="box wide" id="calculator">
+      <h2>Your test</h2>
+      <div class="fields">
+        <div><label for="start">Start with ($)</label><input id="start" name="start" type="number" inputmode="decimal" min="0" max="100000000" step="1" value="1000"></div>
+        <div><label for="monthly">Add every month ($)</label><input id="monthly" name="monthly" type="number" inputmode="decimal" min="0" max="1000000" step="1" value="50"></div>
+        <div><label for="years">Years</label><input id="years" name="years" type="number" inputmode="decimal" min="1" max="20" step="1" value="10"></div>
+      </div>
+      <fieldset><legend>Projects, in equal parts</legend>
+        <label class="check"><input type="checkbox" name="project" value="bitcoin" checked> Bitcoin</label>
+        <label class="check"><input type="checkbox" name="project" value="ethereum" checked> Ethereum</label>
+        <label class="check"><input type="checkbox" name="project" value="chainlink" checked> Chainlink</label>
+        <label class="check"><input type="checkbox" name="project" value="uniswap" checked> Uniswap</label>
+        <label class="check"><input type="checkbox" name="project" value="aave" checked> Aave</label>
+        <label class="check"><input type="checkbox" name="project" value="morpho" checked> Morpho</label>
+      </fieldset>
+    </form>
+
+    <section class="box wide">
+      <fieldset class="cases"><legend>Choose a future</legend>
+        <label><input type="radio" name="case" value="repeat"><span>The past repeats<b id="case-repeat">–</b></span></label>
+        <label><input type="radio" name="case" value="slow" checked><span>Slow growth<b id="case-slow">–</b></span></label>
+        <label><input type="radio" name="case" value="strong"><span>Strong growth<b id="case-strong">–</b></span></label>
+        <label><input type="radio" name="case" value="bank"><span>Bank targets<b id="case-bank">–</b></span></label>
+      </fieldset>
+      <p id="result-case"></p>
+      <h2 id="result-title">Result after 10 years</h2>
+      <p class="total" id="result" role="status">–</p>
+      <p id="staking"></p>
+      <dl class="facts">
+        <div><dt>You put in</dt><dd id="paid">–</dd></div>
+        <div><dt>In today’s money, after 3% inflation a year</dt><dd id="real">–</dd></div>
+      </dl>
+      <p id="income"></p>
+      <h3>Value over time</h3>
+      <div class="chart" id="chart"></div>
+      <p class="note">A smooth line is a simplification. These tokens have often lost more than 80% on the way.</p>
+      <details>
+        <summary>Show as a table</summary>
+        <div class="scroll"><table><thead><tr><th scope="col">Date</th><th scope="col">Value</th></tr></thead><tbody id="chart-rows"></tbody></table></div>
+      </details>
+    </section>
+
+    <section class="box wide">
+      <h2>What would have to be true</h2>
+      <p>The price alone hides the hard part. For each project: its value at the end, and the yearly income it would need to be valued like today.</p>
+      <table class="need">
+        <thead><tr><th scope="col">Project</th><th scope="col">Price</th><th scope="col">Total value</th><th scope="col">Income needed</th></tr></thead>
+        <tbody id="need"></tbody>
+      </table>
+    </section>
+
+    <section class="box wide">
+      <h2>What the last five years showed</h2>
+      <p>Five years ago, $170B was held in on-chain finance. Today it is $60.2B. Some projects grew, but most of these tokens lost value. The idea may still turn out right, but the past does not prove it.</p>
+      <table>
+        <thead><tr><th scope="col">Token</th><th scope="col">5 years ago</th><th scope="col">Today</th><th scope="col">Change</th></tr></thead>
+        <tbody><tr><td>BTC</td><td>$51,064</td><td>$48,940</td><td>-4%</td></tr><tr><td>ETH</td><td>$4,095</td><td>$1,554</td><td>-62%</td></tr><tr><td>LINK</td><td>$22.08</td><td>$7.90</td><td>-64%</td></tr><tr><td>UNI</td><td>$18.03</td><td>$4.43</td><td>-75%</td></tr><tr><td>AAVE</td><td>$273.57</td><td>$93.92</td><td>-66%</td></tr><tr><td>MORPHO</td><td>not traded</td><td>$1.53</td><td>–</td></tr></tbody>
+      </table>
+    </section>
+
+    <section class="wide roadmap">
+      <div class="heading"><h2>The projects</h2><p>What each one does, what it earns and how that reaches the token. Income is for the last 12 months.</p></div>
+      <div class="box project">
+        <h3>Bitcoin <span class="mono">BTC</span></h3>
+        <p><b>Works like:</b> Digital gold</p>
+        <p><b>What holding it gives you:</b> The coin itself. No income and no vote.</p>
+        <p><b>How value reaches the token:</b> It has no income. Its value rests on limited supply and on people wanting to hold it.</p>
+        <p><b>Main risk:</b> Demand can fall, and nothing is paid while you wait.</p>
+        <dl>
+          <div><dt>Market value</dt><dd>$985B</dd></div>
+          <div><dt>Project income</dt><dd>none</dd></div>
+          <div><dt>Used to buy, burn or pay tokens</dt><dd>none</dd></div>
+          <div><dt>Market value ÷ income</dt><dd>–</dd></div>
+          <div><dt>New tokens in the last year</dt><dd>0.8%</dd></div>
+          <div><dt>Staking reward</dt><dd>none</dd></div>
+          <div><dt>Bank forecast for 2030</dt><dd><a href="https://finance.yahoo.com/markets/crypto/articles/standard-chartered-bank-predicts-500k-105132729.html" target="_blank" rel="noopener noreferrer">$500,000</a></dd></div>
+        </dl>
+        <p class="actions"><a class="button" href="https://bitcoin.org" target="_blank" rel="noopener noreferrer">Website</a></p>
+      </div>
+      <div class="box project">
+        <h3>Ethereum <span class="mono">ETH</span></h3>
+        <p><b>Works like:</b> A settlement network</p>
+        <p><b>What holding it gives you:</b> It pays network fees and can be staked for rewards. No formal vote on changes.</p>
+        <p><b>How value reaches the token:</b> Users pay fees in ETH and part of them is destroyed. Stakers earn rewards.</p>
+        <p><b>Main risk:</b> Cheaper networks built on top now pay it very little.</p>
+        <dl>
+          <div><dt>Market value</dt><dd>$190B</dd></div>
+          <div><dt>Project income</dt><dd>$55M</dd></div>
+          <div><dt>Used to buy, burn or pay tokens</dt><dd>$55M</dd></div>
+          <div><dt>Market value ÷ income</dt><dd>3,458 times</dd></div>
+          <div><dt>New tokens in the last year</dt><dd>0.8%</dd></div>
+          <div><dt>Staking reward</dt><dd><a href="https://defillama.com/yields?project=lido" target="_blank" rel="noopener noreferrer">2.8% a year</a></dd></div>
+          <div><dt>Bank forecast for 2030</dt><dd><a href="https://finance.yahoo.com/news/ether-hit-40-000-2030-151200956.html" target="_blank" rel="noopener noreferrer">$40,000</a></dd></div>
+        </dl>
+        <p class="actions"><a class="button" href="https://ethereum.org" target="_blank" rel="noopener noreferrer">Website</a></p>
+      </div>
+      <div class="box project">
+        <h3>Chainlink <span class="mono">LINK</span></h3>
+        <p><b>Works like:</b> A data provider for markets</p>
+        <p><b>What holding it gives you:</b> It can be staked for a reward when places are free. No vote and no direct share of income.</p>
+        <p><b>How value reaches the token:</b> Income is used to buy LINK for a reserve. Stakers earn a separate reward, but places are limited.</p>
+        <p><b>Main risk:</b> Many new tokens still enter the market.</p>
+        <dl>
+          <div><dt>Market value</dt><dd>$6.15B</dd></div>
+          <div><dt>Project income</dt><dd>$58.6M</dd></div>
+          <div><dt>Used to buy, burn or pay tokens</dt><dd>$58.6M</dd></div>
+          <div><dt>Market value ÷ income</dt><dd>105 times</dd></div>
+          <div><dt>New tokens in the last year</dt><dd>9.9%</dd></div>
+          <div><dt>Staking reward</dt><dd><a href="https://nutshellcrypto.com/tools/chainlink-staking-calculator/" target="_blank" rel="noopener noreferrer">4.3% a year</a></dd></div>
+          <div><dt>Bank forecast for 2030</dt><dd><a href="https://finance.yahoo.com/markets/crypto/articles/standard-chartered-sees-4t-tokenization-101906337.html" target="_blank" rel="noopener noreferrer">$200.00</a></dd></div>
+        </dl>
+        <p class="actions"><a class="button" href="https://chain.link" target="_blank" rel="noopener noreferrer">Website</a></p>
+      </div>
+      <div class="box project">
+        <h3>Uniswap <span class="mono">UNI</span></h3>
+        <p><b>Works like:</b> An exchange</p>
+        <p><b>What holding it gives you:</b> Votes on the project’s rules, fees and treasury. No direct payment, but destroyed tokens make yours a larger share.</p>
+        <p><b>How value reaches the token:</b> Part of the trading fees is used to destroy UNI.</p>
+        <p><b>Main risk:</b> Traders can move to a cheaper exchange quickly.</p>
+        <dl>
+          <div><dt>Market value</dt><dd>$2.68B</dd></div>
+          <div><dt>Project income</dt><dd>$72.7M</dd></div>
+          <div><dt>Used to buy, burn or pay tokens</dt><dd>$72.7M</dd></div>
+          <div><dt>Market value ÷ income</dt><dd>37 times</dd></div>
+          <div><dt>New tokens in the last year</dt><dd>0.9%</dd></div>
+          <div><dt>Staking reward</dt><dd>none</dd></div>
+          <div><dt>Bank forecast for 2030</dt><dd><a href="https://cryptonews.net/news/altcoins/33273228/" target="_blank" rel="noopener noreferrer">$100.00</a></dd></div>
+        </dl>
+        <p class="actions"><a class="button" href="https://uniswap.org" target="_blank" rel="noopener noreferrer">Website</a></p>
+      </div>
+      <div class="box project">
+        <h3>Aave <span class="mono">AAVE</span></h3>
+        <p><b>Works like:</b> A bank for loans</p>
+        <p><b>What holding it gives you:</b> Votes on the project’s rules and treasury. No direct payment.</p>
+        <p><b>How value reaches the token:</b> Income goes to a shared treasury, which can buy AAVE. The data shows no purchases since May 2026.</p>
+        <p><b>Main risk:</b> Bad loans or an attack can cause losses.</p>
+        <dl>
+          <div><dt>Market value</dt><dd>$1.45B</dd></div>
+          <div><dt>Project income</dt><dd>$100M</dd></div>
+          <div><dt>Used to buy, burn or pay tokens</dt><dd>$13.3M</dd></div>
+          <div><dt>Market value ÷ income</dt><dd>15 times</dd></div>
+          <div><dt>New tokens in the last year</dt><dd>1.6%</dd></div>
+          <div><dt>Staking reward</dt><dd>none</dd></div>
+          <div><dt>Bank forecast for 2030</dt><dd><a href="https://cryptonews.net/news/altcoins/33273228/" target="_blank" rel="noopener noreferrer">$3,500</a></dd></div>
+        </dl>
+        <p class="actions"><a class="button" href="https://aave.com" target="_blank" rel="noopener noreferrer">Website</a></p>
+      </div>
+      <div class="box project">
+        <h3>Morpho <span class="mono">MORPHO</span></h3>
+        <p><b>Works like:</b> Lending infrastructure</p>
+        <p><b>What holding it gives you:</b> Votes on the project, including whether to switch on its fee. No income today.</p>
+        <p><b>How value reaches the token:</b> Nothing reaches the token today. Holders could vote to switch on a fee.</p>
+        <p><b>Main risk:</b> The project can grow while the token earns nothing.</p>
+        <dl>
+          <div><dt>Market value</dt><dd>$1.09B</dd></div>
+          <div><dt>Project income</dt><dd>none</dd></div>
+          <div><dt>Used to buy, burn or pay tokens</dt><dd>none</dd></div>
+          <div><dt>Market value ÷ income</dt><dd>–</dd></div>
+          <div><dt>New tokens in the last year</dt><dd>31.1%</dd></div>
+          <div><dt>Staking reward</dt><dd>none</dd></div>
+          <div><dt>Bank forecast for 2030</dt><dd><a href="https://cryptonews.net/news/altcoins/33273228/" target="_blank" rel="noopener noreferrer">$60.00</a></dd></div>
+        </dl>
+        <p class="actions"><a class="button" href="https://morpho.org" target="_blank" rel="noopener noreferrer">Website</a></p>
+      </div>
+    </section>
+
+    <section class="box wide">
+      <h2>How it is calculated</h2>
+      <ul class="how"><li>Sector growth: how fast on-chain finance grows. The yearly rate halves every five years, because fast growth does not last.</li><li>Share that reaches the token: a project can succeed while its token does not.</li><li>New tokens: supply grows at last year’s pace until its maximum. This lowers the value of each token.</li><li>Staking: rewards are added to your tokens where a project pays them. The rates can change.</li><li>Inflation: money loses value over time. The second result removes 3% a year, so you can compare it with prices today.</li><li>Not included: taxes, fees, hacks and mistakes with your own keys.</li></ul>
+    </section>
+
+    <section class="box wide">
+      <h2>Please read this</h2>
+      <p>BariaSAFE holds tokens of most of these projects, so we are not neutral. The futures are expectations built on data and on the assumptions listed above, not promises. This is information, not an offer or investment advice. You can lose everything. What you enter stays in your browser.</p>
+      <p class="note">Data from Dec 24, 2026. Sources: <a href="https://defillama.com" target="_blank" rel="noopener noreferrer">DefiLlama</a>, <a href="https://www.coingecko.com" target="_blank" rel="noopener noreferrer">CoinGecko</a>, <a href="https://media-publications.bcg.com/Tokenized-Assets.pdf" target="_blank" rel="noopener noreferrer">BCG and Ripple, Tokenized Assets</a></p>
+    </section>
+
+    <p class="wide back-row"><a class="button back" href="../"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21 12H4M11 5l-7 7 7 7"/></svg>Back to BariaDAO</a></p>
+
+    <footer class="wide">
+      <p class="brand"><a href="https://bparlan.com" target="_blank" rel="noopener noreferrer"><b>parlan</b>tech</a></p>
+      <p class="note">For information only. This page does not accept deposits and is not investment advice.</p>
+    </footer>
+  </main>
+  <script type="application/json" id="page-data">{"lang":"en","today":"2026-12-24","targetDate":"2030-12-31","cases":{"repeat":{"past":true},"slow":{"growth":10,"reach":50},"strong":{"growth":40,"reach":75},"bank":{"targets":true}},"inflation":3,"projects":[{"id":"bitcoin","symbol":"BTC","stake":0,"target":500000,"price":48940,"marketCap":984896023490,"supply":20124390.625,"maxSupply":21000000,"supplyGrowth":0.76,"revenue":null,"toHolders":null,"price1y":87400.60084818323,"price5y":51063.95822590254},{"id":"ethereum","symbol":"ETH","stake":2.8,"target":40000,"price":1554.46,"marketCap":190159987896,"supply":122332152.42829268,"maxSupply":null,"supplyGrowth":0.83,"revenue":54988338,"toHolders":54988338,"price1y":2940.3491843597526,"price5y":4095.369743682822},{"id":"chainlink","symbol":"LINK","stake":4.3,"target":200,"price":7.9,"marketCap":6145037948,"supply":778099970.424884,"maxSupply":1000000000,"supplyGrowth":9.88,"revenue":58598986,"toHolders":58598986,"price1y":12.217578755169306,"price5y":22.07619008408787},{"id":"uniswap","symbol":"UNI","stake":0,"target":100,"price":4.43,"marketCap":2684805597,"supply":605419632.0275135,"maxSupply":883704265.4297156,"supplyGrowth":0.92,"revenue":72732927,"toHolders":72732927,"price1y":5.859798228152513,"price5y":18.030184071089785},{"id":"aave","symbol":"AAVE","stake":0,"target":3500,"price":93.92,"marketCap":1450723455,"supply":15446979.80188817,"maxSupply":16000000,"supplyGrowth":1.61,"revenue":100010110,"toHolders":13258843,"price1y":149.12167322569516,"price5y":273.5660677229238},{"id":"morpho","symbol":"MORPHO","stake":0,"target":60,"price":1.53,"marketCap":1085590836,"supply":710234400.5931933,"maxSupply":1000000000,"supplyGrowth":31.12,"revenue":0,"toHolders":0,"price1y":1.1532382650192317,"price5y":null}],"t":{"cases":{"repeat":{"name":"The past repeats","text":"Each token keeps changing in price as it did over the last five years. Where there is no five-year price, the average of the others is used."},"slow":{"name":"Slow growth","text":"On-chain finance grows 10% a year. Half of that reaches the tokens."},"strong":{"name":"Strong growth","text":"On-chain finance grows 40% a year. Three quarters of that reaches the tokens."},"bank":{"name":"Bank targets","text":"Every token reaches the price Standard Chartered has forecast for the end of 2030, then stays there."}},"staking":"Staking rewards add {amount} of this.","noStaking":"None of the chosen projects pays a staking reward.","result":"Result after {years} years","monthlyIncome":"Taking out 4% a year would give {amount} a month in today’s money.","chart":"Value over time","now":"now {amount}","noIncome":"no income","none":"Choose at least one project."}}</script>
+  <script type="module" src="../calculator.js?v=31e489fb"></script>
+</body>
+</html>
