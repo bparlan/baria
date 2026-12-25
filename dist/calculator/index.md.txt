@@ -8,17 +8,33 @@ The rails are the systems finance runs on. If more of finance moves to blockchai
 
 ## How it is calculated
 
-- Sector growth: how fast on-chain finance grows. The yearly rate halves every five years, because fast growth does not last.
+- Growth: fast growth does not last. The part above 5% a year halves every five years, until normal growth of 5% a year is left.
 - Share that reaches the token: a project can succeed while its token does not.
 - New tokens: supply grows at last year’s pace until its maximum. This lowers the value of each token.
 - Staking: rewards are added to your tokens where a project pays them. The rates can change.
 - Inflation: money loses value over time. The second result removes 3% a year, so you can compare it with prices today.
 - Not included: taxes, fees, hacks and mistakes with your own keys.
 
-- The past repeats: Each token keeps changing in price as it did over the last five years. Where there is no five-year price, the average of the others is used.
+- The past repeats: Each token keeps changing in price as it did over the last five years, but more slowly over time. Where there is no five-year price, the average of the others is used.
 - Slow growth: On-chain finance grows 10% a year. Half of that reaches the tokens.
-- Strong growth: On-chain finance grows 40% a year. Three quarters of that reaches the tokens.
-- Bank targets: Every token reaches the price Standard Chartered has forecast for the end of 2030, then stays there.
+- Strong growth: On-chain finance grows 40% a year at first, then slows towards normal growth. Three quarters of it reaches the tokens.
+- Bank targets: Every token reaches the price Standard Chartered has forecast for the end of 2030, then grows 5% a year.
+
+## What is your slice?
+
+About 20 million bitcoins exist, so one bitcoin is about one 20-millionth of the whole. We call that one slice, and measure every project the same way.
+
+Visa is worth about $800B. If a project grew that large, one slice of it would be worth about $40K.
+
+A cheap slice is not a bargain. It is cheap because the project is small, and it may stay small or fail. New tokens make your slice smaller, and a slice gives no legal claim on a company.
+
+### How we decide how much to hold
+
+1. Limit: first decide how much you could lose completely. This comes before any slice.
+2. System: choose projects that others depend on.
+3. Token: check what holding it gives you. Some projects do well while their token earns nothing.
+4. Slice: within your limit, build it with regular amounts over time.
+5. Yearly check: look again at supply, income and size, and ask if the reasons still hold.
 
 ## What the last five years showed
 

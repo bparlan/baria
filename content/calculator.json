@@ -5,7 +5,9 @@
     "strong": { "growth": 40, "reach": 75 },
     "bank": { "targets": true }
   },
-  "defaults": { "start": 1000, "monthly": 50, "years": 10, "inflation": 3 },
+  "defaults": { "start": 1000, "monthly": 100, "years": 20, "inflation": 3 },
+  "floor": 5,
+  "compare": { "name": "Visa", "marketCap": 800000000000, "date": "2026-12-11", "source": "https://www.fool.com/research/largest-financial-companies/" },
   "targetDate": "2030-12-31",
   "projects": [
     { "id": "bitcoin", "symbol": "BTC", "name": "Bitcoin", "url": "https://bitcoin.org", "stake": 0, "target": 500000, "targetSource": "https://finance.yahoo.com/markets/crypto/articles/standard-chartered-bank-predicts-500k-105132729.html" },

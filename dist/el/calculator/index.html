@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Noto+Serif+Display:ital@0;1&display=swap">
-  <link rel="stylesheet" href="../../styles.css?v=31e489fb">
+  <link rel="stylesheet" href="../../styles.css?v=c39baffe">
 </head>
 <body>
   <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
@@ -56,8 +56,8 @@
       <h2>Η δοκιμή σας</h2>
       <div class="fields">
         <div><label for="start">Αρχικό ποσό ($)</label><input id="start" name="start" type="number" inputmode="decimal" min="0" max="100000000" step="1" value="1000"></div>
-        <div><label for="monthly">Προσθήκη κάθε μήνα ($)</label><input id="monthly" name="monthly" type="number" inputmode="decimal" min="0" max="1000000" step="1" value="50"></div>
-        <div><label for="years">Έτη</label><input id="years" name="years" type="number" inputmode="decimal" min="1" max="20" step="1" value="10"></div>
+        <div><label for="monthly">Προσθήκη κάθε μήνα ($)</label><input id="monthly" name="monthly" type="number" inputmode="decimal" min="0" max="1000000" step="1" value="100"></div>
+        <div><label for="years">Έτη</label><input id="years" name="years" type="number" inputmode="decimal" min="1" max="20" step="1" value="20"></div>
       </div>
       <fieldset><legend>Έργα, σε ίσα μέρη</legend>
         <label class="check"><input type="checkbox" name="project" value="bitcoin" checked> Bitcoin</label>
@@ -77,7 +77,7 @@
         <label><input type="radio" name="case" value="bank"><span>Στόχοι τράπεζας<b id="case-bank">–</b></span></label>
       </fieldset>
       <p id="result-case"></p>
-      <h2 id="result-title">Αποτέλεσμα μετά από 10 έτη</h2>
+      <h2 id="result-title">Αποτέλεσμα μετά από 20 έτη</h2>
       <p class="total" id="result" role="status">–</p>
       <p id="staking"></p>
       <dl class="facts">
@@ -101,6 +101,19 @@
         <thead><tr><th scope="col">Έργο</th><th scope="col">Τιμή</th><th scope="col">Συνολική αξία</th><th scope="col">Εισόδημα που χρειάζεται</th></tr></thead>
         <tbody id="need"></tbody>
       </table>
+    </section>
+
+    <section class="box wide">
+      <h2>Ποιο είναι το κομμάτι σας;</h2>
+      <p>Υπάρχουν περίπου 20 εκατομμύρια bitcoin, άρα ένα bitcoin είναι περίπου το 1/20.000.000 του συνόλου. Αυτό το λέμε ένα κομμάτι και μετράμε κάθε έργο με τον ίδιο τρόπο.</p>
+      <table class="need">
+        <thead><tr><th scope="col">Έργο</th><th scope="col">Ένα κομμάτι σήμερα</th><th scope="col">Τα κομμάτια σας στο τέλος</th><th scope="col">Αύξηση ως τη Visa</th></tr></thead>
+        <tbody id="slices"></tbody>
+      </table>
+      <p>Η Visa αξίζει περίπου 800 δισ. $. Αν ένα έργο γινόταν τόσο μεγάλο, ένα κομμάτι του θα άξιζε περίπου 40.000 $. <a href="https://www.fool.com/research/largest-financial-companies/" target="_blank" rel="noopener noreferrer">Πηγές</a></p>
+      <p class="note">Ένα φθηνό κομμάτι δεν είναι ευκαιρία. Είναι φθηνό επειδή το έργο είναι μικρό, και μπορεί να μείνει μικρό ή να αποτύχει. Τα νέα token μικραίνουν το κομμάτι σας, και ένα κομμάτι δεν δίνει νομικό δικαίωμα σε εταιρεία.</p>
+      <h3>Πώς αποφασίζουμε πόσο να κρατάμε</h3>
+      <ol class="how"><li>Όριο: αποφασίστε πρώτα πόσα θα μπορούσατε να χάσετε εντελώς. Αυτό προηγείται από κάθε κομμάτι.</li><li>Σύστημα: επιλέξτε έργα από τα οποία εξαρτώνται άλλοι.</li><li>Token: δείτε τι σας δίνει όταν το κρατάτε. Κάποια έργα πετυχαίνουν ενώ το token τους δεν κερδίζει τίποτα.</li><li>Κομμάτι: μέσα στο όριό σας, χτίστε το με τακτικά ποσά με τον καιρό.</li><li>Ετήσιος έλεγχος: ξαναδείτε προσφορά, εισόδημα και μέγεθος, και αν ισχύουν ακόμη οι λόγοι.</li></ol>
     </section>
 
     <section class="box wide">
@@ -220,7 +233,7 @@
 
     <section class="box wide">
       <h2>Πώς υπολογίζεται</h2>
-      <ul class="how"><li>Ανάπτυξη κλάδου: πόσο γρήγορα μεγαλώνουν τα on-chain χρηματοοικονομικά. Ο ετήσιος ρυθμός μειώνεται στο μισό κάθε πέντε χρόνια, γιατί η γρήγορη ανάπτυξη δεν διαρκεί.</li><li>Μερίδιο που φτάνει στο token: ένα έργο μπορεί να πετύχει χωρίς να πετύχει το token του.</li><li>Νέα token: η προσφορά αυξάνεται με τον περσινό ρυθμό μέχρι το ανώτατο όριό της. Αυτό μειώνει την αξία κάθε token.</li><li>Staking: οι ανταμοιβές προστίθενται στα token σας όπου τις δίνει ένα έργο. Τα ποσοστά μπορεί να αλλάξουν.</li><li>Πληθωρισμός: το χρήμα χάνει αξία με τον χρόνο. Το δεύτερο αποτέλεσμα αφαιρεί 3% τον χρόνο, ώστε να το συγκρίνετε με τις σημερινές τιμές.</li><li>Δεν περιλαμβάνονται: φόροι, προμήθειες, επιθέσεις και λάθη με τα δικά σας κλειδιά.</li></ul>
+      <ul class="how"><li>Ανάπτυξη: η γρήγορη ανάπτυξη δεν διαρκεί. Το μέρος πάνω από 5% τον χρόνο μειώνεται στο μισό κάθε πέντε χρόνια, μέχρι να μείνει η κανονική ανάπτυξη 5% τον χρόνο.</li><li>Μερίδιο που φτάνει στο token: ένα έργο μπορεί να πετύχει χωρίς να πετύχει το token του.</li><li>Νέα token: η προσφορά αυξάνεται με τον περσινό ρυθμό μέχρι το ανώτατο όριό της. Αυτό μειώνει την αξία κάθε token.</li><li>Staking: οι ανταμοιβές προστίθενται στα token σας όπου τις δίνει ένα έργο. Τα ποσοστά μπορεί να αλλάξουν.</li><li>Πληθωρισμός: το χρήμα χάνει αξία με τον χρόνο. Το δεύτερο αποτέλεσμα αφαιρεί 3% τον χρόνο, ώστε να το συγκρίνετε με τις σημερινές τιμές.</li><li>Δεν περιλαμβάνονται: φόροι, προμήθειες, επιθέσεις και λάθη με τα δικά σας κλειδιά.</li></ul>
     </section>
 
     <section class="box wide">
@@ -236,7 +249,7 @@
       <p class="note">Μόνο για ενημέρωση. Η σελίδα δεν δέχεται καταθέσεις και δεν αποτελεί επενδυτική συμβουλή.</p>
     </footer>
   </main>
-  <script type="application/json" id="page-data">{"lang":"el","today":"2026-12-24","targetDate":"2030-12-31","cases":{"repeat":{"past":true},"slow":{"growth":10,"reach":50},"strong":{"growth":40,"reach":75},"bank":{"targets":true}},"inflation":3,"projects":[{"id":"bitcoin","symbol":"BTC","stake":0,"target":500000,"price":49087,"marketCap":987842451300,"supply":20124390.625,"maxSupply":21000000,"supplyGrowth":0.76,"revenue":null,"toHolders":null,"price1y":87322.63172475321,"price5y":50974.70563250357},{"id":"ethereum","symbol":"ETH","stake":2.8,"target":40000,"price":1557.46,"marketCap":190527657343,"supply":122332152.42829268,"maxSupply":null,"supplyGrowth":0.83,"revenue":54988338,"toHolders":54988338,"price1y":2940.206597956857,"price5y":4089.652742621086},{"id":"chainlink","symbol":"LINK","stake":4.3,"target":200,"price":7.91,"marketCap":6158089708,"supply":778099970.424884,"maxSupply":1000000000,"supplyGrowth":9.88,"revenue":58598986,"toHolders":58598986,"price1y":12.182538838435217,"price5y":22.05211524499184},{"id":"uniswap","symbol":"UNI","stake":0,"target":100,"price":4.44,"marketCap":2687048292,"supply":605419632.0275135,"maxSupply":883704265.4297156,"supplyGrowth":0.92,"revenue":72732927,"toHolders":72732927,"price1y":5.827794202253701,"price5y":17.972569303123098},{"id":"aave","symbol":"AAVE","stake":0,"target":3500,"price":94.28,"marketCap":1456387055,"supply":15446979.82185228,"maxSupply":16000000,"supplyGrowth":1.61,"revenue":100010110,"toHolders":13258843,"price1y":148.7594676584933,"price5y":275.5202977022896},{"id":"morpho","symbol":"MORPHO","stake":0,"target":60,"price":1.54,"marketCap":1094731353,"supply":710235311.6866056,"maxSupply":1000000000,"supplyGrowth":31.12,"revenue":0,"toHolders":0,"price1y":1.1526496131414974,"price5y":null}],"t":{"cases":{"repeat":{"name":"Το παρελθόν επαναλαμβάνεται","text":"Η τιμή κάθε token συνεχίζει να αλλάζει όπως τα τελευταία πέντε χρόνια. Όπου δεν υπάρχει τιμή πενταετίας, χρησιμοποιείται ο μέσος όρος των άλλων."},"slow":{"name":"Αργή ανάπτυξη","text":"Τα χρηματοοικονομικά on-chain μεγαλώνουν 10% τον χρόνο. Το μισό φτάνει στα token."},"strong":{"name":"Ισχυρή ανάπτυξη","text":"Τα χρηματοοικονομικά on-chain μεγαλώνουν 40% τον χρόνο. Τα τρία τέταρτα φτάνουν στα token."},"bank":{"name":"Στόχοι τράπεζας","text":"Κάθε token φτάνει στην τιμή που προβλέπει η Standard Chartered για το τέλος του 2030 και μένει εκεί."}},"staking":"Οι ανταμοιβές staking προσθέτουν {amount} σε αυτό.","noStaking":"Κανένα από τα επιλεγμένα έργα δεν δίνει ανταμοιβή staking.","result":"Αποτέλεσμα μετά από {years} έτη","monthlyIncome":"Αν αποσύρετε 4% τον χρόνο, θα παίρνετε {amount} τον μήνα σε σημερινά χρήματα.","chart":"Η αξία στον χρόνο","now":"τώρα {amount}","noIncome":"χωρίς εισόδημα","none":"Επιλέξτε τουλάχιστον ένα έργο."}}</script>
-  <script type="module" src="../../calculator.js?v=31e489fb"></script>
+  <script type="application/json" id="page-data">{"lang":"el","today":"2026-12-24","targetDate":"2030-12-31","cases":{"repeat":{"past":true},"slow":{"growth":10,"reach":50},"strong":{"growth":40,"reach":75},"bank":{"targets":true}},"inflation":3,"floor":5,"compare":{"marketCap":800000000000},"projects":[{"id":"bitcoin","symbol":"BTC","stake":0,"target":500000,"price":49087,"marketCap":987842451300,"supply":20124390.625,"maxSupply":21000000,"supplyGrowth":0.76,"revenue":null,"toHolders":null,"price1y":87322.63172475321,"price5y":50974.70563250357},{"id":"ethereum","symbol":"ETH","stake":2.8,"target":40000,"price":1557.46,"marketCap":190527657343,"supply":122332152.42829268,"maxSupply":null,"supplyGrowth":0.83,"revenue":54988338,"toHolders":54988338,"price1y":2940.206597956857,"price5y":4089.652742621086},{"id":"chainlink","symbol":"LINK","stake":4.3,"target":200,"price":7.91,"marketCap":6158089708,"supply":778099970.424884,"maxSupply":1000000000,"supplyGrowth":9.88,"revenue":58598986,"toHolders":58598986,"price1y":12.182538838435217,"price5y":22.05211524499184},{"id":"uniswap","symbol":"UNI","stake":0,"target":100,"price":4.44,"marketCap":2687048292,"supply":605419632.0275135,"maxSupply":883704265.4297156,"supplyGrowth":0.92,"revenue":72732927,"toHolders":72732927,"price1y":5.827794202253701,"price5y":17.972569303123098},{"id":"aave","symbol":"AAVE","stake":0,"target":3500,"price":94.28,"marketCap":1456387055,"supply":15446979.82185228,"maxSupply":16000000,"supplyGrowth":1.61,"revenue":100010110,"toHolders":13258843,"price1y":148.7594676584933,"price5y":275.5202977022896},{"id":"morpho","symbol":"MORPHO","stake":0,"target":60,"price":1.54,"marketCap":1094731353,"supply":710235311.6866056,"maxSupply":1000000000,"supplyGrowth":31.12,"revenue":0,"toHolders":0,"price1y":1.1526496131414974,"price5y":null}],"t":{"cases":{"repeat":{"name":"Το παρελθόν επαναλαμβάνεται","text":"Η τιμή κάθε token συνεχίζει να αλλάζει όπως τα τελευταία πέντε χρόνια, αλλά πιο αργά με τον καιρό. Όπου δεν υπάρχει τιμή πενταετίας, χρησιμοποιείται ο μέσος όρος των άλλων."},"slow":{"name":"Αργή ανάπτυξη","text":"Τα χρηματοοικονομικά on-chain μεγαλώνουν 10% τον χρόνο. Το μισό φτάνει στα token."},"strong":{"name":"Ισχυρή ανάπτυξη","text":"Τα χρηματοοικονομικά on-chain μεγαλώνουν στην αρχή 40% τον χρόνο και μετά επιβραδύνονται προς την κανονική ανάπτυξη. Τα τρία τέταρτα φτάνουν στα token."},"bank":{"name":"Στόχοι τράπεζας","text":"Κάθε token φτάνει στην τιμή που προβλέπει η Standard Chartered για το τέλος του 2030 και μετά αυξάνεται 5% τον χρόνο."}},"staking":"Οι ανταμοιβές staking προσθέτουν {amount} σε αυτό.","noStaking":"Κανένα από τα επιλεγμένα έργα δεν δίνει ανταμοιβή staking.","result":"Αποτέλεσμα μετά από {years} έτη","monthlyIncome":"Αν αποσύρετε 4% τον χρόνο, θα παίρνετε {amount} τον μήνα σε σημερινά χρήματα.","chart":"Η αξία στον χρόνο","now":"τώρα {amount}","noIncome":"χωρίς εισόδημα","larger":"ήδη πάνω","none":"Επιλέξτε τουλάχιστον ένα έργο."}}</script>
+  <script type="module" src="../../calculator.js?v=c39baffe"></script>
 </body>
 </html>

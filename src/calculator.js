@@ -1,8 +1,8 @@
 // Browser logic for /calculator/. Nothing that is typed here leaves the page.
 import { drawChart } from "./chart.js";
-import { simulate } from "./model.js";
+import { simulate, SLICES } from "./model.js";
 
-const { lang, today, targetDate, cases, inflation, projects, t } = JSON.parse(document.getElementById("page-data").textContent);
+const { lang, today, targetDate, cases, inflation, floor, compare, projects, t } = JSON.parse(document.getElementById("page-data").textContent);
 const $ = (id) => document.getElementById(id);
 const form = $("calculator");
 const usd = (n, options = {}) => new Intl.NumberFormat(lang, { style: "currency", currency: "USD", currencyDisplay: "narrowSymbol", maximumFractionDigits: 0, ...options }).format(n);
@@ -18,6 +18,7 @@ function row(cells) {
   }
   return tr;
 }
+const count = (n) => new Intl.NumberFormat(lang, { maximumSignificantDigits: 2 }).format(n);
 const small = (text) => Object.assign(document.createElement("small"), { textContent: text });
 
 // An empty or impossible entry falls back to the nearest allowed value.
@@ -38,11 +39,11 @@ function update() {
   if (!chosen.length) {
     $("result").textContent = t.none;
     for (const id of ["paid", "real", ...Object.keys(cases).map((k) => `case-${k}`)]) $(id).textContent = "–";
-    for (const id of ["need", "chart", "chart-rows"]) $(id).replaceChildren();
+    for (const id of ["need", "slices", "chart", "chart-rows"]) $(id).replaceChildren();
     $("income").textContent = $("staking").textContent = "";
     return;
   }
-  const input = { start: read("start"), monthly: read("monthly"), years, inflation, today, targetDate };
+  const input = { start: read("start"), monthly: read("monthly"), years, inflation, floor, today, targetDate };
   const results = Object.fromEntries(Object.entries(cases).map(([k, kase]) => [k, simulate({ ...input, kase, projects: chosen })]));
   for (const [k, r] of Object.entries(results)) $(`case-${k}`).textContent = usd(r.value);
   const result = results[selected];
@@ -55,6 +56,14 @@ function update() {
   $("income").textContent = t.monthlyIncome.replace("{amount}", usd((result.real * 0.04) / 12));
   $("need").replaceChildren(
     ...result.projects.map((r, i) => row([r.symbol, times(r.multiple), [big(r.marketCap), small(t.now.replace("{amount}", big(chosen[i].marketCap)))], r.incomeNeeded === null ? t.noIncome : [big(r.incomeNeeded), small(t.now.replace("{amount}", big(chosen[i].revenue)))]])),
+  );
+  $("slices").replaceChildren(
+    ...result.projects.map((r, i) => {
+      const p = chosen[i];
+      const cost = (p.price * p.supply) / SLICES;
+      const growth = compare.marketCap / p.marketCap;
+      return row([r.symbol, usd(cost), count(r.slices), growth > 1 ? times(growth) : t.larger]);
+    }),
   );
   const firstYear = Number(today.slice(0, 4));
   const points = result.path.map(([year, value]) => [`${firstYear + year}${today.slice(4)}`, value]);

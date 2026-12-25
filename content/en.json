@@ -86,7 +86,7 @@
     "cases": {
       "repeat": {
         "name": "The past repeats",
-        "text": "Each token keeps changing in price as it did over the last five years. Where there is no five-year price, the average of the others is used."
+        "text": "Each token keeps changing in price as it did over the last five years, but more slowly over time. Where there is no five-year price, the average of the others is used."
       },
       "slow": {
         "name": "Slow growth",
@@ -94,11 +94,11 @@
       },
       "strong": {
         "name": "Strong growth",
-        "text": "On-chain finance grows 40% a year. Three quarters of that reaches the tokens."
+        "text": "On-chain finance grows 40% a year at first, then slows towards normal growth. Three quarters of it reaches the tokens."
       },
       "bank": {
         "name": "Bank targets",
-        "text": "Every token reaches the price Standard Chartered has forecast for the end of 2030, then stays there."
+        "text": "Every token reaches the price Standard Chartered has forecast for the end of 2030, then grows 5% a year."
       }
     },
     "result": "Result after {years} years",
@@ -116,9 +116,28 @@
     "now": "now {amount}",
     "noIncome": "no income",
     "none": "Choose at least one project.",
+    "larger": "already larger",
+    "sliceTitle": "What is your slice?",
+    "sliceIntro": "About 20 million bitcoins exist, so one bitcoin is about one 20-millionth of the whole. We call that one slice, and measure every project the same way.",
+    "sliceHead": [
+      "Project",
+      "One slice today",
+      "Your slices at the end",
+      "Growth to Visa’s size"
+    ],
+    "sliceBody": "Visa is worth about {size}. If a project grew that large, one slice of it would be worth about {slice}.",
+    "sliceNote": "A cheap slice is not a bargain. It is cheap because the project is small, and it may stay small or fail. New tokens make your slice smaller, and a slice gives no legal claim on a company.",
+    "methodTitle": "How we decide how much to hold",
+    "method": [
+      "Limit: first decide how much you could lose completely. This comes before any slice.",
+      "System: choose projects that others depend on.",
+      "Token: check what holding it gives you. Some projects do well while their token earns nothing.",
+      "Slice: within your limit, build it with regular amounts over time.",
+      "Yearly check: look again at supply, income and size, and ask if the reasons still hold."
+    ],
     "howTitle": "How it is calculated",
     "how": [
-      "Sector growth: how fast on-chain finance grows. The yearly rate halves every five years, because fast growth does not last.",
+      "Growth: fast growth does not last. The part above 5% a year halves every five years, until normal growth of 5% a year is left.",
       "Share that reaches the token: a project can succeed while its token does not.",
       "New tokens: supply grows at last year’s pace until its maximum. This lowers the value of each token.",
       "Staking: rewards are added to your tokens where a project pays them. The rates can change.",

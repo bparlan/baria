@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Playfair+Display:ital@0;1&display=swap">
-  <link rel="stylesheet" href="../../styles.css?v=31e489fb">
+  <link rel="stylesheet" href="../../styles.css?v=c39baffe">
 </head>
 <body>
   <a class="skip" href="#main">İçeriğe geç</a>
@@ -56,8 +56,8 @@
       <h2>Senin testin</h2>
       <div class="fields">
         <div><label for="start">Başlangıç tutarı ($)</label><input id="start" name="start" type="number" inputmode="decimal" min="0" max="100000000" step="1" value="1000"></div>
-        <div><label for="monthly">Her ay eklenen ($)</label><input id="monthly" name="monthly" type="number" inputmode="decimal" min="0" max="1000000" step="1" value="50"></div>
-        <div><label for="years">Yıl</label><input id="years" name="years" type="number" inputmode="decimal" min="1" max="20" step="1" value="10"></div>
+        <div><label for="monthly">Her ay eklenen ($)</label><input id="monthly" name="monthly" type="number" inputmode="decimal" min="0" max="1000000" step="1" value="100"></div>
+        <div><label for="years">Yıl</label><input id="years" name="years" type="number" inputmode="decimal" min="1" max="20" step="1" value="20"></div>
       </div>
       <fieldset><legend>Projeler, eşit paylarla</legend>
         <label class="check"><input type="checkbox" name="project" value="bitcoin" checked> Bitcoin</label>
@@ -77,7 +77,7 @@
         <label><input type="radio" name="case" value="bank"><span>Banka hedefleri<b id="case-bank">–</b></span></label>
       </fieldset>
       <p id="result-case"></p>
-      <h2 id="result-title">10 yıl sonraki sonuç</h2>
+      <h2 id="result-title">20 yıl sonraki sonuç</h2>
       <p class="total" id="result" role="status">–</p>
       <p id="staking"></p>
       <dl class="facts">
@@ -101,6 +101,19 @@
         <thead><tr><th scope="col">Proje</th><th scope="col">Fiyat</th><th scope="col">Toplam değer</th><th scope="col">Gereken gelir</th></tr></thead>
         <tbody id="need"></tbody>
       </table>
+    </section>
+
+    <section class="box wide">
+      <h2>Senin dilimin ne kadar?</h2>
+      <p>Yaklaşık 20 milyon bitcoin var, yani bir bitcoin bütünün yaklaşık 20 milyonda biri. Buna bir dilim diyoruz ve her projeyi aynı şekilde ölçüyoruz.</p>
+      <table class="need">
+        <thead><tr><th scope="col">Proje</th><th scope="col">Bugün bir dilim</th><th scope="col">Dönem sonunda dilimlerin</th><th scope="col">Visa’nın boyutu için büyüme</th></tr></thead>
+        <tbody id="slices"></tbody>
+      </table>
+      <p>Visa’nın değeri yaklaşık $800 Mr. Bir proje bu kadar büyürse, bir dilimi yaklaşık $40.000 eder. <a href="https://www.fool.com/research/largest-financial-companies/" target="_blank" rel="noopener noreferrer">Kaynaklar</a></p>
+      <p class="note">Ucuz dilim, kelepir demek değildir. Proje küçük olduğu için ucuzdur; küçük kalabilir veya başarısız olabilir. Yeni tokenlar dilimini küçültür. Bir dilim, bir şirket üzerinde yasal hak vermez.</p>
+      <h3>Ne kadar tutacağımıza nasıl karar veriyoruz?</h3>
+      <ol class="how"><li>Sınır: önce tamamını kaybetmeyi göze alabileceğin tutarı belirle. Bu, her dilimden önce gelir.</li><li>Sistem: başkalarının ihtiyaç duyduğu projeleri seç.</li><li>Token: tutmanın sana ne sağladığına bak. Bazı projeler başarılı olurken tokenları hiçbir şey kazanmaz.</li><li>Dilim: sınırının içinde kalarak düzenli tutarlarla zamanla büyüt.</li><li>Yıllık kontrol: arza, gelire ve boyuta yeniden bak; nedenlerin hâlâ geçerli olup olmadığını sor.</li></ol>
     </section>
 
     <section class="box wide">
@@ -220,7 +233,7 @@
 
     <section class="box wide">
       <h2>Nasıl hesaplanıyor?</h2>
-      <ul class="how"><li>Sektör büyümesi: zincir üstü finansın büyüme hızı. Hızlı büyüme kalıcı olmadığından yıllık oran her beş yılda yarıya iner.</li><li>Tokena yansıyan pay: bir proje başarılı olurken tokenı başarılı olmayabilir.</li><li>Yeni tokenlar: arz, üst sınırına kadar geçen yılki hızla artar. Bu, her bir tokenın değerini düşürür.</li><li>Stake: ödül veren projelerde ödüller tokenlarına eklenir. Oranlar değişebilir.</li><li>Enflasyon: para zamanla değer kaybeder. İkinci sonuçtan yılda %3 düşülür, böylece bugünkü fiyatlarla karşılaştırabilirsin.</li><li>Dahil olmayanlar: vergiler, ücretler, saldırılar ve kendi anahtarlarınla yapacağın hatalar.</li></ul>
+      <ul class="how"><li>Büyüme: hızlı büyüme kalıcı değildir. Yılda %5’in üzerindeki kısım her beş yılda yarıya iner ve sonunda yılda %5’lik normal büyüme kalır.</li><li>Tokena yansıyan pay: bir proje başarılı olurken tokenı başarılı olmayabilir.</li><li>Yeni tokenlar: arz, üst sınırına kadar geçen yılki hızla artar. Bu, her bir tokenın değerini düşürür.</li><li>Stake: ödül veren projelerde ödüller tokenlarına eklenir. Oranlar değişebilir.</li><li>Enflasyon: para zamanla değer kaybeder. İkinci sonuçtan yılda %3 düşülür, böylece bugünkü fiyatlarla karşılaştırabilirsin.</li><li>Dahil olmayanlar: vergiler, ücretler, saldırılar ve kendi anahtarlarınla yapacağın hatalar.</li></ul>
     </section>
 
     <section class="box wide">
@@ -236,7 +249,7 @@
       <p class="note">Yalnızca bilgilendirme amaçlıdır. Bu sayfa para yatırma kabul etmez ve yatırım tavsiyesi değildir.</p>
     </footer>
   </main>
-  <script type="application/json" id="page-data">{"lang":"tr","today":"2026-12-24","targetDate":"2030-12-31","cases":{"repeat":{"past":true},"slow":{"growth":10,"reach":50},"strong":{"growth":40,"reach":75},"bank":{"targets":true}},"inflation":3,"projects":[{"id":"bitcoin","symbol":"BTC","stake":0,"target":500000,"price":49087,"marketCap":987842451300,"supply":20124390.625,"maxSupply":21000000,"supplyGrowth":0.76,"revenue":null,"toHolders":null,"price1y":87322.63172475321,"price5y":50974.70563250357},{"id":"ethereum","symbol":"ETH","stake":2.8,"target":40000,"price":1557.46,"marketCap":190527657343,"supply":122332152.42829268,"maxSupply":null,"supplyGrowth":0.83,"revenue":54988338,"toHolders":54988338,"price1y":2940.206597956857,"price5y":4089.652742621086},{"id":"chainlink","symbol":"LINK","stake":4.3,"target":200,"price":7.91,"marketCap":6158089708,"supply":778099970.424884,"maxSupply":1000000000,"supplyGrowth":9.88,"revenue":58598986,"toHolders":58598986,"price1y":12.182538838435217,"price5y":22.05211524499184},{"id":"uniswap","symbol":"UNI","stake":0,"target":100,"price":4.44,"marketCap":2687048292,"supply":605419632.0275135,"maxSupply":883704265.4297156,"supplyGrowth":0.92,"revenue":72732927,"toHolders":72732927,"price1y":5.827794202253701,"price5y":17.972569303123098},{"id":"aave","symbol":"AAVE","stake":0,"target":3500,"price":94.28,"marketCap":1456387055,"supply":15446979.82185228,"maxSupply":16000000,"supplyGrowth":1.61,"revenue":100010110,"toHolders":13258843,"price1y":148.7594676584933,"price5y":275.5202977022896},{"id":"morpho","symbol":"MORPHO","stake":0,"target":60,"price":1.54,"marketCap":1094731353,"supply":710235311.6866056,"maxSupply":1000000000,"supplyGrowth":31.12,"revenue":0,"toHolders":0,"price1y":1.1526496131414974,"price5y":null}],"t":{"cases":{"repeat":{"name":"Geçmiş tekrarlanır","text":"Her tokenın fiyatı son beş yıldaki gibi değişmeye devam eder. Beş yıllık fiyatı olmayanlar için diğerlerinin ortalaması kullanılır."},"slow":{"name":"Yavaş büyüme","text":"Zincir üstü finans yılda %10 büyür. Bunun yarısı tokenlara yansır."},"strong":{"name":"Güçlü büyüme","text":"Zincir üstü finans yılda %40 büyür. Bunun dörtte üçü tokenlara yansır."},"bank":{"name":"Banka hedefleri","text":"Her token, Standard Chartered’ın 2030 sonu için tahmin ettiği fiyata ulaşır ve orada kalır."}},"staking":"Bunun {amount} kadarı stake ödüllerinden gelir.","noStaking":"Seçilen projelerin hiçbiri stake ödülü vermiyor.","result":"{years} yıl sonraki sonuç","monthlyIncome":"Yılda %4’ünü çekersen, bugünün parasıyla ayda {amount} alırsın.","chart":"Değerin seyri","now":"şu an {amount}","noIncome":"gelir yok","none":"En az bir proje seç."}}</script>
-  <script type="module" src="../../calculator.js?v=31e489fb"></script>
+  <script type="application/json" id="page-data">{"lang":"tr","today":"2026-12-24","targetDate":"2030-12-31","cases":{"repeat":{"past":true},"slow":{"growth":10,"reach":50},"strong":{"growth":40,"reach":75},"bank":{"targets":true}},"inflation":3,"floor":5,"compare":{"marketCap":800000000000},"projects":[{"id":"bitcoin","symbol":"BTC","stake":0,"target":500000,"price":49087,"marketCap":987842451300,"supply":20124390.625,"maxSupply":21000000,"supplyGrowth":0.76,"revenue":null,"toHolders":null,"price1y":87322.63172475321,"price5y":50974.70563250357},{"id":"ethereum","symbol":"ETH","stake":2.8,"target":40000,"price":1557.46,"marketCap":190527657343,"supply":122332152.42829268,"maxSupply":null,"supplyGrowth":0.83,"revenue":54988338,"toHolders":54988338,"price1y":2940.206597956857,"price5y":4089.652742621086},{"id":"chainlink","symbol":"LINK","stake":4.3,"target":200,"price":7.91,"marketCap":6158089708,"supply":778099970.424884,"maxSupply":1000000000,"supplyGrowth":9.88,"revenue":58598986,"toHolders":58598986,"price1y":12.182538838435217,"price5y":22.05211524499184},{"id":"uniswap","symbol":"UNI","stake":0,"target":100,"price":4.44,"marketCap":2687048292,"supply":605419632.0275135,"maxSupply":883704265.4297156,"supplyGrowth":0.92,"revenue":72732927,"toHolders":72732927,"price1y":5.827794202253701,"price5y":17.972569303123098},{"id":"aave","symbol":"AAVE","stake":0,"target":3500,"price":94.28,"marketCap":1456387055,"supply":15446979.82185228,"maxSupply":16000000,"supplyGrowth":1.61,"revenue":100010110,"toHolders":13258843,"price1y":148.7594676584933,"price5y":275.5202977022896},{"id":"morpho","symbol":"MORPHO","stake":0,"target":60,"price":1.54,"marketCap":1094731353,"supply":710235311.6866056,"maxSupply":1000000000,"supplyGrowth":31.12,"revenue":0,"toHolders":0,"price1y":1.1526496131414974,"price5y":null}],"t":{"cases":{"repeat":{"name":"Geçmiş tekrarlanır","text":"Her tokenın fiyatı son beş yıldaki gibi değişmeye devam eder, ama değişim zamanla yavaşlar. Beş yıllık fiyatı olmayanlar için diğerlerinin ortalaması kullanılır."},"slow":{"name":"Yavaş büyüme","text":"Zincir üstü finans yılda %10 büyür. Bunun yarısı tokenlara yansır."},"strong":{"name":"Güçlü büyüme","text":"Zincir üstü finans başta yılda %40 büyür, sonra normal büyümeye doğru yavaşlar. Bunun dörtte üçü tokenlara yansır."},"bank":{"name":"Banka hedefleri","text":"Her token, Standard Chartered’ın 2030 sonu için tahmin ettiği fiyata ulaşır, sonra yılda %5 büyür."}},"staking":"Bunun {amount} kadarı stake ödüllerinden gelir.","noStaking":"Seçilen projelerin hiçbiri stake ödülü vermiyor.","result":"{years} yıl sonraki sonuç","monthlyIncome":"Yılda %4’ünü çekersen, bugünün parasıyla ayda {amount} alırsın.","chart":"Değerin seyri","now":"şu an {amount}","noIncome":"gelir yok","larger":"zaten büyük","none":"En az bir proje seç."}}</script>
+  <script type="module" src="../../calculator.js?v=c39baffe"></script>
 </body>
 </html>

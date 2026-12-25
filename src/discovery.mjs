@@ -1,3 +1,5 @@
+import { SLICES } from "./model.js";
+
 // Files for search engines and AI assistants, made from the same content as the page.
 // Text copies end in .md.txt so that any web server sends them as readable text instead of a download.
 export const textAddress = (lang, slug = "") => `${lang.path}${slug}index.md.txt`;
@@ -59,6 +61,12 @@ export function calculatorText({ lang, t, site, calculator, facts }) {
     `## ${c.howTitle}`,
     list(c.how),
     list(Object.values(c.cases).map((k) => `${k.name}: ${k.text}`)),
+    `## ${c.sliceTitle}`,
+    c.sliceIntro,
+    c.sliceBody.replace("{size}", big(calculator.compare.marketCap)).replace("{slice}", big(calculator.compare.marketCap / SLICES)),
+    c.sliceNote,
+    `### ${c.methodTitle}`,
+    c.method.map((m, i) => `${i + 1}. ${m}`).join("\n"),
     `## ${c.pastTitle}`,
     c.pastBody.replace("{then}", big(facts.sector.past)).replace("{now}", big(facts.sector.now)),
     `| ${c.pastHead.join(" | ")} |\n|---|---|---|---|\n${calculator.projects

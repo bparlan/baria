@@ -208,6 +208,7 @@ fieldset legend { grid-column: 1 / -1; }
 .back:hover svg { transform: translateX(-4px); }
 .back-row { padding: 12px 0; text-align: center; }
 .need { margin-top: 20px; font-size: 16px; }
+.need + p { margin-top: 20px; }
 .need small { display: block; font-size: 12px; }
 .project { text-align: left; }
 .project h3 { text-align: center; }
@@ -217,6 +218,7 @@ fieldset legend { grid-column: 1 / -1; }
 .project dl div { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 6px 0; border-bottom: var(--line); }
 .project dd { flex: none; font-weight: 500; }
 .how { padding-left: 20px; list-style: square; text-align: left; font-size: 17px; font-weight: 300; }
+ol.how { list-style: decimal; }
 .how li { margin-bottom: 8px; }
 section > p + table { margin-top: 20px; }
 @media (max-width: 640px) {

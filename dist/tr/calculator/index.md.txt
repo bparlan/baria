@@ -8,17 +8,33 @@ Source: https://baria.bparlan.com/tr/calculator/
 
 ## Nasıl hesaplanıyor?
 
-- Sektör büyümesi: zincir üstü finansın büyüme hızı. Hızlı büyüme kalıcı olmadığından yıllık oran her beş yılda yarıya iner.
+- Büyüme: hızlı büyüme kalıcı değildir. Yılda %5’in üzerindeki kısım her beş yılda yarıya iner ve sonunda yılda %5’lik normal büyüme kalır.
 - Tokena yansıyan pay: bir proje başarılı olurken tokenı başarılı olmayabilir.
 - Yeni tokenlar: arz, üst sınırına kadar geçen yılki hızla artar. Bu, her bir tokenın değerini düşürür.
 - Stake: ödül veren projelerde ödüller tokenlarına eklenir. Oranlar değişebilir.
 - Enflasyon: para zamanla değer kaybeder. İkinci sonuçtan yılda %3 düşülür, böylece bugünkü fiyatlarla karşılaştırabilirsin.
 - Dahil olmayanlar: vergiler, ücretler, saldırılar ve kendi anahtarlarınla yapacağın hatalar.
 
-- Geçmiş tekrarlanır: Her tokenın fiyatı son beş yıldaki gibi değişmeye devam eder. Beş yıllık fiyatı olmayanlar için diğerlerinin ortalaması kullanılır.
+- Geçmiş tekrarlanır: Her tokenın fiyatı son beş yıldaki gibi değişmeye devam eder, ama değişim zamanla yavaşlar. Beş yıllık fiyatı olmayanlar için diğerlerinin ortalaması kullanılır.
 - Yavaş büyüme: Zincir üstü finans yılda %10 büyür. Bunun yarısı tokenlara yansır.
-- Güçlü büyüme: Zincir üstü finans yılda %40 büyür. Bunun dörtte üçü tokenlara yansır.
-- Banka hedefleri: Her token, Standard Chartered’ın 2030 sonu için tahmin ettiği fiyata ulaşır ve orada kalır.
+- Güçlü büyüme: Zincir üstü finans başta yılda %40 büyür, sonra normal büyümeye doğru yavaşlar. Bunun dörtte üçü tokenlara yansır.
+- Banka hedefleri: Her token, Standard Chartered’ın 2030 sonu için tahmin ettiği fiyata ulaşır, sonra yılda %5 büyür.
+
+## Senin dilimin ne kadar?
+
+Yaklaşık 20 milyon bitcoin var, yani bir bitcoin bütünün yaklaşık 20 milyonda biri. Buna bir dilim diyoruz ve her projeyi aynı şekilde ölçüyoruz.
+
+Visa’nın değeri yaklaşık $800B. Bir proje bu kadar büyürse, bir dilimi yaklaşık $40K eder.
+
+Ucuz dilim, kelepir demek değildir. Proje küçük olduğu için ucuzdur; küçük kalabilir veya başarısız olabilir. Yeni tokenlar dilimini küçültür. Bir dilim, bir şirket üzerinde yasal hak vermez.
+
+### Ne kadar tutacağımıza nasıl karar veriyoruz?
+
+1. Sınır: önce tamamını kaybetmeyi göze alabileceğin tutarı belirle. Bu, her dilimden önce gelir.
+2. Sistem: başkalarının ihtiyaç duyduğu projeleri seç.
+3. Token: tutmanın sana ne sağladığına bak. Bazı projeler başarılı olurken tokenları hiçbir şey kazanmaz.
+4. Dilim: sınırının içinde kalarak düzenli tutarlarla zamanla büyüt.
+5. Yıllık kontrol: arza, gelire ve boyuta yeniden bak; nedenlerin hâlâ geçerli olup olmadığını sor.
 
 ## Son beş yıl ne gösterdi?
 

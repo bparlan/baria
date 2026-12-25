@@ -1,4 +1,5 @@
 // View layer for /calculator/. The numbers in the results come from calculator.js in the browser.
+import { SLICES } from "./model.js";
 import { esc, ext, longDate, renderShell } from "./page.mjs";
 
 export function renderCalculator({ lang, t, site, calculator, facts, icons, version }) {
@@ -35,6 +36,8 @@ export function renderCalculator({ lang, t, site, calculator, facts, icons, vers
       </div>`;
   };
 
+  // The size comparison, with the numbers filled in.
+  const sliceBody = c.sliceBody.replace("{size}", big(calculator.compare.marketCap)).replace("{slice}", price(calculator.compare.marketCap / SLICES));
   const back = `<a class="button back" href="../">${icons.arrow}${esc(c.back)}</a>`;
 
   const body = `    <header class="box wide calc-title">
@@ -90,6 +93,19 @@ ${Object.keys(cases)
     </section>
 
     <section class="box wide">
+      <h2>${esc(c.sliceTitle)}</h2>
+      <p>${esc(c.sliceIntro)}</p>
+      <table class="need">
+        <thead><tr>${c.sliceHead.map((h) => `<th scope="col">${esc(h)}</th>`).join("")}</tr></thead>
+        <tbody id="slices"></tbody>
+      </table>
+      <p>${esc(sliceBody)} <a href="${calculator.compare.source}" ${ext}>${esc(c.sources)}</a></p>
+      <p class="note">${esc(c.sliceNote)}</p>
+      <h3>${esc(c.methodTitle)}</h3>
+      <ol class="how">${c.method.map((m) => `<li>${esc(m)}</li>`).join("")}</ol>
+    </section>
+
+    <section class="box wide">
       <h2>${esc(c.pastTitle)}</h2>
       <p>${esc(c.pastBody.replace("{then}", big(facts.sector.past)).replace("{now}", big(facts.sector.now)))}</p>
       <table>
@@ -122,8 +138,10 @@ ${projects.map(card).join("\n")}
     targetDate: calculator.targetDate,
     cases,
     inflation: defaults.inflation,
+    floor: calculator.floor,
+    compare: { marketCap: calculator.compare.marketCap },
     projects: projects.map(({ id, symbol, stake, target }) => ({ id, symbol, stake, target, ...facts.facts[id] })),
-    t: { cases: c.cases, staking: c.staking, noStaking: c.noStaking, result: c.result, monthlyIncome: c.monthlyIncome, chart: c.chart, now: c.now, noIncome: c.noIncome, none: c.none },
+    t: { cases: c.cases, staking: c.staking, noStaking: c.noStaking, result: c.result, monthlyIncome: c.monthlyIncome, chart: c.chart, now: c.now, noIncome: c.noIncome, larger: c.larger, none: c.none },
   };
   return renderShell({ lang, t, site, icons, version, slug: "calculator/", title: c.title, description: c.description, script: "calculator.js", data, body });
 }

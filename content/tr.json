@@ -86,7 +86,7 @@
     "cases": {
       "repeat": {
         "name": "Geçmiş tekrarlanır",
-        "text": "Her tokenın fiyatı son beş yıldaki gibi değişmeye devam eder. Beş yıllık fiyatı olmayanlar için diğerlerinin ortalaması kullanılır."
+        "text": "Her tokenın fiyatı son beş yıldaki gibi değişmeye devam eder, ama değişim zamanla yavaşlar. Beş yıllık fiyatı olmayanlar için diğerlerinin ortalaması kullanılır."
       },
       "slow": {
         "name": "Yavaş büyüme",
@@ -94,11 +94,11 @@
       },
       "strong": {
         "name": "Güçlü büyüme",
-        "text": "Zincir üstü finans yılda %40 büyür. Bunun dörtte üçü tokenlara yansır."
+        "text": "Zincir üstü finans başta yılda %40 büyür, sonra normal büyümeye doğru yavaşlar. Bunun dörtte üçü tokenlara yansır."
       },
       "bank": {
         "name": "Banka hedefleri",
-        "text": "Her token, Standard Chartered’ın 2030 sonu için tahmin ettiği fiyata ulaşır ve orada kalır."
+        "text": "Her token, Standard Chartered’ın 2030 sonu için tahmin ettiği fiyata ulaşır, sonra yılda %5 büyür."
       }
     },
     "result": "{years} yıl sonraki sonuç",
@@ -116,9 +116,28 @@
     "now": "şu an {amount}",
     "noIncome": "gelir yok",
     "none": "En az bir proje seç.",
+    "larger": "zaten büyük",
+    "sliceTitle": "Senin dilimin ne kadar?",
+    "sliceIntro": "Yaklaşık 20 milyon bitcoin var, yani bir bitcoin bütünün yaklaşık 20 milyonda biri. Buna bir dilim diyoruz ve her projeyi aynı şekilde ölçüyoruz.",
+    "sliceHead": [
+      "Proje",
+      "Bugün bir dilim",
+      "Dönem sonunda dilimlerin",
+      "Visa’nın boyutu için büyüme"
+    ],
+    "sliceBody": "Visa’nın değeri yaklaşık {size}. Bir proje bu kadar büyürse, bir dilimi yaklaşık {slice} eder.",
+    "sliceNote": "Ucuz dilim, kelepir demek değildir. Proje küçük olduğu için ucuzdur; küçük kalabilir veya başarısız olabilir. Yeni tokenlar dilimini küçültür. Bir dilim, bir şirket üzerinde yasal hak vermez.",
+    "methodTitle": "Ne kadar tutacağımıza nasıl karar veriyoruz?",
+    "method": [
+      "Sınır: önce tamamını kaybetmeyi göze alabileceğin tutarı belirle. Bu, her dilimden önce gelir.",
+      "Sistem: başkalarının ihtiyaç duyduğu projeleri seç.",
+      "Token: tutmanın sana ne sağladığına bak. Bazı projeler başarılı olurken tokenları hiçbir şey kazanmaz.",
+      "Dilim: sınırının içinde kalarak düzenli tutarlarla zamanla büyüt.",
+      "Yıllık kontrol: arza, gelire ve boyuta yeniden bak; nedenlerin hâlâ geçerli olup olmadığını sor."
+    ],
     "howTitle": "Nasıl hesaplanıyor?",
     "how": [
-      "Sektör büyümesi: zincir üstü finansın büyüme hızı. Hızlı büyüme kalıcı olmadığından yıllık oran her beş yılda yarıya iner.",
+      "Büyüme: hızlı büyüme kalıcı değildir. Yılda %5’in üzerindeki kısım her beş yılda yarıya iner ve sonunda yılda %5’lik normal büyüme kalır.",
       "Tokena yansıyan pay: bir proje başarılı olurken tokenı başarılı olmayabilir.",
       "Yeni tokenlar: arz, üst sınırına kadar geçen yılki hızla artar. Bu, her bir tokenın değerini düşürür.",
       "Stake: ödül veren projelerde ödüller tokenlarına eklenir. Oranlar değişebilir.",
