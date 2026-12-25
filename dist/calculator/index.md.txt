@@ -38,16 +38,16 @@ A cheap slice is not a bargain. It is cheap because the project is small, and it
 
 ## What the last five years showed
 
-Five years ago, $170B was held in on-chain finance. Today it is $60.3B. Some projects grew, but most of these tokens lost value. The idea may still turn out right, but the past does not prove it.
+Five years ago, $170B was held in on-chain finance. Today it is $61B. Some projects grew, but most of these tokens lost value. The idea may still turn out right, but the past does not prove it.
 
 | Token | 5 years ago | Today | Change |
 |---|---|---|---|
-| BTC | $50974.71 | $49087 | -4% |
-| ETH | $4089.65 | $1557.46 | -62% |
-| LINK | $22.05 | $7.91 | -64% |
-| UNI | $17.97 | $4.44 | -75% |
-| AAVE | $275.52 | $94.28 | -66% |
-| MORPHO | not traded | $1.54 | – |
+| BTC | $51001.14 | $49438 | -3% |
+| ETH | $4060.72 | $1565.9 | -61% |
+| LINK | $21.54 | $7.88 | -63% |
+| UNI | $17.62 | $4.51 | -74% |
+| AAVE | $273.33 | $95.11 | -65% |
+| MORPHO | not traded | $1.56 | – |
 
 ## The projects
 
@@ -59,7 +59,7 @@ What each one does, what it earns and how that reaches the token. Income is for 
 - What holding it gives you: The coin itself. No income and no vote.
 - How value reaches the token: It has no income. Its value rests on limited supply and on people wanting to hold it.
 - Main risk: Demand can fall, and nothing is paid while you wait.
-- Market value: $988B
+- Market value: $995B
 - Project income: none
 - Used to buy, burn or pay tokens: none
 - New tokens in the last year: 0.76%
@@ -72,10 +72,10 @@ What each one does, what it earns and how that reaches the token. Income is for 
 - What holding it gives you: It pays network fees and can be staked for rewards. No formal vote on changes.
 - How value reaches the token: Users pay fees in ETH and part of them is destroyed. Stakers earn rewards.
 - Main risk: Cheaper networks built on top now pay it very little.
-- Market value: $191B
+- Market value: $192B
 - Project income: $55M
 - Used to buy, burn or pay tokens: $55M
-- Market value ÷ income: 3465 times
+- Market value ÷ income: 3482 times
 - New tokens in the last year: 0.83%
 - Staking reward: 2.8%
 - [Bank forecast for 2030](https://finance.yahoo.com/news/ether-hit-40-000-2030-151200956.html): $40000
@@ -86,10 +86,10 @@ What each one does, what it earns and how that reaches the token. Income is for 
 - What holding it gives you: It can be staked for a reward when places are free. No vote and no direct share of income.
 - How value reaches the token: Income is used to buy LINK for a reserve. Stakers earn a separate reward, but places are limited.
 - Main risk: Many new tokens still enter the market.
-- Market value: $6.16B
-- Project income: $58.6M
-- Used to buy, burn or pay tokens: $58.6M
-- Market value ÷ income: 105 times
+- Market value: $6.13B
+- Project income: $59.7M
+- Used to buy, burn or pay tokens: $59.7M
+- Market value ÷ income: 103 times
 - New tokens in the last year: 9.88%
 - Staking reward: 4.3%
 - [Bank forecast for 2030](https://finance.yahoo.com/markets/crypto/articles/standard-chartered-sees-4t-tokenization-101906337.html): $200
@@ -100,11 +100,11 @@ What each one does, what it earns and how that reaches the token. Income is for 
 - What holding it gives you: Votes on the project’s rules, fees and treasury. No direct payment, but destroyed tokens make yours a larger share.
 - How value reaches the token: Part of the trading fees is used to destroy UNI.
 - Main risk: Traders can move to a cheaper exchange quickly.
-- Market value: $2.69B
-- Project income: $72.7M
-- Used to buy, burn or pay tokens: $72.7M
+- Market value: $2.73B
+- Project income: $72.9M
+- Used to buy, burn or pay tokens: $72.9M
 - Market value ÷ income: 37 times
-- New tokens in the last year: 0.92%
+- New tokens in the last year: 0.91%
 - Staking reward: none
 - [Bank forecast for 2030](https://cryptonews.net/news/altcoins/33273228/): $100
 
@@ -114,11 +114,11 @@ What each one does, what it earns and how that reaches the token. Income is for 
 - What holding it gives you: Votes on the project’s rules and treasury. No direct payment.
 - How value reaches the token: Income goes to a shared treasury, which can buy AAVE. The data shows no purchases since May 2026.
 - Main risk: Bad loans or an attack can cause losses.
-- Market value: $1.46B
+- Market value: $1.47B
 - Project income: $100M
-- Used to buy, burn or pay tokens: $13.3M
+- Used to buy, burn or pay tokens: $13.1M
 - Market value ÷ income: 15 times
-- New tokens in the last year: 1.61%
+- New tokens in the last year: 1.66%
 - Staking reward: none
 - [Bank forecast for 2030](https://cryptonews.net/news/altcoins/33273228/): $3500
 
@@ -128,10 +128,10 @@ What each one does, what it earns and how that reaches the token. Income is for 
 - What holding it gives you: Votes on the project, including whether to switch on its fee. No income today.
 - How value reaches the token: Nothing reaches the token today. Holders could vote to switch on a fee.
 - Main risk: The project can grow while the token earns nothing.
-- Market value: $1.09B
+- Market value: $1.11B
 - Project income: none
 - Used to buy, burn or pay tokens: none
-- New tokens in the last year: 31.12%
+- New tokens in the last year: 31.27%
 - Staking reward: none
 - [Bank forecast for 2030](https://cryptonews.net/news/altcoins/33273228/): $60
 
@@ -139,6 +139,6 @@ What each one does, what it earns and how that reaches the token. Income is for 
 
 BariaSAFE holds tokens of most of these projects, so we are not neutral. The futures are expectations built on data and on the assumptions listed above, not promises. This is information, not an offer or investment advice. You can lose everything. What you enter stays in your browser.
 
-Data from 2026-12-24
+Data from 2026-12-25
 
 Sources: [DefiLlama](https://defillama.com), [CoinGecko](https://www.coingecko.com), [BCG and Ripple, Tokenized Assets](https://media-publications.bcg.com/Tokenized-Assets.pdf)

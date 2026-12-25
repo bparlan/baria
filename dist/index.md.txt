@@ -15,7 +15,7 @@ BariaDAO is the governance layer of the ParlanTech ecosystem. We explore how peo
 Our shared treasury is a multi-signature Safe. On Base, where most of it is held, several signers must approve each transaction. Every transaction is public on-chain.
 
 - Treasury address: [0x37Dd1341c168Cf89d640331fDb527E67478A678d](https://basescan.org/address/0x37Dd1341c168Cf89d640331fDb527E67478A678d)
-- Total vault value: $388.08 (2026-12-24)
+- Total vault value: $392.02 (2026-12-25)
 - Signers: [Parlan](https://x.com/bparlan) […EB18](https://basescan.org/address/0xaD5d1F9e5B07ea8ABD262Ed16aAF21cfa9C8EB18), [Bahriyeli](https://x.com/_Three3B) […6900](https://basescan.org/address/0xD485d767F5fE963F842E65eb87a1d30E46216900), [0xBurak](https://x.com/0xburakEth) […157E](https://basescan.org/address/0x845584ae7213A9D38d6A96bCF7ea64d5F573157E), [Kam](https://x.com/k4m34rth) […Fd6C](https://basescan.org/address/0x76aD8F84155eF88C6A78096a0f25e49BB3cAFd6C), [Sohto](https://x.com/soht0) […92C1](https://basescan.org/address/0x67434E4F16fb70E59c91b8642522fAC5b0C292C1), […67dc](https://basescan.org/address/0x80ebf1121b09c33bd4f8095a366b57c04d3467dc), […c793](https://basescan.org/address/0x071b288268d06010a9aabdda2ee20bdba70cc793)
 - [Full history](https://app.safe.global/transactions/history?safe=base:0x37Dd1341c168Cf89d640331fDb527E67478A678d)
 
@@ -41,7 +41,7 @@ Weekly value in US dollars at the prices of each date, rebuilt from public trans
 | 2026-10-01 | $320.21 |
 | 2026-10-29 | $280.59 |
 | 2026-11-26 | $388.35 |
-| 2026-12-24 | $388.08 |
+| 2026-12-25 | $392.02 |
 
 ## Sign for Baria
 

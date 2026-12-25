@@ -3,7 +3,7 @@
 > BariaDAO is the governance layer of the ParlanTech ecosystem. See the BariaSAFE treasury live on Base. Agents execute. Humans decide.
 
 - By: [Barış Parlan](https://bparlan.com), ParlanTech
-- Treasury (BariaSAFE, a Safe on Base): 0x37Dd1341c168Cf89d640331fDb527E67478A678d, $388.08 on 2026-12-24
+- Treasury (BariaSAFE, a Safe on Base): 0x37Dd1341c168Cf89d640331fDb527E67478A678d, $392.02 on 2026-12-25
 - Token: none. Deposits: not accepted
 - Status: early. Roadmap items are not available yet
 

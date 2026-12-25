@@ -38,16 +38,16 @@ Ucuz dilim, kelepir demek değildir. Proje küçük olduğu için ucuzdur; küç
 
 ## Son beş yıl ne gösterdi?
 
-Beş yıl önce zincir üstü finansta $170B vardı. Bugün $60.3B var. Bazı projeler büyüdü ama bu tokenların çoğu değer kaybetti. Fikir yine de doğru çıkabilir, ancak geçmiş bunu kanıtlamıyor.
+Beş yıl önce zincir üstü finansta $170B vardı. Bugün $61B var. Bazı projeler büyüdü ama bu tokenların çoğu değer kaybetti. Fikir yine de doğru çıkabilir, ancak geçmiş bunu kanıtlamıyor.
 
 | Token | 5 yıl önce | Bugün | Değişim |
 |---|---|---|---|
-| BTC | $50974.71 | $49087 | -4% |
-| ETH | $4089.65 | $1557.46 | -62% |
-| LINK | $22.05 | $7.91 | -64% |
-| UNI | $17.97 | $4.44 | -75% |
-| AAVE | $275.52 | $94.28 | -66% |
-| MORPHO | fiyat yok | $1.54 | – |
+| BTC | $51001.14 | $49438 | -3% |
+| ETH | $4060.72 | $1565.9 | -61% |
+| LINK | $21.54 | $7.88 | -63% |
+| UNI | $17.62 | $4.51 | -74% |
+| AAVE | $273.33 | $95.11 | -65% |
+| MORPHO | fiyat yok | $1.56 | – |
 
 ## Projeler
 
@@ -59,7 +59,7 @@ Her biri ne yapıyor, ne kazanıyor ve bu tokena nasıl yansıyor? Gelirler son 
 - Sahibine ne sağlar: Paranın kendisi. Geliri ve oy hakkı yoktur.
 - Değer tokena nasıl ulaşır: Geliri yoktur. Değeri sınırlı arzına ve insanların onu elinde tutmak istemesine dayanır.
 - Ana risk: Talep azalabilir ve beklerken hiçbir ödeme yapılmaz.
-- Piyasa değeri: $988B
+- Piyasa değeri: $995B
 - Proje geliri: yok
 - Token alımı, yakımı veya ödemesi için kullanılan: yok
 - Son bir yılda yeni token: 0.76%
@@ -72,10 +72,10 @@ Her biri ne yapıyor, ne kazanıyor ve bu tokena nasıl yansıyor? Gelirler son 
 - Sahibine ne sağlar: Ağ ücretlerini öder ve ödül için stake edilebilir. Değişikliklerde resmî bir oy hakkı yoktur.
 - Değer tokena nasıl ulaşır: Kullanıcılar ücretleri ETH ile öder ve bir bölümü yakılır (yok edilir). Stake edenler ödül kazanır.
 - Ana risk: Üzerine kurulan ucuz ağlar artık ona çok az ödüyor.
-- Piyasa değeri: $191B
+- Piyasa değeri: $192B
 - Proje geliri: $55M
 - Token alımı, yakımı veya ödemesi için kullanılan: $55M
-- Piyasa değeri ÷ gelir: 3465 kat
+- Piyasa değeri ÷ gelir: 3482 kat
 - Son bir yılda yeni token: 0.83%
 - Stake ödülü: 2.8%
 - [Bankanın 2030 tahmini](https://finance.yahoo.com/news/ether-hit-40-000-2030-151200956.html): $40000
@@ -86,10 +86,10 @@ Her biri ne yapıyor, ne kazanıyor ve bu tokena nasıl yansıyor? Gelirler son 
 - Sahibine ne sağlar: Yer olduğunda ödül için stake edilebilir. Oy hakkı ve gelirden doğrudan pay yoktur.
 - Değer tokena nasıl ulaşır: Gelir, bir rezerv için LINK almakta kullanılır. Stake edenler ayrı bir ödül kazanır ama yer sınırlıdır.
 - Ana risk: Piyasaya hâlâ çok sayıda yeni token giriyor.
-- Piyasa değeri: $6.16B
-- Proje geliri: $58.6M
-- Token alımı, yakımı veya ödemesi için kullanılan: $58.6M
-- Piyasa değeri ÷ gelir: 105 kat
+- Piyasa değeri: $6.13B
+- Proje geliri: $59.7M
+- Token alımı, yakımı veya ödemesi için kullanılan: $59.7M
+- Piyasa değeri ÷ gelir: 103 kat
 - Son bir yılda yeni token: 9.88%
 - Stake ödülü: 4.3%
 - [Bankanın 2030 tahmini](https://finance.yahoo.com/markets/crypto/articles/standard-chartered-sees-4t-tokenization-101906337.html): $200
@@ -100,11 +100,11 @@ Her biri ne yapıyor, ne kazanıyor ve bu tokena nasıl yansıyor? Gelirler son 
 - Sahibine ne sağlar: Projenin kuralları, ücretleri ve hazinesi için oy hakkı. Doğrudan ödeme yoktur, ancak yakılan tokenlar senin payını büyütür.
 - Değer tokena nasıl ulaşır: İşlem ücretlerinin bir bölümü UNI yakmak için kullanılır.
 - Ana risk: Kullanıcılar hızla daha ucuz bir borsaya geçebilir.
-- Piyasa değeri: $2.69B
-- Proje geliri: $72.7M
-- Token alımı, yakımı veya ödemesi için kullanılan: $72.7M
+- Piyasa değeri: $2.73B
+- Proje geliri: $72.9M
+- Token alımı, yakımı veya ödemesi için kullanılan: $72.9M
 - Piyasa değeri ÷ gelir: 37 kat
-- Son bir yılda yeni token: 0.92%
+- Son bir yılda yeni token: 0.91%
 - Stake ödülü: yok
 - [Bankanın 2030 tahmini](https://cryptonews.net/news/altcoins/33273228/): $100
 
@@ -114,11 +114,11 @@ Her biri ne yapıyor, ne kazanıyor ve bu tokena nasıl yansıyor? Gelirler son 
 - Sahibine ne sağlar: Projenin kuralları ve hazinesi için oy hakkı. Doğrudan ödeme yoktur.
 - Değer tokena nasıl ulaşır: Gelir, AAVE satın alabilen ortak bir hazineye gider. Verilere göre Mayıs 2026’dan beri alım yok.
 - Ana risk: Batık krediler veya bir saldırı zarara yol açabilir.
-- Piyasa değeri: $1.46B
+- Piyasa değeri: $1.47B
 - Proje geliri: $100M
-- Token alımı, yakımı veya ödemesi için kullanılan: $13.3M
+- Token alımı, yakımı veya ödemesi için kullanılan: $13.1M
 - Piyasa değeri ÷ gelir: 15 kat
-- Son bir yılda yeni token: 1.61%
+- Son bir yılda yeni token: 1.66%
 - Stake ödülü: yok
 - [Bankanın 2030 tahmini](https://cryptonews.net/news/altcoins/33273228/): $3500
 
@@ -128,10 +128,10 @@ Her biri ne yapıyor, ne kazanıyor ve bu tokena nasıl yansıyor? Gelirler son 
 - Sahibine ne sağlar: Ücretin devreye alınması dahil, proje için oy hakkı. Bugün geliri yoktur.
 - Değer tokena nasıl ulaşır: Bugün tokena hiçbir şey ulaşmıyor. Sahipleri oylamayla bir ücreti devreye alabilir.
 - Ana risk: Token hiçbir şey kazanmazken proje büyüyebilir.
-- Piyasa değeri: $1.09B
+- Piyasa değeri: $1.11B
 - Proje geliri: yok
 - Token alımı, yakımı veya ödemesi için kullanılan: yok
-- Son bir yılda yeni token: 31.12%
+- Son bir yılda yeni token: 31.27%
 - Stake ödülü: yok
 - [Bankanın 2030 tahmini](https://cryptonews.net/news/altcoins/33273228/): $60
 
@@ -139,6 +139,6 @@ Her biri ne yapıyor, ne kazanıyor ve bu tokena nasıl yansıyor? Gelirler son 
 
 BariaSAFE bu projelerin çoğunun tokenlarını tutuyor, yani tarafsız değiliz. Buradaki gelecekler, verilere ve yukarıdaki varsayımlara dayanan beklentilerdir; söz değildir. Bu sayfa bilgi verir, teklif veya yatırım tavsiyesi değildir. Paranın tamamını kaybedebilirsin. Girdiğin bilgiler tarayıcında kalır.
 
-Veri tarihi: 2026-12-24
+Veri tarihi: 2026-12-25
 
 Kaynaklar: [DefiLlama](https://defillama.com), [CoinGecko](https://www.coingecko.com), [BCG and Ripple, Tokenized Assets](https://media-publications.bcg.com/Tokenized-Assets.pdf)
