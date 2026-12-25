@@ -32,12 +32,14 @@ for (const lang of site.languages) {
   writeFileSync(here(`dist/${lang.path}index.html`), renderPage({ lang, t: texts[lang.code], site, history, logos, icons, version }));
   writeFileSync(here(`dist/${lang.path}calculator/index.html`), renderCalculator({ lang, t: texts[lang.code], site, calculator, facts, icons, version }));
 }
+// The host sends .txt files without a character set. This mark at the start tells browsers and readers it is UTF-8.
+const utf8 = "\uFEFF";
 for (const lang of site.languages) {
   const t = texts[lang.code];
-  writeFileSync(here(`dist/${textAddress(lang)}`), pageText({ lang, t, site, history }));
-  writeFileSync(here(`dist/${textAddress(lang, "calculator/")}`), calculatorText({ lang, t, site, calculator, facts }));
+  writeFileSync(here(`dist/${textAddress(lang)}`), utf8 + pageText({ lang, t, site, history }));
+  writeFileSync(here(`dist/${textAddress(lang, "calculator/")}`), utf8 + calculatorText({ lang, t, site, calculator, facts }));
 }
-writeFileSync(here("dist/llms.txt"), llmsText({ site, texts, history }));
+writeFileSync(here("dist/llms.txt"), utf8 + llmsText({ site, texts, history }));
 writeFileSync(here("dist/robots.txt"), robotsText(site));
 writeFileSync(here("dist/sitemap.xml"), sitemap({ site, pages: [{ slug: "", updated: history.at(-1)[0] }, { slug: "calculator/", updated: facts.date }] }));
 cpSync(here("src/public/"), here("dist/"), { recursive: true }); // Share image, icon and IndexNow key

@@ -1,4 +1,4 @@
-# BariaDAO
+﻿# BariaDAO
 
 > BariaDAO is the governance layer of the ParlanTech ecosystem. See the BariaSAFE treasury live on Base. Agents execute. Humans decide.
 

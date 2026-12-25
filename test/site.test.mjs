@@ -95,6 +95,9 @@ test("support signature is packaged the way EAS expects", () => {
 test("search engines and AI assistants get every language", () => {
   const map = read("dist/sitemap.xml");
   const index = read("dist/llms.txt");
+  for (const file of ["llms.txt", ...site.languages.flatMap((l) => [`${l.path}index.md.txt`, `${l.path}calculator/index.md.txt`])]) {
+    assert.ok(read(`dist/${file}`).startsWith("\uFEFF#"), `${file} must start with the UTF-8 mark`);
+  }
   assert.match(read("dist/robots.txt"), new RegExp(`Allow: /\\n\\nSitemap: ${site.url}/sitemap.xml`));
   for (const lang of site.languages) {
     assert.ok(map.includes(`<loc>${site.url}/${lang.path}</loc>`));

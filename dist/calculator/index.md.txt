@@ -1,4 +1,4 @@
-# Own the Rails: Crypto Infrastructure Calculator | BariaDAO
+﻿# Own the Rails: Crypto Infrastructure Calculator | BariaDAO
 
 Source: https://baria.bparlan.com/calculator/
 

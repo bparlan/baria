@@ -1,4 +1,4 @@
-# Own the Rails: Υπολογιστής υποδομών crypto | BariaDAO
+﻿# Own the Rails: Υπολογιστής υποδομών crypto | BariaDAO
 
 Source: https://baria.bparlan.com/el/calculator/
 

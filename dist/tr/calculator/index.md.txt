@@ -1,4 +1,4 @@
-# Own the Rails: Kripto Altyapı Hesaplayıcısı | BariaDAO
+﻿# Own the Rails: Kripto Altyapı Hesaplayıcısı | BariaDAO
 
 Source: https://baria.bparlan.com/tr/calculator/
 

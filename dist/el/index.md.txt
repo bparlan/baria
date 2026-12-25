@@ -1,4 +1,4 @@
-# BariaDAO | Αποκεντρωμένη Συλλογική Νοημοσύνη
+﻿# BariaDAO | Αποκεντρωμένη Συλλογική Νοημοσύνη
 
 Source: https://baria.bparlan.com/el/
 
