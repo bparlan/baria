@@ -1,0 +1,19 @@
+﻿# NEAR: What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/near/
+
+> NEAR in plain words: A network for trades between blockchains. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- Works like: A network for trades between blockchains
+- What holding it gives you: It pays network fees, can be staked for rewards and gives votes.
+- How value reaches the token: Fees from trades between blockchains are used to buy NEAR. Stakers earn new tokens.
+- Main risk: The network itself earns little. Most of the income comes from one product.
+- Market value: $3.21B
+- Project income: $12.7M
+- Used to buy, burn or pay tokens: $11.9M · 0.4%
+- New tokens in the last year: 2.5%
+- Website: https://near.org
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

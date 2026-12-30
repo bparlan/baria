@@ -356,7 +356,6 @@
     "description": "BariaDAO listesindeki her proje ne yapar, tutmak sana ne sağlar, değer tokena nasıl ulaşır ve ne ters gidebilir.",
     "h1": "Projeler",
     "subtitle": "Ne yaparlar ve tutmak sana ne sağlar",
-    "intro": "Bunlar BariaDAO’nun kullandığı, tuttuğu veya uzun vadede izlediği projeler. Karşılaştırabilmen için her biri aynı şekilde anlatılıyor.",
     "note": "Burada yer almak ortaklık veya tavsiye anlamına gelmez. BariaSAFE bu tokenların bazılarını tutuyor, yani tarafsız değiliz. Bu sayfa bilgi verir, yatırım tavsiyesi değildir.",
     "groups": {
       "money": "Para",
@@ -388,9 +387,46 @@
       "all": "Tek liste, üç bakış. Bir proje birden fazla bakışta yer alabilir veya hiçbirinde olmayabilir.",
       "foundations": "Değeri 5 milyar doların üzerinde ve en az beş yaşında.",
       "earners": "Son bir yılda piyasa değerinin en az %2’si token sahiplerine gitti ve geçen ay da aynı hızda sürdü. Tokenların geri alınması ve yok edilmesi de sayılır. Yeni tokenlar bu kazancı silebilir.",
-      "frontier": "Yapay zekâ, bilgi işlem ve bilim; elle seçildi. En genç fikirler ve en yüksek risk."
+      "frontier": "Yapay zekâ, bilgi işlem ve bilim; elle seçildi. En genç fikirler ve en yüksek risk.",
+      "held": "Tokenları doğrudan, stake edilmiş olarak veya bir kasa aracılığıyla BariaDAO hazinesinde bulunan projeler."
     },
     "viewsNote": "Bu üç bakış listeyi okumanın yollarıdır, portföy değildir. Temeller ve Gelir getirenler sabit bir kurala uyar ve her hafta güncellenir; projeler girip çıkabilir. Aerodrome, yeni tokena geçerken elle yerleştirildi.",
+    "held": "tutuyoruz",
+    "heldView": "Tuttuklarımız",
+    "close": "Kapat",
+    "previous": "Önceki proje",
+    "next": "Sonraki proje",
+    "choose": "Projenin ne yaptığını, tutmanın sana ne sağladığını, değerin ona nasıl ulaştığını ve ne ters gidebileceğini okumak için bir kutu seç.",
+    "about": "Rakamlar ve kaynaklar hakkında",
+    "noAdvice": "Bilgi verir, yatırım tavsiyesi değildir.",
+    "pageTitle": "{full} nedir? Ne sağlar, riskleri neler | BariaDAO",
+    "pageDescription": "Sade dille {name}: {role}. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.",
+    "heldNotes": {
+      "bitcoin": "Üzerinden getiri arayan bir YO kasasında tutuluyor.",
+      "bio": "BIO’nun stake edilmiş hâli olan vBIO olarak tutuluyor.",
+      "yo": "BariaSAFE’in bitcoini bu hizmetin bir kasasında duruyor."
+    },
+    "columns": {
+      "money": "Para",
+      "networks": "Ağlar",
+      "trading": "Alım satım",
+      "lending": "Borç verme",
+      "data": "Veri",
+      "computing": "Yapay zekâ",
+      "community": "Topluluk"
+    },
+    "measures": {
+      "label": "Göster",
+      "none": "Logolar",
+      "size": "Büyüklük",
+      "paid": "Sahibine ulaşan",
+      "growth": "Yeni token",
+      "rules": {
+        "size": "Piyasa değeri. Kutu ne kadar doluysa proje o kadar büyük; tam dolu 1 trilyon dolar.",
+        "paid": "Bir yılda token sahiplerine giden tutarın piyasa değerine oranı. Token geri alımları da sayılır.",
+        "growth": "Bir yılda eklenen tokenlar. Yeni token arttıkça her birinin payı küçülür."
+      }
+    },
     "info": {
       "zcash": {
         "role": "Gizli dijital para",

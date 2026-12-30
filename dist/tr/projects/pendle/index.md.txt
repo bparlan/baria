@@ -1,0 +1,19 @@
+﻿# Pendle (PENDLE) nedir? Ne sağlar, riskleri neler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/pendle/
+
+> Sade dille Pendle: Sabit ve gelecekteki getiriler pazarı. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.
+
+- Benzediği yapı: Sabit ve gelecekteki getiriler pazarı
+- Sahibine ne sağlar: Gelirden pay almak için stake edilebilir.
+- Değer tokena nasıl ulaşır: Gelirin en fazla %80’iyle, stake edenler için PENDLE satın alınır.
+- Ana risk: Getiriler ve işlemler azaldığında geliri de düşer; 2026’da böyle oldu.
+- Piyasa değeri: $174 Mn
+- Proje geliri: $9,54 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $7,41 Mn · %4,2
+- Son bir yılda yeni token: %5,6
+- Web sitesi: https://www.pendle.finance
+
+Veri tarihi: 30 Ara 2026. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
+
+Bilgi verir, yatırım tavsiyesi değildir.

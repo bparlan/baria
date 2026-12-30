@@ -1,0 +1,19 @@
+﻿# Zcash (ZEC) nedir? Ne sağlar, riskleri neler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/zcash/
+
+> Sade dille Zcash: Gizli dijital para. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.
+
+- Benzediği yapı: Gizli dijital para
+- Sahibine ne sağlar: Yalnızca coin. Tutarı ve adresleri gizleyerek gönderebilirsin. Geliri yoktur.
+- Değer tokena nasıl ulaşır: Geliri yoktur. Bitcoin gibi en fazla 21 milyon adet olabilir. Değeri, insanların gizli para istemesine dayanır.
+- Ana risk: Gizli coinlere karşı kurallar, alıp satmayı zorlaştırabilir.
+- Piyasa değeri: $16,2 Mr
+- Proje geliri: veri yok
+- Token alımı, yakımı veya ödemesi için kullanılan: veri yok
+- Son bir yılda yeni token: %3,7
+- Web sitesi: https://z.cash
+
+Veri tarihi: 30 Ara 2026. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
+
+Bilgi verir, yatırım tavsiyesi değildir.

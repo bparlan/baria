@@ -2,10 +2,10 @@
 import { createHash } from "node:crypto";
 import { cpSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { renderCalculator } from "./src/calculator-page.mjs";
-import { calculatorText, llmsText, pageText, projectsText, rebalancerText, robotsText, sitemap, textAddress } from "./src/discovery.mjs";
+import { calculatorText, llmsText, pageText, projectText, projectsText, rebalancerText, robotsText, sitemap, textAddress } from "./src/discovery.mjs";
 import { prepare } from "./src/rebalance.js";
 import { renderPage } from "./src/page.mjs";
-import { renderProjects } from "./src/projects-page.mjs";
+import { projectKeys, renderProjects } from "./src/projects-page.mjs";
 import { renderRebalancer } from "./src/rebalancer-page.mjs";
 
 const here = (path) => new URL(path, import.meta.url);
@@ -41,6 +41,10 @@ for (const lang of site.languages) {
   writeFileSync(here(`dist/${lang.path}index.html`), renderPage({ lang, t: texts[lang.code], site, history, brands, glossary, glossaryFacts, facts, icons, version }));
   mkdirSync(here(`dist/${lang.path}projects/`), { recursive: true });
   writeFileSync(here(`dist/${lang.path}projects/index.html`), renderProjects({ lang, t: texts[lang.code], site, glossary, glossaryFacts, facts, icons, version }));
+  for (const key of projectKeys(glossary)) {
+    mkdirSync(here(`dist/${lang.path}projects/${key}/`), { recursive: true });
+    writeFileSync(here(`dist/${lang.path}projects/${key}/index.html`), renderProjects({ lang, t: texts[lang.code], site, glossary, glossaryFacts, facts, icons, version, key }));
+  }
   mkdirSync(here(`dist/${lang.path}rebalancer/`), { recursive: true });
   writeFileSync(here(`dist/${lang.path}rebalancer/index.html`), renderRebalancer({ lang, t: texts[lang.code], site, rebalancer, history5y, brands, icons, version }));
   writeFileSync(here(`dist/${lang.path}calculator/index.html`), renderCalculator({ lang, t: texts[lang.code], site, calculator, facts, brands, icons, version }));
@@ -52,12 +56,13 @@ for (const lang of site.languages) {
   writeFileSync(here(`dist/${textAddress(lang)}`), utf8 + pageText({ lang, t, site, history, glossary }));
   writeFileSync(here(`dist/${textAddress(lang, "calculator/")}`), utf8 + calculatorText({ lang, t, site, calculator, facts }));
   writeFileSync(here(`dist/${textAddress(lang, "projects/")}`), utf8 + projectsText({ lang, t, site, glossary, glossaryFacts, facts }));
+  for (const key of projectKeys(glossary)) writeFileSync(here(`dist/${textAddress(lang, `projects/${key}/`)}`), utf8 + projectText({ key, lang, t, site, glossary, glossaryFacts, facts }));
   writeFileSync(here(`dist/${textAddress(lang, "rebalancer/")}`), utf8 + rebalancerText({ lang, t, site, rebalancer, history5y }));
 }
-writeFileSync(here("dist/llms.txt"), utf8 + llmsText({ site, texts, history }));
+writeFileSync(here("dist/llms.txt"), utf8 + llmsText({ site, texts, history, glossary }));
 cpSync(here("content/prices.json"), here("dist/prices.json"));
 writeFileSync(here("dist/robots.txt"), robotsText(site));
-writeFileSync(here("dist/sitemap.xml"), sitemap({ site, pages: [{ slug: "", updated: history.at(-1)[0] }, { slug: "calculator/", updated: facts.date }, { slug: "projects/", updated: glossaryFacts.date }, { slug: "rebalancer/", updated: history5y.end }] }));
+writeFileSync(here("dist/sitemap.xml"), sitemap({ site, pages: [{ slug: "", updated: history.at(-1)[0] }, { slug: "calculator/", updated: facts.date }, { slug: "projects/", updated: glossaryFacts.date }, ...projectKeys(glossary).map((key) => ({ slug: `projects/${key}/`, updated: glossaryFacts.date })), { slug: "rebalancer/", updated: history5y.end }] }));
 cpSync(here("src/logos/"), here("dist/logos/"), { recursive: true, filter: (path) => !path.endsWith(".md") });
 cpSync(here("src/public/"), here("dist/"), { recursive: true }); // Share image, icon and IndexNow key
 for (const file of ["styles.css", "favicon.svg"]) cpSync(here(`src/${file}`), here(`dist/${file}`));

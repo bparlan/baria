@@ -1,6 +1,7 @@
 import { VIEWS, viewsOf } from "./wall.mjs";
 import { SLICES } from "./model.js";
-import { projectParts } from "./projects-page.mjs";
+import { longDate } from "./page.mjs";
+import { figures, projectKeys, projectMeta, projectParts } from "./projects-page.mjs";
 import { daysIn, everyStart, replay, TECHNIQUES, withoutOne } from "./rebalance.js";
 
 // Files for search engines and AI assistants, made from the same content as the page.
@@ -147,30 +148,52 @@ export function rebalancerText({ lang, t, site, rebalancer, history5y }) {
   ].join("\n\n") + "\n";
 }
 
-export function projectsText({ lang, t, site, glossary, glossaryFacts, facts }) {
+const projectLines = ({ key, lang, t, ...data }) => {
+  const { p, info } = projectParts({ key, t, ...data });
   const g = t.projects;
   const l = t.calculator.labels;
+  const marks = [...(p.held ? [g.held] : []), ...(p.watch ? [g.watch] : [])];
+  return list([
+    ...(marks.length ? [`BariaDAO: ${marks.join(", ")}`] : []),
+    ...(g.heldNotes[key] ? [g.heldNotes[key]] : []),
+    `${l.role}: ${info.role}`, `${l.owns}: ${info.owns}`, `${l.route}: ${info.route}`, `${t.calculator.risk}: ${info.risk}`,
+    ...figures({ key, lang, t, ...data }).map(([label, text]) => `${label}: ${text}`),
+    `${l.visit}: ${p.url}`,
+  ]);
+};
+
+export function projectText({ key, lang, t, site, ...data }) {
+  const { title, description } = projectMeta({ key, t, glossary: data.glossary });
+  const date = t.calculator.date.replace("{date}", longDate(lang, data.glossaryFacts.date));
+  return [`# ${title}`, `Source: ${site.url}/${lang.path}projects/${key}/`, `> ${description}`, projectLines({ key, lang, t, ...data }), `${date}. ${t.projects.dataNote}`, t.projects.noAdvice].join("\n\n") + "\n";
+}
+
+export function projectsText({ lang, t, site, ...data }) {
+  const { glossary } = data;
+  const g = t.projects;
+  const listed = glossary.groups.flatMap((group) => group.projects);
+  const names = (keys) => list(keys.map((key) => glossary.projects[key].name));
   return [
     `# ${g.title}`,
     `Source: ${site.url}/${lang.path}projects/`,
     `> ${g.description}`,
-    g.intro,
-    ...VIEWS.flatMap((view) => [`## ${g.views[view]}`, g.rules[view], list(glossary.groups.flatMap((group) => group.projects).filter((key) => viewsOf(key, { glossary, glossaryFacts, facts }).includes(view)).map((key) => glossary.projects[key].name))]),
+    `## ${g.heldView}`, g.rules.held, names(listed.filter((key) => glossary.projects[key].held)),
+    ...VIEWS.flatMap((view) => [`## ${g.views[view]}`, g.rules[view], names(listed.filter((key) => viewsOf(key, data).includes(view)))]),
     `${g.viewsNote} ${g.watchNote}`,
     ...[...glossary.groups, { key: "tools", projects: glossary.tools }].flatMap((group) => [
       `## ${g.groups[group.key]}`,
       ...group.projects.flatMap((key) => {
-        const { p, info } = projectParts({ key, t, glossary, glossaryFacts, facts });
-        return [`### [${p.name}](${p.url})${p.symbol ? ` (${p.symbol})` : ""}${p.watch ? `, ${g.watch}` : ""}`, list([`${l.role}: ${info.role}`, `${l.owns}: ${info.owns}`, `${l.route}: ${info.route}`, `${t.calculator.risk}: ${info.risk}`])];
+        const p = glossary.projects[key];
+        return [`### [${p.name}](${site.url}/${lang.path}projects/${key}/)${p.symbol ? ` (${p.symbol})` : ""}`, projectLines({ key, lang, t, ...data })];
       }),
     ]),
     `## ${t.calculator.noteTitle}`,
-    g.note,
+    `${g.note} ${g.dataNote}`,
     `${t.calculator.sources}: ${glossary.sources.map((s) => `[${s.name}](${s.url})`).join(", ")}`,
   ].join("\n\n") + "\n";
 }
 
-export function llmsText({ site, texts, history }) {
+export function llmsText({ site, texts, history, glossary }) {
   const t = texts.en;
   const [date, value] = history.at(-1);
   return [
@@ -183,6 +206,7 @@ export function llmsText({ site, texts, history }) {
       "Status: early. Roadmap items are not available yet",
     ]),
     `## Pages\n\n${list(site.languages.flatMap((l) => [`[${texts[l.code].title}](${site.url}/${textAddress(l)}): ${l.name}`, `[${texts[l.code].calculator.title}](${site.url}/${textAddress(l, "calculator/")}): ${l.name}`, `[${texts[l.code].projects.title}](${site.url}/${textAddress(l, "projects/")}): ${l.name}`, `[${texts[l.code].rebalancer.title}](${site.url}/${textAddress(l, "rebalancer/")}): ${l.name}`]))}`,
+    `## Projects explained\n\n${list(projectKeys(glossary).map((key) => `[${glossary.projects[key].name}](${site.url}/${textAddress(site.languages[0], `projects/${key}/`)}): ${projectParts({ key, t, glossary, glossaryFacts: { facts: {} }, facts: { facts: {} } }).info.role}`))}`,
     `## Links\n\n${list(site.links.map((l) => `[${l.name}](${l.url})`))}`,
   ].join("\n\n") + "\n";
 }

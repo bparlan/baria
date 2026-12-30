@@ -1,0 +1,20 @@
+﻿# Aave (AAVE): What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/aave/
+
+> Aave in plain words: A bank for loans. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- BariaDAO: we hold
+- Works like: A bank for loans
+- What holding it gives you: Votes on the project’s rules and treasury. No direct payment.
+- How value reaches the token: Income goes to a shared treasury, which can buy AAVE. The data shows no purchases since May 2026.
+- Main risk: Bad loans or an attack can cause losses.
+- Market value: $1.42B
+- Project income: $99.7M
+- Used to buy, burn or pay tokens: $12.7M · 0.9%
+- New tokens in the last year: 1.7%
+- Website: https://aave.com
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

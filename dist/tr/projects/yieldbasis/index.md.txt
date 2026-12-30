@@ -1,0 +1,19 @@
+﻿# Yield Basis (YB) nedir? Ne sağlar, riskleri neler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/yieldbasis/
+
+> Sade dille Yield Basis: Bitcoin ile işlem ücreti kazanma yolu. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.
+
+- Benzediği yapı: Bitcoin ile işlem ücreti kazanma yolu
+- Sahibine ne sağlar: Kilitlenen tokenlar oy hakkı ve ücretlerden pay verir.
+- Değer tokena nasıl ulaşır: İşlem ücretlerinin bir kısmı YB kilitleyenlere ödenir.
+- Ana risk: Borç parayla çalışır ve Curve’e bağlıdır. Dolaşımdaki token sayısı 2026’da birkaç katına çıktı.
+- Piyasa değeri: $22,9 Mn
+- Proje geliri: $2,83 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $2,74 Mn · %12
+- Son bir yılda yeni token: %278
+- Web sitesi: https://yieldbasis.com
+
+Veri tarihi: 30 Ara 2026. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
+
+Bilgi verir, yatırım tavsiyesi değildir.

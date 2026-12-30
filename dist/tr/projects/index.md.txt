@@ -4,7 +4,19 @@ Source: https://baria.bparlan.com/tr/projects/
 
 > BariaDAO listesindeki her proje ne yapar, tutmak sana ne sağlar, değer tokena nasıl ulaşır ve ne ters gidebilir.
 
-Bunlar BariaDAO’nun kullandığı, tuttuğu veya uzun vadede izlediği projeler. Karşılaştırabilmen için her biri aynı şekilde anlatılıyor.
+## Tuttuklarımız
+
+Tokenları doğrudan, stake edilmiş olarak veya bir kasa aracılığıyla BariaDAO hazinesinde bulunan projeler.
+
+- Bitcoin
+- Ethereum
+- Uniswap
+- Curve
+- Aerodrome
+- Aave
+- Morpho
+- Chainlink
+- Bio Protocol
 
 ## Temeller
 
@@ -44,253 +56,430 @@ Bu üç bakış listeyi okumanın yollarıdır, portföy değildir. Temeller ve 
 
 ## Para
 
-### [Bitcoin](https://bitcoin.org) (BTC)
+### [Bitcoin](https://baria.bparlan.com/tr/projects/bitcoin/) (BTC)
 
+- BariaDAO: tutuyoruz
+- Üzerinden getiri arayan bir YO kasasında tutuluyor.
 - Benzediği yapı: Dijital altın
 - Sahibine ne sağlar: Paranın kendisi. Geliri ve oy hakkı yoktur.
 - Değer tokena nasıl ulaşır: Geliri yoktur. Değeri sınırlı arzına ve insanların onu elinde tutmak istemesine dayanır.
 - Ana risk: Talep azalabilir ve beklerken hiçbir ödeme yapılmaz.
+- Piyasa değeri: $973 Mr
+- Proje geliri: yok
+- Token alımı, yakımı veya ödemesi için kullanılan: yok
+- Son bir yılda yeni token: %0,8
+- Web sitesi: https://bitcoin.org
 
-### [Zcash](https://z.cash) (ZEC)
+### [Zcash](https://baria.bparlan.com/tr/projects/zcash/) (ZEC)
 
 - Benzediği yapı: Gizli dijital para
 - Sahibine ne sağlar: Yalnızca coin. Tutarı ve adresleri gizleyerek gönderebilirsin. Geliri yoktur.
 - Değer tokena nasıl ulaşır: Geliri yoktur. Bitcoin gibi en fazla 21 milyon adet olabilir. Değeri, insanların gizli para istemesine dayanır.
 - Ana risk: Gizli coinlere karşı kurallar, alıp satmayı zorlaştırabilir.
+- Piyasa değeri: $16,2 Mr
+- Proje geliri: veri yok
+- Token alımı, yakımı veya ödemesi için kullanılan: veri yok
+- Son bir yılda yeni token: %3,7
+- Web sitesi: https://z.cash
 
 ## Ağlar
 
-### [Ethereum](https://ethereum.org) (ETH)
+### [Ethereum](https://baria.bparlan.com/tr/projects/ethereum/) (ETH)
 
+- BariaDAO: tutuyoruz
 - Benzediği yapı: Takas ve mutabakat ağı
 - Sahibine ne sağlar: Ağ ücretlerini öder ve ödül için stake edilebilir. Değişikliklerde resmî bir oy hakkı yoktur.
 - Değer tokena nasıl ulaşır: Kullanıcılar ücretleri ETH ile öder ve bir bölümü yakılır (yok edilir). Stake edenler ödül kazanır.
 - Ana risk: Üzerine kurulan ucuz ağlar artık ona çok az ödüyor.
+- Piyasa değeri: $188 Mr
+- Proje geliri: $55 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $55 Mn
+- Son bir yılda yeni token: %0,8
+- Web sitesi: https://ethereum.org
 
-### [Solana](https://solana.com) (SOL)
+### [Solana](https://baria.bparlan.com/tr/projects/solana/) (SOL)
 
 - Benzediği yapı: Hızlı bir işlem ağı
 - Sahibine ne sağlar: Ağ ücretlerini öder ve ödül için stake edilebilir.
 - Değer tokena nasıl ulaşır: Kullanıcılar ücretleri SOL ile öder ve bir kısmı yok edilir. Stake edenler, çoğu yeni tokenlardan gelen ödüller kazanır.
 - Ana risk: Kullanımının büyük kısmı kısa vadeli alım satımdır ve hızla kaybolabilir. Ağ geçmişte birkaç kez durdu.
+- Piyasa değeri: $35,7 Mr
+- Proje geliri: $22,5 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $22,5 Mn · %0,1
+- Son bir yılda yeni token: %6
+- Web sitesi: https://solana.com
 
-### [NEAR](https://near.org) (NEAR)
+### [NEAR](https://baria.bparlan.com/tr/projects/near/) (NEAR)
 
 - Benzediği yapı: Blokzincirler arası işlem ağı
 - Sahibine ne sağlar: Ağ ücretlerini öder, ödül için stake edilebilir ve oy hakkı verir.
 - Değer tokena nasıl ulaşır: Blokzincirler arası işlemlerin ücretleriyle NEAR satın alınır. Stake edenler yeni token kazanır.
 - Ana risk: Ağın kendisi az kazanır. Gelirin çoğu tek bir üründen gelir.
+- Piyasa değeri: $3,21 Mr
+- Proje geliri: $12,7 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $11,9 Mn · %0,4
+- Son bir yılda yeni token: %2,5
+- Web sitesi: https://near.org
 
-### [Arbitrum](https://arbitrum.io) (ARB)
+### [Arbitrum](https://baria.bparlan.com/tr/projects/arbitrum/) (ARB)
 
 - Benzediği yapı: Ethereum üzerine kurulu düşük maliyetli ağ
 - Sahibine ne sağlar: Ağın kuralları ve hazinesi için oy hakkı. Doğrudan ödeme yoktur.
 - Değer tokena nasıl ulaşır: Ücretler ortak hazineye gider. Nasıl kullanılacağına token sahipleri oy verir.
 - Ana risk: Piyasaya hâlâ yeni token giriyor ve benzer ağlar fiyatla rekabet ediyor.
+- Piyasa değeri: $696 Mn
+- Proje geliri: $5,99 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: veri yok
+- Son bir yılda yeni token: %26
+- Web sitesi: https://arbitrum.io
 
-### [Aptos](https://aptosnetwork.com) (APT)
+### [Aptos](https://baria.bparlan.com/tr/projects/aptos/) (APT)
 
 - Benzediği yapı: Hızlı bir işlem ağı
 - Sahibine ne sağlar: Ağ ücretlerini öder, ödül için stake edilebilir ve oy hakkı verir.
 - Değer tokena nasıl ulaşır: Ağ ücretlerinin tamamı yok edilir. Stake edenler yeni token kazanır.
 - Ana risk: Yok edilen ücretler yeni tokenların yanında hâlâ küçük ve birçok ağ aynı kullanıcılar için yarışıyor.
+- Piyasa değeri: $296 Mn
+- Proje geliri: $988 B
+- Token alımı, yakımı veya ödemesi için kullanılan: $988 B · %0,3
+- Son bir yılda yeni token: %19
+- Web sitesi: https://aptosnetwork.com
 
 ## Alım satım
 
-### [Hyperliquid](https://hyperfoundation.org) (HYPE)
+### [Hyperliquid](https://baria.bparlan.com/tr/projects/hyperliquid/) (HYPE)
 
 - Benzediği yapı: Borç parayla işlem yapılan bir borsa
 - Sahibine ne sağlar: Ağ ücretlerini öder, stake edilebilir ve oy hakkı verir. Doğrudan ödeme yoktur.
 - Değer tokena nasıl ulaşır: İşlem ücretlerinin neredeyse tamamıyla HYPE satın alınır.
 - Ana risk: Gelirin neredeyse tamamı yüksek riskli işlemlerden gelir. Çok sayıda token henüz dolaşımda değil.
+- Piyasa değeri: $15,3 Mr
+- Proje geliri: $745 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $745 Mn · %4,9
+- Son bir yılda yeni token: -%1,5
+- Web sitesi: https://hyperfoundation.org
 
-### [Uniswap](https://uniswap.org) (UNI)
+### [Uniswap](https://baria.bparlan.com/tr/projects/uniswap/) (UNI)
 
+- BariaDAO: tutuyoruz
 - Benzediği yapı: Borsa
 - Sahibine ne sağlar: Projenin kuralları, ücretleri ve hazinesi için oy hakkı. Doğrudan ödeme yoktur, ancak yakılan tokenlar senin payını büyütür.
 - Değer tokena nasıl ulaşır: İşlem ücretlerinin bir bölümü UNI yakmak için kullanılır.
 - Ana risk: Kullanıcılar hızla daha ucuz bir borsaya geçebilir.
+- Piyasa değeri: $2,7 Mr
+- Proje geliri: $73,2 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $73,2 Mn · %2,7
+- Son bir yılda yeni token: %0,9
+- Web sitesi: https://uniswap.org
 
-### [Pump.fun](https://pump.fun) (PUMP), izliyoruz
+### [Pump.fun](https://baria.bparlan.com/tr/projects/pump/) (PUMP)
 
+- BariaDAO: izliyoruz
 - Benzediği yapı: Meme coin çıkarma sitesi
 - Sahibine ne sağlar: Doğrudan ödeme yoktur ve şirket üzerinde hak vermez.
 - Değer tokena nasıl ulaşır: Gelirin yaklaşık yarısıyla PUMP satın alınır ve yok edilir.
 - Ana risk: Meme coinler çoğu zaman değerinin neredeyse tamamını kaybeder. Şirkete karşı ABD’de bir dava sürüyor.
+- Piyasa değeri: $1,2 Mr
+- Proje geliri: $460 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $266 Mn · %22
+- Son bir yılda yeni token: %19
+- Web sitesi: https://pump.fun
 
-### [Raydium](https://raydium.io) (RAY)
+### [Raydium](https://baria.bparlan.com/tr/projects/raydium/) (RAY)
 
 - Benzediği yapı: Solana üzerinde bir borsa
 - Sahibine ne sağlar: Doğrudan ödeme yoktur. Alımlar fiyatı yükseltirse tokenın değer kazanır.
 - Değer tokena nasıl ulaşır: İşlem ücretlerinin %12’siyle RAY satın alınır; proje bunları herkese açık bir adreste tutar.
 - Ana risk: Geliri Solana’daki kısa vadeli işlemlere bağlıdır ve haftalar içinde düşebilir.
+- Piyasa değeri: $341 Mn
+- Proje geliri: $21,6 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $14,8 Mn · %4,3
+- Son bir yılda yeni token: %0,5
+- Web sitesi: https://raydium.io
 
-### [Curve](https://curve.finance) (CRV)
+### [Curve](https://baria.bparlan.com/tr/projects/curve/) (CRV)
 
+- BariaDAO: tutuyoruz
 - Benzediği yapı: Fiyatı birbirine yakın varlıkların borsası
 - Sahibine ne sağlar: Kilitlenen tokenlar oy hakkı ve ücretlerden pay verir.
 - Değer tokena nasıl ulaşır: İşlem ücretlerinin bir kısmı CRV kilitleyenlere ödenir.
 - Ana risk: Her yıl azalsa da hâlâ her gün yeni token üretiliyor. Daha yeni borsalar onunla rekabet ediyor.
+- Piyasa değeri: $216 Mn
+- Proje geliri: $21,7 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $21,2 Mn · %9,8
+- Son bir yılda yeni token: %9,6
+- Web sitesi: https://curve.finance
 
-### [Aerodrome](https://aerodrome.finance) (AERO)
+### [Aerodrome](https://baria.bparlan.com/tr/projects/aerodrome/) (AERO)
 
+- BariaDAO: tutuyoruz
 - Benzediği yapı: Base’deki ana borsa
 - Sahibine ne sağlar: Kilitlenen tokenlar, hangi havuzların ödül alacağını oylar.
 - Değer tokena nasıl ulaşır: İşlem ücretleri, tokenlarını kilitleyip oy verenlere gider.
 - Ana risk: Ödül olarak çok sayıda yeni token üretilir. Ekim 2026’da Velodrome ile birleşti ve yeni bir tokena geçmeye başladı; bu yüzden rakamlarını karşılaştırmak zor.
+- Piyasa değeri: yeni tokena geçiyor
+- Proje geliri: $82 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $81,6 Mn
+- Son bir yılda yeni token: veri yok
+- Web sitesi: https://aerodrome.finance
 
 ## Borç verme ve getiri
 
-### [Aave](https://aave.com) (AAVE)
+### [Aave](https://baria.bparlan.com/tr/projects/aave/) (AAVE)
 
+- BariaDAO: tutuyoruz
 - Benzediği yapı: Kredi bankası
 - Sahibine ne sağlar: Projenin kuralları ve hazinesi için oy hakkı. Doğrudan ödeme yoktur.
 - Değer tokena nasıl ulaşır: Gelir, AAVE satın alabilen ortak bir hazineye gider. Verilere göre Mayıs 2026’dan beri alım yok.
 - Ana risk: Batık krediler veya bir saldırı zarara yol açabilir.
+- Piyasa değeri: $1,42 Mr
+- Proje geliri: $99,7 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $12,7 Mn · %0,9
+- Son bir yılda yeni token: %1,7
+- Web sitesi: https://aave.com
 
-### [Morpho](https://morpho.org) (MORPHO)
+### [Morpho](https://baria.bparlan.com/tr/projects/morpho/) (MORPHO)
 
+- BariaDAO: tutuyoruz
 - Benzediği yapı: Kredi altyapısı
 - Sahibine ne sağlar: Ücretin devreye alınması dahil, proje için oy hakkı. Bugün geliri yoktur.
 - Değer tokena nasıl ulaşır: Bugün tokena hiçbir şey ulaşmıyor. Sahipleri oylamayla bir ücreti devreye alabilir.
 - Ana risk: Token hiçbir şey kazanmazken proje büyüyebilir.
+- Piyasa değeri: $1,04 Mr
+- Proje geliri: yok
+- Token alımı, yakımı veya ödemesi için kullanılan: yok
+- Son bir yılda yeni token: %31
+- Web sitesi: https://morpho.org
 
-### [Ondo](https://ondo.finance) (ONDO)
+### [Ondo](https://baria.bparlan.com/tr/projects/ondo/) (ONDO)
 
 - Benzediği yapı: Blokzincirde tahvil ve hisse
 - Sahibine ne sağlar: Projenin bir bölümünde oy hakkı. Şirket veya sunduğu fonlar üzerinde hak vermez.
 - Değer tokena nasıl ulaşır: Bugün tokena ulaşan bir şey bulamadık. Token sahipleri bunu oylamayla değiştirebilir.
 - Ana risk: Token hiçbir şey kazanmazken iş büyüyebilir. Tokenların yaklaşık yarısı henüz piyasaya çıkmadı.
+- Piyasa değeri: $710 Mn
+- Proje geliri: $96,9 B
+- Token alımı, yakımı veya ödemesi için kullanılan: yok
+- Son bir yılda yeni token: %54
+- Web sitesi: https://ondo.finance
 
-### [Pendle](https://www.pendle.finance) (PENDLE)
+### [Pendle](https://baria.bparlan.com/tr/projects/pendle/) (PENDLE)
 
 - Benzediği yapı: Sabit ve gelecekteki getiriler pazarı
 - Sahibine ne sağlar: Gelirden pay almak için stake edilebilir.
 - Değer tokena nasıl ulaşır: Gelirin en fazla %80’iyle, stake edenler için PENDLE satın alınır.
 - Ana risk: Getiriler ve işlemler azaldığında geliri de düşer; 2026’da böyle oldu.
+- Piyasa değeri: $174 Mn
+- Proje geliri: $9,54 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $7,41 Mn · %4,2
+- Son bir yılda yeni token: %5,6
+- Web sitesi: https://www.pendle.finance
 
-### [Yield Basis](https://yieldbasis.com) (YB)
+### [Yield Basis](https://baria.bparlan.com/tr/projects/yieldbasis/) (YB)
 
 - Benzediği yapı: Bitcoin ile işlem ücreti kazanma yolu
 - Sahibine ne sağlar: Kilitlenen tokenlar oy hakkı ve ücretlerden pay verir.
 - Değer tokena nasıl ulaşır: İşlem ücretlerinin bir kısmı YB kilitleyenlere ödenir.
 - Ana risk: Borç parayla çalışır ve Curve’e bağlıdır. Dolaşımdaki token sayısı 2026’da birkaç katına çıktı.
+- Piyasa değeri: $22,9 Mn
+- Proje geliri: $2,83 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $2,74 Mn · %12
+- Son bir yılda yeni token: %278
+- Web sitesi: https://yieldbasis.com
 
 ## Veri
 
-### [Chainlink](https://chain.link) (LINK)
+### [Chainlink](https://baria.bparlan.com/tr/projects/chainlink/) (LINK)
 
+- BariaDAO: tutuyoruz
 - Benzediği yapı: Piyasalar için veri sağlayıcısı
 - Sahibine ne sağlar: Yer olduğunda ödül için stake edilebilir. Oy hakkı ve gelirden doğrudan pay yoktur.
 - Değer tokena nasıl ulaşır: Gelir, bir rezerv için LINK almakta kullanılır. Stake edenler ayrı bir ödül kazanır ama yer sınırlıdır.
 - Ana risk: Piyasaya hâlâ çok sayıda yeni token giriyor.
+- Piyasa değeri: $5,78 Mr
+- Proje geliri: $58,6 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $58,6 Mn · %1
+- Son bir yılda yeni token: %9,9
+- Web sitesi: https://chain.link
 
-### [Pyth](https://www.pyth.network) (PYTH)
+### [Pyth](https://baria.bparlan.com/tr/projects/pyth/) (PYTH)
 
 - Benzediği yapı: Piyasalar için fiyat verisi sağlayıcısı
 - Sahibine ne sağlar: Proje için oy hakkı. Verinin arkasında durmak için stake edilebilir.
 - Değer tokena nasıl ulaşır: Her ay ortak hazinenin üçte biriyle PYTH satın alınır.
 - Ana risk: Geliri piyasa değerinin yanında küçük ve Chainlink güçlü bir rakip.
+- Piyasa değeri: $307 Mn
+- Proje geliri: $3,9 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $2,69 Mn · %0,9
+- Son bir yılda yeni token: %37
+- Web sitesi: https://www.pyth.network
 
-### [The Graph](https://thegraph.com) (GRT)
+### [The Graph](https://baria.bparlan.com/tr/projects/graph/) (GRT)
 
 - Benzediği yapı: Blokzincir verisi için arama dizini
 - Sahibine ne sağlar: Ücret ve ödüllerden pay almak için veri sağlayıcılara devredilebilir.
 - Değer tokena nasıl ulaşır: Uygulamalar veri için öder ve bu ücretlerin %1’i yok edilir.
 - Ana risk: Her yıl ödül olarak yeni token üretilir. Kullanım bunu dengeleyecek kadar artmayabilir.
+- Piyasa değeri: $148 Mn
+- Proje geliri: veri yok
+- Token alımı, yakımı veya ödemesi için kullanılan: veri yok
+- Son bir yılda yeni token: %4,3
+- Web sitesi: https://thegraph.com
 
 ## Yapay zekâ ve bilgi işlem
 
-### [Bittensor](https://bittensor.com) (TAO)
+### [Bittensor](https://baria.bparlan.com/tr/projects/bittensor/) (TAO)
 
 - Benzediği yapı: Yapay zekâ hizmetleri pazarı
 - Sahibine ne sağlar: Ödül için stake edilebilir ve ağdaki yapay zekâ projelerini desteklemek için kullanılır.
 - Değer tokena nasıl ulaşır: Ödüller yeni tokenlarla ödenir. En fazla 21 milyon adet olabilir ve birkaç yılda bir daha az üretilir.
 - Ana risk: Dışarıdan gelen müşteriler, ağın dağıttığı ödüllere göre hâlâ az ödüyor.
+- Piyasa değeri: $1,85 Mr
+- Proje geliri: veri yok
+- Token alımı, yakımı veya ödemesi için kullanılan: veri yok
+- Son bir yılda yeni token: %11
+- Web sitesi: https://bittensor.com
 
-### [Pearl](https://pearlresearch.ai) (PEARL)
+### [Pearl](https://baria.bparlan.com/tr/projects/pearl/) (PEARL)
 
 - Benzediği yapı: Yapay zekâ bilgisayarlarıyla üretilen dijital para
 - Sahibine ne sağlar: Yalnızca coin. Geliri yoktur.
 - Değer tokena nasıl ulaşır: Geliri yoktur. Değeri, insanların onu tutmak istemesine dayanır. En fazla 2,1 milyar adet olabilir.
 - Ana risk: Nisan 2026’da başladı ve coinlerin çoğu henüz üretilmedi. Madenciliğin yararlı bir yapay zekâ işi yapıp yapmadığı tartışmalı.
+- Piyasa değeri: $598 Mn
+- Proje geliri: veri yok
+- Token alımı, yakımı veya ödemesi için kullanılan: veri yok
+- Son bir yılda yeni token: bir yaşından küçük
+- Web sitesi: https://pearlresearch.ai
 
-### [Render](https://rendernetwork.com) (RENDER)
+### [Render](https://baria.bparlan.com/tr/projects/render/) (RENDER)
 
 - Benzediği yapı: Grafik bilgisayarları pazarı
 - Sahibine ne sağlar: Bilgi işlem işlerini öder ve değişiklikler için oy hakkı verir.
 - Değer tokena nasıl ulaşır: Ödemede kullanılan tokenlar yok edilir. Bilgisayar sahipleri için yenileri üretilir.
 - Ana risk: Yok edilenden fazla token üretilirse her birinin değeri düşer.
+- Piyasa değeri: $554 Mn
+- Proje geliri: $3,27 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $3,11 Mn · %0,6
+- Son bir yılda yeni token: %7,1
+- Web sitesi: https://rendernetwork.com
 
-### [Akash](https://akash.network) (AKT)
+### [Akash](https://baria.bparlan.com/tr/projects/akash/) (AKT)
 
 - Benzediği yapı: Bulut bilgisayarları pazarı
 - Sahibine ne sağlar: Ödül için stake edilebilir ve oy hakkı verir.
 - Değer tokena nasıl ulaşır: Kullanıcılar dolarla öder; bunun için AKT satın alınır ve yok edilir. Bir kısmı sonra yeni token olarak döner.
 - Ana risk: Dünyanın en büyük şirketlerinden bazılarıyla rekabet eder.
+- Piyasa değeri: $106 Mn
+- Proje geliri: veri yok
+- Token alımı, yakımı veya ödemesi için kullanılan: veri yok
+- Son bir yılda yeni token: %5,6
+- Web sitesi: https://akash.network
 
 ## Topluluk ve gerçek dünya
 
-### [Beam](https://onbeam.com) (BEAM)
+### [Beam](https://baria.bparlan.com/tr/projects/beam/) (BEAM)
 
 - Benzediği yapı: Oyunlar için bir ağ
 - Sahibine ne sağlar: Ağ ücretlerini öder ve ağın çalışmasına yardım etmek için stake edilebilir.
 - Değer tokena nasıl ulaşır: Tokena ulaşan gelir için bir rakam bulamadık.
 - Ana risk: İnsanların oynamaya devam ettiği oyunlara bağlıdır. 2026’dan az sayıda haber bulduk.
+- Piyasa değeri: $193 Mn
+- Proje geliri: veri yok
+- Token alımı, yakımı veya ödemesi için kullanılan: veri yok
+- Son bir yılda yeni token: %12
+- Web sitesi: https://onbeam.com
 
-### [Helium](https://www.helium.com) (HNT), izliyoruz
+### [Helium](https://baria.bparlan.com/tr/projects/helium/) (HNT)
 
+- BariaDAO: izliyoruz
 - Benzediği yapı: Kullanıcılarının kurduğu kablosuz ağlar
 - Sahibine ne sağlar: Oy hakkı verir ve ağı desteklemek için kilitlenebilir.
 - Değer tokena nasıl ulaşır: Telefon şirketleri veri için öder ve karşılığında HNT yok edilir.
 - Ana risk: Proje Ocak 2026’da geliriyle HNT almayı bıraktı. Hâlâ yeni token üretiliyor.
+- Piyasa değeri: $35,1 Mn
+- Proje geliri: veri yok
+- Token alımı, yakımı veya ödemesi için kullanılan: veri yok
+- Son bir yılda yeni token: %13
+- Web sitesi: https://www.helium.com
 
-### [Bio Protocol](https://www.bio.xyz) (BIO)
+### [Bio Protocol](https://baria.bparlan.com/tr/projects/bio/) (BIO)
 
+- BariaDAO: tutuyoruz
+- BIO’nun stake edilmiş hâli olan vBIO olarak tutuluyor.
 - Benzediği yapı: Bilim için ortak finansman
 - Sahibine ne sağlar: Oy hakkı ve araştırma gruplarını destekleyip erken finansmanlarına katılma yolu.
 - Değer tokena nasıl ulaşır: Değeri, başarılı olan ve para kazanan araştırmalara dayanır.
 - Ana risk: Tıbbi araştırma yavaştır ve sık sık başarısız olur. Buradaki en riskli projelerden biridir.
+- Piyasa değeri: $29,7 Mn
+- Proje geliri: veri yok
+- Token alımı, yakımı veya ödemesi için kullanılan: veri yok
+- Son bir yılda yeni token: %21
+- Web sitesi: https://www.bio.xyz
 
-### [Metaplex](https://www.metaplex.com) (MPLX)
+### [Metaplex](https://baria.bparlan.com/tr/projects/metaplex/) (MPLX)
 
 - Benzediği yapı: Solana’da token oluşturma araçları
 - Sahibine ne sağlar: Proje için oy hakkı. Doğrudan ödeme yoktur.
 - Değer tokena nasıl ulaşır: Gelirin yarısıyla ortak hazine için MPLX satın alınır.
 - Ana risk: Küçük bir proje ve geliri 2026’da sert düştü.
+- Piyasa değeri: $17,7 Mn
+- Proje geliri: $2,8 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $1,4 Mn · %7,9
+- Son bir yılda yeni token: -%16
+- Web sitesi: https://www.metaplex.com
 
 ## Kullandığımız araçlar
 
-### [Base](https://base.org)
+### [Base](https://baria.bparlan.com/tr/projects/base/)
 
 - Benzediği yapı: Ethereum üzerine kurulu düşük maliyetli ağ
 - Sahibine ne sağlar: Tutulacak bir şey yok. Resmî bir Base tokenı bulamadık. Bu adla satılan coinlere dikkat et.
 - Değer tokena nasıl ulaşır: Kullanıcılar ücretleri ETH ile öder. Gelirin çoğu, ağı işleten Coinbase şirketine gider.
 - Ana risk: Tek bir şirket işletir ve kurallarını değiştirebilir.
+- Piyasa değeri: tokenı yok
+- Şirketin geliri: $47,5 Mn
+- Web sitesi: https://base.org
 
-### [CoW Swap](https://cow.fi) (COW)
+### [CoW Swap](https://baria.bparlan.com/tr/projects/cowswap/) (COW)
 
 - Benzediği yapı: En iyi işlemi arayan borsa
 - Sahibine ne sağlar: Projenin kuralları ve hazinesi için oy hakkı. Doğrudan ödeme yoktur.
 - Değer tokena nasıl ulaşır: Proje geliriyle COW satın alabilir, ama yapıp yapmayacağına ve zamanına kendisi karar verir.
 - Ana risk: Alımlar garanti değildir ve başka hizmetler bu fikri kopyalayabilir.
+- Piyasa değeri: $70,3 Mn
+- Proje geliri: veri yok
+- Token alımı, yakımı veya ödemesi için kullanılan: veri yok
+- Son bir yılda yeni token: %4,5
+- Web sitesi: https://cow.fi
 
-### [YO](https://yo.xyz) (YO)
+### [YO](https://baria.bparlan.com/tr/projects/yo/) (YO)
 
+- BariaSAFE’in bitcoini bu hizmetin bir kasasında duruyor.
 - Benzediği yapı: İyi getiri arayan bir hizmet
 - Sahibine ne sağlar: Oy vermek için tasarlandı. Çıktığında satılamıyor ve gönderilemiyordu.
 - Değer tokena nasıl ulaşır: Bugün tokena ulaşan bir şey bulamadık.
 - Ana risk: Kasaları birçok başka projeye bağlıdır. Birindeki hata kayba yol açabilir.
+- Piyasa değeri: veri yok
+- Proje geliri: veri yok
+- Token alımı, yakımı veya ödemesi için kullanılan: veri yok
+- Son bir yılda yeni token: veri yok
+- Web sitesi: https://yo.xyz
 
-### [Safe](https://safe.global) (SAFE)
+### [Safe](https://baria.bparlan.com/tr/projects/safe/) (SAFE)
 
 - Benzediği yapı: Ortak cüzdan. BariaSAFE bunun üzerinde çalışır
 - Sahibine ne sağlar: Proje için oy hakkı. İşlem denetimlerini desteklemek için stake edilebilir.
 - Değer tokena nasıl ulaşır: Stake edenler ödül kazanır; şimdilik bunu projenin kendi hazinesi öder.
 - Ana risk: Cüzdan ücretsizdir ve proje 2026 başında henüz kâr etmiyordu.
+- Piyasa değeri: $45 Mn
+- Proje geliri: $1,51 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: yok
+- Son bir yılda yeni token: %19
+- Web sitesi: https://safe.global
 
 ## Lütfen oku
 
-Burada yer almak ortaklık veya tavsiye anlamına gelmez. BariaSAFE bu tokenların bazılarını tutuyor, yani tarafsız değiliz. Bu sayfa bilgi verir, yatırım tavsiyesi değildir.
+Burada yer almak ortaklık veya tavsiye anlamına gelmez. BariaSAFE bu tokenların bazılarını tutuyor, yani tarafsız değiliz. Bu sayfa bilgi verir, yatırım tavsiyesi değildir. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
 
 Kaynaklar: [DefiLlama](https://defillama.com), [CoinGecko](https://www.coingecko.com), [The Block on Aero](https://theblock.co/news/defi/2026-10-21-aerodrome-velodrome-merge-aero-421514), [Akash](https://akash.network/roadmap/aep-76/), [Render](https://know.rendernetwork.com/basics/burn-mint-equilibrium), [The Graph](https://thegraph.com/docs/en/tokenomics), [Safe Foundation](https://safefoundation.org/blog/safe-launches-safenet-beta), [YO](https://docs.yo.xyz/user-guides/usdyo-token), [Curve](https://news.curve.finance/crv-emission-rate-gets-a-cut-as-programmed/), [Blockworks on Ondo](https://blockworks.com/token-transparency/filing/ondo), [Raydium](https://docs.raydium.io/ray/ray-buybacks), [Pendle](https://investor.pendle.finance/), [Aptos](https://aptosnetwork.com/currents/aptos-tokenomics-update), [The Block on Pyth](https://www.theblock.co/news/business/2025-12-12-pyth-token-buyback-program-33-dao-treasury-monthly-pyth-purchases-382357), [Blockworks on Helium](https://blockworks.com/news/helium-potential-path-deflationary-tokenomics), [Blockworks on Metaplex](https://blockworks.com/api/investor-report/metaplex-token-holder-report-q3-2026/pdf), [FalconX on Bittensor](https://www.falconx.io/newsroom/state-of-bittensor-subnet-adoption-trends-network-mechanics-and-covenants-departure), [Elfa on Pearl](https://www.elfa.ai/research/pearl), [Binance Research on Yield Basis](https://www.binance.com/en-BH/research/projects/yield-basis), [Solana Compass on Pump.fun](https://solanacompass.com/news/federal-judge-clears-solana-labs-and-foundation-from-burwick-laws-class-action-lawsuit)

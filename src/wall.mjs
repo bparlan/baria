@@ -1,4 +1,4 @@
-// The logo wall of the home page and /projects/, and the rules that decide which view a project belongs to.
+// The logo wall of the home page, and the rules that decide which view a project belongs to.
 import { esc, logo } from "./page.mjs";
 
 export const VIEWS = ["foundations", "earners", "frontier"];
@@ -25,7 +25,7 @@ export function wall({ t, data, root, base, size }) {
   const { projects, groups, tools } = data.glossary;
   const item = (key, views) => {
     const p = projects[key];
-    return `          <li${views ? ` data-views="${viewsOf(key, data).join(" ")}"` : ""}><a href="${base}#${key}">${logo(root, p.logo, size, p.dark)}<span>${esc(p.name)}${p.watch ? `<small>${esc(g.watch)}</small>` : ""}</span></a></li>`;
+    return `          <li${views ? ` data-views="${viewsOf(key, data).join(" ")}"` : ""}><a href="${base}${key}/">${logo(root, p.logo, size, p.dark)}<span>${esc(p.name)}${p.held ? `<small class="held">${esc(g.held)}</small>` : ""}${p.watch ? `<small>${esc(g.watch)}</small>` : ""}</span></a></li>`;
   };
   return `      <div class="wall">
         <div class="views" role="group" aria-label="${esc(g.views.label)}" hidden>

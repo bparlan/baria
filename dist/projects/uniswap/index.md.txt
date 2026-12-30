@@ -1,0 +1,20 @@
+﻿# Uniswap (UNI): What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/uniswap/
+
+> Uniswap in plain words: An exchange. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- BariaDAO: we hold
+- Works like: An exchange
+- What holding it gives you: Votes on the project’s rules, fees and treasury. No direct payment, but destroyed tokens make yours a larger share.
+- How value reaches the token: Part of the trading fees is used to destroy UNI.
+- Main risk: Traders can move to a cheaper exchange quickly.
+- Market value: $2.7B
+- Project income: $73.2M
+- Used to buy, burn or pay tokens: $73.2M · 2.7%
+- New tokens in the last year: 0.9%
+- Website: https://uniswap.org
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

@@ -1,0 +1,19 @@
+﻿# Bittensor (TAO): What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/bittensor/
+
+> Bittensor in plain words: A market for AI services. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- Works like: A market for AI services
+- What holding it gives you: It can be staked for rewards and is used to back AI projects on the network.
+- How value reaches the token: Rewards are paid in new tokens. There can never be more than 21 million, and fewer are made every few years.
+- Main risk: Outside customers still pay little compared with the rewards the network gives out.
+- Market value: $1.85B
+- Project income: no data
+- Used to buy, burn or pay tokens: no data
+- New tokens in the last year: 11%
+- Website: https://bittensor.com
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

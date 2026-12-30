@@ -1,0 +1,20 @@
+﻿# Curve (CRV) nedir? Ne sağlar, riskleri neler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/curve/
+
+> Sade dille Curve: Fiyatı birbirine yakın varlıkların borsası. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.
+
+- BariaDAO: tutuyoruz
+- Benzediği yapı: Fiyatı birbirine yakın varlıkların borsası
+- Sahibine ne sağlar: Kilitlenen tokenlar oy hakkı ve ücretlerden pay verir.
+- Değer tokena nasıl ulaşır: İşlem ücretlerinin bir kısmı CRV kilitleyenlere ödenir.
+- Ana risk: Her yıl azalsa da hâlâ her gün yeni token üretiliyor. Daha yeni borsalar onunla rekabet ediyor.
+- Piyasa değeri: $216 Mn
+- Proje geliri: $21,7 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $21,2 Mn · %9,8
+- Son bir yılda yeni token: %9,6
+- Web sitesi: https://curve.finance
+
+Veri tarihi: 30 Ara 2026. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
+
+Bilgi verir, yatırım tavsiyesi değildir.

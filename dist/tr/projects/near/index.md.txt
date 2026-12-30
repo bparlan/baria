@@ -1,0 +1,19 @@
+﻿# NEAR nedir? Ne sağlar, riskleri neler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/near/
+
+> Sade dille NEAR: Blokzincirler arası işlem ağı. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.
+
+- Benzediği yapı: Blokzincirler arası işlem ağı
+- Sahibine ne sağlar: Ağ ücretlerini öder, ödül için stake edilebilir ve oy hakkı verir.
+- Değer tokena nasıl ulaşır: Blokzincirler arası işlemlerin ücretleriyle NEAR satın alınır. Stake edenler yeni token kazanır.
+- Ana risk: Ağın kendisi az kazanır. Gelirin çoğu tek bir üründen gelir.
+- Piyasa değeri: $3,21 Mr
+- Proje geliri: $12,7 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $11,9 Mn · %0,4
+- Son bir yılda yeni token: %2,5
+- Web sitesi: https://near.org
+
+Veri tarihi: 30 Ara 2026. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
+
+Bilgi verir, yatırım tavsiyesi değildir.

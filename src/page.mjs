@@ -23,7 +23,7 @@ export const money = (lang, n) => new Intl.NumberFormat(lang.code, { style: "cur
 export const longDate = (lang, iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString(lang.code, { timeZone: "UTC", day: "numeric", month: "short", year: "numeric" });
 
 // Facts for search engines. Everything here is also visible on the page.
-function structuredData({ lang, t, site, page, title, description }) {
+function structuredData({ lang, t, site, page, title, description, about, updated, graph }) {
   const organization = `${site.url}/#organization`;
   const link = (name) => site.links.find((l) => l.name === name).url;
   return {
@@ -35,7 +35,8 @@ function structuredData({ lang, t, site, page, title, description }) {
         founder: { "@type": "Person", "@id": "https://bparlan.com/#person", name: "Barış Parlan", url: "https://bparlan.com/" },
       },
       { "@type": "WebSite", "@id": `${site.url}/#website`, name: "BariaDAO", url: `${site.url}/`, inLanguage: site.languages.map((l) => l.code), publisher: { "@id": organization } },
-      { "@type": "WebPage", "@id": page, url: page, name: title, description, inLanguage: lang.code, isPartOf: { "@id": `${site.url}/#website` }, about: { "@id": organization }, primaryImageOfPage: `${site.url}/share.png` },
+      { "@type": "WebPage", "@id": page, url: page, name: title, description, inLanguage: lang.code, isPartOf: { "@id": `${site.url}/#website` }, about: { "@id": about ?? organization }, primaryImageOfPage: `${site.url}/share.png`, ...(updated ? { dateModified: updated, publisher: { "@id": organization } } : {}) },
+      ...graph,
     ],
   };
 }
@@ -46,7 +47,7 @@ const social = ({ site, icons, labels }) =>
     .join(" ");
 
 // The frame every page shares: head, language links, footer. "slug" is "" for the home page.
-export function renderShell({ lang, t, site, icons, version, slug, title, description, script, data, body }) {
+export function renderShell({ lang, t, site, icons, version, slug, title, description, script, data, body, wide = false, about, updated, graph = [] }) {
   const page = `${site.url}/${lang.path}${slug}`;
   const root = "../".repeat((lang.path + slug).split("/").length - 1) || "./";
   const fonts =
@@ -75,7 +76,7 @@ ${site.languages.filter((l) => l !== lang).map((l) => `  <meta property="og:loca
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="BariaDAO. ${esc(t.slogan)}">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">${JSON.stringify(structuredData({ lang, t, site, page, title, description })).replace(/</g, "\\u003c")}</script>
+  <script type="application/ld+json">${JSON.stringify(structuredData({ lang, t, site, page, title, description, about, updated, graph })).replace(/</g, "\\u003c")}</script>
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:url" content="${page}">
@@ -100,7 +101,7 @@ ${site.languages
   </nav>
   <p class="social">${social({ site, icons, labels: false })}</p>
   </div>
-  <main id="main" class="container">
+  <main id="main" class="container${wide ? " broad" : ""}">
 ${body}
 
     <footer class="wide">

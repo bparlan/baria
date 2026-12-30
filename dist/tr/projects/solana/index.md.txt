@@ -1,0 +1,19 @@
+﻿# Solana (SOL) nedir? Ne sağlar, riskleri neler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/solana/
+
+> Sade dille Solana: Hızlı bir işlem ağı. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.
+
+- Benzediği yapı: Hızlı bir işlem ağı
+- Sahibine ne sağlar: Ağ ücretlerini öder ve ödül için stake edilebilir.
+- Değer tokena nasıl ulaşır: Kullanıcılar ücretleri SOL ile öder ve bir kısmı yok edilir. Stake edenler, çoğu yeni tokenlardan gelen ödüller kazanır.
+- Ana risk: Kullanımının büyük kısmı kısa vadeli alım satımdır ve hızla kaybolabilir. Ağ geçmişte birkaç kez durdu.
+- Piyasa değeri: $35,7 Mr
+- Proje geliri: $22,5 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $22,5 Mn · %0,1
+- Son bir yılda yeni token: %6
+- Web sitesi: https://solana.com
+
+Veri tarihi: 30 Ara 2026. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
+
+Bilgi verir, yatırım tavsiyesi değildir.

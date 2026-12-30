@@ -1,0 +1,19 @@
+﻿# Hyperliquid (HYPE) nedir? Ne sağlar, riskleri neler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/hyperliquid/
+
+> Sade dille Hyperliquid: Borç parayla işlem yapılan bir borsa. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.
+
+- Benzediği yapı: Borç parayla işlem yapılan bir borsa
+- Sahibine ne sağlar: Ağ ücretlerini öder, stake edilebilir ve oy hakkı verir. Doğrudan ödeme yoktur.
+- Değer tokena nasıl ulaşır: İşlem ücretlerinin neredeyse tamamıyla HYPE satın alınır.
+- Ana risk: Gelirin neredeyse tamamı yüksek riskli işlemlerden gelir. Çok sayıda token henüz dolaşımda değil.
+- Piyasa değeri: $15,3 Mr
+- Proje geliri: $745 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $745 Mn · %4,9
+- Son bir yılda yeni token: -%1,5
+- Web sitesi: https://hyperfoundation.org
+
+Veri tarihi: 30 Ara 2026. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
+
+Bilgi verir, yatırım tavsiyesi değildir.

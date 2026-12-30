@@ -1,0 +1,17 @@
+﻿# Base: What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/base/
+
+> Base in plain words: A low-cost network built on Ethereum. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- Works like: A low-cost network built on Ethereum
+- What holding it gives you: Nothing to hold. We found no official Base token. Be careful with coins sold under that name.
+- How value reaches the token: Users pay fees in ETH. Most of the income goes to Coinbase, the company that runs it.
+- Main risk: One company runs it and can change its rules.
+- Market value: no token
+- Company income: $47.5M
+- Website: https://base.org
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

@@ -1,0 +1,19 @@
+﻿# Solana (SOL): What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/solana/
+
+> Solana in plain words: A fast settlement network. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- Works like: A fast settlement network
+- What holding it gives you: It pays network fees and can be staked for rewards.
+- How value reaches the token: Users pay fees in SOL and part of them is destroyed. Stakers earn rewards, mostly from new tokens.
+- Main risk: Much of its use is short-term trading, which can disappear quickly. The network has stopped several times in the past.
+- Market value: $35.7B
+- Project income: $22.5M
+- Used to buy, burn or pay tokens: $22.5M · 0.1%
+- New tokens in the last year: 6%
+- Website: https://solana.com
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

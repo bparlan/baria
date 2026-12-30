@@ -1,0 +1,19 @@
+﻿# Metaplex (MPLX): What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/metaplex/
+
+> Metaplex in plain words: Tools for creating tokens on Solana. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- Works like: Tools for creating tokens on Solana
+- What holding it gives you: Votes on the project. No direct payment.
+- How value reaches the token: Half of the income is used to buy MPLX for a shared treasury.
+- Main risk: It is a small project, and its income fell sharply in 2026.
+- Market value: $17.7M
+- Project income: $2.8M
+- Used to buy, burn or pay tokens: $1.4M · 7.9%
+- New tokens in the last year: -16%
+- Website: https://www.metaplex.com
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

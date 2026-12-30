@@ -1,0 +1,19 @@
+﻿# CoW Swap (COW): What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/cowswap/
+
+> CoW Swap in plain words: An exchange that searches for the best trade. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- Works like: An exchange that searches for the best trade
+- What holding it gives you: Votes on the project’s rules and treasury. No direct payment.
+- How value reaches the token: The project can use its income to buy COW, but it decides if and when.
+- Main risk: Purchases are not guaranteed, and other services can copy the idea.
+- Market value: $70.3M
+- Project income: no data
+- Used to buy, burn or pay tokens: no data
+- New tokens in the last year: 4.5%
+- Website: https://cow.fi
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

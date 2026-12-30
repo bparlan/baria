@@ -1,0 +1,20 @@
+﻿# Curve (CRV): What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/curve/
+
+> Curve in plain words: An exchange for assets with similar prices. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- BariaDAO: we hold
+- Works like: An exchange for assets with similar prices
+- What holding it gives you: Locked tokens give votes and a share of the fees.
+- How value reaches the token: Part of the trading fees is paid to holders who lock CRV.
+- Main risk: New tokens are still made every day, although fewer each year. Newer exchanges compete with it.
+- Market value: $216M
+- Project income: $21.7M
+- Used to buy, burn or pay tokens: $21.2M · 9.8%
+- New tokens in the last year: 9.6%
+- Website: https://curve.finance
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

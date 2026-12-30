@@ -22,6 +22,42 @@
 - [Έργα που χρησιμοποιούμε και στηρίζουμε | BariaDAO](https://baria.bparlan.com/el/projects/index.md.txt): Ελληνικά
 - [Rebalancer: Τι θα άλλαζε η εξισορρόπηση; | BariaDAO](https://baria.bparlan.com/el/rebalancer/index.md.txt): Ελληνικά
 
+## Projects explained
+
+- [Bitcoin](https://baria.bparlan.com/projects/bitcoin/index.md.txt): Digital gold
+- [Zcash](https://baria.bparlan.com/projects/zcash/index.md.txt): Private digital money
+- [Ethereum](https://baria.bparlan.com/projects/ethereum/index.md.txt): A settlement network
+- [Solana](https://baria.bparlan.com/projects/solana/index.md.txt): A fast settlement network
+- [NEAR](https://baria.bparlan.com/projects/near/index.md.txt): A network for trades between blockchains
+- [Arbitrum](https://baria.bparlan.com/projects/arbitrum/index.md.txt): A low-cost network built on Ethereum
+- [Aptos](https://baria.bparlan.com/projects/aptos/index.md.txt): A fast settlement network
+- [Hyperliquid](https://baria.bparlan.com/projects/hyperliquid/index.md.txt): An exchange for trading with borrowed money
+- [Uniswap](https://baria.bparlan.com/projects/uniswap/index.md.txt): An exchange
+- [Pump.fun](https://baria.bparlan.com/projects/pump/index.md.txt): A website for launching meme coins
+- [Raydium](https://baria.bparlan.com/projects/raydium/index.md.txt): An exchange on Solana
+- [Curve](https://baria.bparlan.com/projects/curve/index.md.txt): An exchange for assets with similar prices
+- [Aerodrome](https://baria.bparlan.com/projects/aerodrome/index.md.txt): The main exchange on Base
+- [Aave](https://baria.bparlan.com/projects/aave/index.md.txt): A bank for loans
+- [Morpho](https://baria.bparlan.com/projects/morpho/index.md.txt): Lending infrastructure
+- [Ondo](https://baria.bparlan.com/projects/ondo/index.md.txt): Bonds and shares on blockchains
+- [Pendle](https://baria.bparlan.com/projects/pendle/index.md.txt): A market for fixed and future yields
+- [Yield Basis](https://baria.bparlan.com/projects/yieldbasis/index.md.txt): A way to earn trading fees with bitcoin
+- [Chainlink](https://baria.bparlan.com/projects/chainlink/index.md.txt): A data provider for markets
+- [Pyth](https://baria.bparlan.com/projects/pyth/index.md.txt): A price data provider for markets
+- [The Graph](https://baria.bparlan.com/projects/graph/index.md.txt): A search index for blockchain data
+- [Bittensor](https://baria.bparlan.com/projects/bittensor/index.md.txt): A market for AI services
+- [Pearl](https://baria.bparlan.com/projects/pearl/index.md.txt): Digital money mined with AI computers
+- [Render](https://baria.bparlan.com/projects/render/index.md.txt): A marketplace for graphics computers
+- [Akash](https://baria.bparlan.com/projects/akash/index.md.txt): A marketplace for cloud computers
+- [Beam](https://baria.bparlan.com/projects/beam/index.md.txt): A network for games
+- [Helium](https://baria.bparlan.com/projects/helium/index.md.txt): Wireless networks built by their users
+- [Bio Protocol](https://baria.bparlan.com/projects/bio/index.md.txt): Shared funding for science
+- [Metaplex](https://baria.bparlan.com/projects/metaplex/index.md.txt): Tools for creating tokens on Solana
+- [Base](https://baria.bparlan.com/projects/base/index.md.txt): A low-cost network built on Ethereum
+- [CoW Swap](https://baria.bparlan.com/projects/cowswap/index.md.txt): An exchange that searches for the best trade
+- [YO](https://baria.bparlan.com/projects/yo/index.md.txt): A service that looks for good yields
+- [Safe](https://baria.bparlan.com/projects/safe/index.md.txt): A shared wallet. BariaSAFE runs on it
+
 ## Links
 
 - [X](https://x.com/bparlan)

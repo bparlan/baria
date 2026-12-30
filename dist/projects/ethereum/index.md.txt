@@ -1,0 +1,20 @@
+﻿# Ethereum (ETH): What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/ethereum/
+
+> Ethereum in plain words: A settlement network. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- BariaDAO: we hold
+- Works like: A settlement network
+- What holding it gives you: It pays network fees and can be staked for rewards. No formal vote on changes.
+- How value reaches the token: Users pay fees in ETH and part of them is destroyed. Stakers earn rewards.
+- Main risk: Cheaper networks built on top now pay it very little.
+- Market value: $188B
+- Project income: $55M
+- Used to buy, burn or pay tokens: $55M
+- New tokens in the last year: 0.8%
+- Website: https://ethereum.org
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

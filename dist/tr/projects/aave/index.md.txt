@@ -1,0 +1,20 @@
+﻿# Aave (AAVE) nedir? Ne sağlar, riskleri neler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/aave/
+
+> Sade dille Aave: Kredi bankası. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.
+
+- BariaDAO: tutuyoruz
+- Benzediği yapı: Kredi bankası
+- Sahibine ne sağlar: Projenin kuralları ve hazinesi için oy hakkı. Doğrudan ödeme yoktur.
+- Değer tokena nasıl ulaşır: Gelir, AAVE satın alabilen ortak bir hazineye gider. Verilere göre Mayıs 2026’dan beri alım yok.
+- Ana risk: Batık krediler veya bir saldırı zarara yol açabilir.
+- Piyasa değeri: $1,42 Mr
+- Proje geliri: $99,7 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $12,7 Mn · %0,9
+- Son bir yılda yeni token: %1,7
+- Web sitesi: https://aave.com
+
+Veri tarihi: 30 Ara 2026. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
+
+Bilgi verir, yatırım tavsiyesi değildir.

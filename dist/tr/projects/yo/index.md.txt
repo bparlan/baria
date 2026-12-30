@@ -1,0 +1,20 @@
+﻿# YO nedir? Ne sağlar, riskleri neler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/yo/
+
+> Sade dille YO: İyi getiri arayan bir hizmet. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.
+
+- BariaSAFE’in bitcoini bu hizmetin bir kasasında duruyor.
+- Benzediği yapı: İyi getiri arayan bir hizmet
+- Sahibine ne sağlar: Oy vermek için tasarlandı. Çıktığında satılamıyor ve gönderilemiyordu.
+- Değer tokena nasıl ulaşır: Bugün tokena ulaşan bir şey bulamadık.
+- Ana risk: Kasaları birçok başka projeye bağlıdır. Birindeki hata kayba yol açabilir.
+- Piyasa değeri: veri yok
+- Proje geliri: veri yok
+- Token alımı, yakımı veya ödemesi için kullanılan: veri yok
+- Son bir yılda yeni token: veri yok
+- Web sitesi: https://yo.xyz
+
+Veri tarihi: 30 Ara 2026. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
+
+Bilgi verir, yatırım tavsiyesi değildir.

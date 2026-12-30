@@ -1,0 +1,19 @@
+﻿# Akash (AKT): What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/akash/
+
+> Akash in plain words: A marketplace for cloud computers. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- Works like: A marketplace for cloud computers
+- What holding it gives you: It can be staked for rewards and gives votes.
+- How value reaches the token: Users pay in dollars, and AKT is bought and destroyed for it. Some returns later as new tokens.
+- Main risk: It competes with some of the largest companies in the world.
+- Market value: $106M
+- Project income: no data
+- Used to buy, burn or pay tokens: no data
+- New tokens in the last year: 5.6%
+- Website: https://akash.network
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

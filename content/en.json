@@ -356,7 +356,6 @@
     "description": "What each project on BariaDAO’s list does, what holding it gives you, how value reaches its token, and what can go wrong.",
     "h1": "Projects",
     "subtitle": "What they do, and what holding them gives you",
-    "intro": "These are the projects BariaDAO uses, holds or follows for the long term. Each one is explained the same way, so you can compare them.",
     "note": "Being here does not mean a partnership, and it is not a recommendation. BariaSAFE holds some of these tokens, so we are not neutral. This is information, not investment advice.",
     "groups": {
       "money": "Money",
@@ -388,9 +387,46 @@
       "all": "One list, three ways to look at it. A project can be in several views, or in none.",
       "foundations": "Worth more than $5 billion and at least five years old.",
       "earners": "Over the last year, at least 2% of the market value went to holders, and last month kept that pace. Buying back and destroying tokens counts. New tokens can cancel this gain.",
-      "frontier": "AI, computing and science, chosen by hand. The youngest ideas and the highest risk."
+      "frontier": "AI, computing and science, chosen by hand. The youngest ideas and the highest risk.",
+      "held": "Projects whose tokens are in BariaDAO’s treasury, directly, staked or through a vault."
     },
     "viewsNote": "The three views are ways to read the list, not portfolios. Foundations and Earners follow a fixed rule and update every week, so projects can enter and leave. Aerodrome is placed by hand while it moves to a new token.",
+    "held": "we hold",
+    "heldView": "We hold",
+    "close": "Close",
+    "previous": "Previous project",
+    "next": "Next project",
+    "choose": "Choose a tile to read what the project does, what holding it gives you, how value reaches it, and what can go wrong.",
+    "about": "About the figures and sources",
+    "noAdvice": "Information, not investment advice.",
+    "pageTitle": "{full}: What It Is, What It Gives You, Risks | BariaDAO",
+    "pageDescription": "{name} in plain words: {role}. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.",
+    "heldNotes": {
+      "bitcoin": "Held through a YO vault, which looks for a yield on it.",
+      "bio": "Held as vBIO, the staked form of BIO.",
+      "yo": "BariaSAFE’s bitcoin sits in one of its vaults."
+    },
+    "columns": {
+      "money": "Money",
+      "networks": "Networks",
+      "trading": "Trading",
+      "lending": "Lending",
+      "data": "Data",
+      "computing": "AI, computing",
+      "community": "Community"
+    },
+    "measures": {
+      "label": "Show",
+      "none": "Logos",
+      "size": "Size",
+      "paid": "Reaches holders",
+      "growth": "New tokens",
+      "rules": {
+        "size": "Market value. A fuller tile is a larger project; full is $1 trillion.",
+        "paid": "What went to holders in a year, compared with market value. Buying back tokens counts.",
+        "growth": "Tokens added in a year. The more new tokens, the smaller the share of each one."
+      }
+    },
     "info": {
       "zcash": {
         "role": "Private digital money",

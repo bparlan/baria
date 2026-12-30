@@ -1,0 +1,19 @@
+﻿# The Graph (GRT) nedir? Ne sağlar, riskleri neler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/graph/
+
+> Sade dille The Graph: Blokzincir verisi için arama dizini. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.
+
+- Benzediği yapı: Blokzincir verisi için arama dizini
+- Sahibine ne sağlar: Ücret ve ödüllerden pay almak için veri sağlayıcılara devredilebilir.
+- Değer tokena nasıl ulaşır: Uygulamalar veri için öder ve bu ücretlerin %1’i yok edilir.
+- Ana risk: Her yıl ödül olarak yeni token üretilir. Kullanım bunu dengeleyecek kadar artmayabilir.
+- Piyasa değeri: $148 Mn
+- Proje geliri: veri yok
+- Token alımı, yakımı veya ödemesi için kullanılan: veri yok
+- Son bir yılda yeni token: %4,3
+- Web sitesi: https://thegraph.com
+
+Veri tarihi: 30 Ara 2026. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
+
+Bilgi verir, yatırım tavsiyesi değildir.

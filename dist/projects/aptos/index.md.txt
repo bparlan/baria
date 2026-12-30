@@ -1,0 +1,19 @@
+﻿# Aptos (APT): What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/aptos/
+
+> Aptos in plain words: A fast settlement network. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- Works like: A fast settlement network
+- What holding it gives you: It pays network fees, can be staked for rewards and gives votes.
+- How value reaches the token: All network fees are destroyed. Stakers earn new tokens.
+- Main risk: The fees destroyed are still small beside the new tokens, and many networks compete for the same users.
+- Market value: $296M
+- Project income: $988K
+- Used to buy, burn or pay tokens: $988K · 0.3%
+- New tokens in the last year: 19%
+- Website: https://aptosnetwork.com
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

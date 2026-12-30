@@ -1,0 +1,19 @@
+﻿# Yield Basis (YB): What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/yieldbasis/
+
+> Yield Basis in plain words: A way to earn trading fees with bitcoin. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- Works like: A way to earn trading fees with bitcoin
+- What holding it gives you: Locked tokens give votes and a share of the fees.
+- How value reaches the token: Part of the trading fees is paid to holders who lock YB.
+- Main risk: It works with borrowed money and depends on Curve. The number of tokens in circulation rose several times over in 2026.
+- Market value: $22.9M
+- Project income: $2.83M
+- Used to buy, burn or pay tokens: $2.74M · 12%
+- New tokens in the last year: 278%
+- Website: https://yieldbasis.com
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

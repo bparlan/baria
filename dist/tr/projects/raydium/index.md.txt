@@ -1,0 +1,19 @@
+﻿# Raydium (RAY) nedir? Ne sağlar, riskleri neler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/raydium/
+
+> Sade dille Raydium: Solana üzerinde bir borsa. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.
+
+- Benzediği yapı: Solana üzerinde bir borsa
+- Sahibine ne sağlar: Doğrudan ödeme yoktur. Alımlar fiyatı yükseltirse tokenın değer kazanır.
+- Değer tokena nasıl ulaşır: İşlem ücretlerinin %12’siyle RAY satın alınır; proje bunları herkese açık bir adreste tutar.
+- Ana risk: Geliri Solana’daki kısa vadeli işlemlere bağlıdır ve haftalar içinde düşebilir.
+- Piyasa değeri: $341 Mn
+- Proje geliri: $21,6 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $14,8 Mn · %4,3
+- Son bir yılda yeni token: %0,5
+- Web sitesi: https://raydium.io
+
+Veri tarihi: 30 Ara 2026. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
+
+Bilgi verir, yatırım tavsiyesi değildir.

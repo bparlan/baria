@@ -1,0 +1,20 @@
+﻿# Aerodrome (AERO): What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/aerodrome/
+
+> Aerodrome in plain words: The main exchange on Base. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- BariaDAO: we hold
+- Works like: The main exchange on Base
+- What holding it gives you: Locked tokens vote on which trading pools get rewards.
+- How value reaches the token: Trading fees go to holders who lock their tokens and vote.
+- Main risk: Many new tokens are made as rewards. In October 2026 it merged with Velodrome and began moving to a new token, so its figures are hard to compare.
+- Market value: moving to a new token
+- Project income: $82M
+- Used to buy, burn or pay tokens: $81.6M
+- New tokens in the last year: no data
+- Website: https://aerodrome.finance
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

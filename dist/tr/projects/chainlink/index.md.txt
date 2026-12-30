@@ -1,0 +1,20 @@
+﻿# Chainlink (LINK) nedir? Ne sağlar, riskleri neler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/chainlink/
+
+> Sade dille Chainlink: Piyasalar için veri sağlayıcısı. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.
+
+- BariaDAO: tutuyoruz
+- Benzediği yapı: Piyasalar için veri sağlayıcısı
+- Sahibine ne sağlar: Yer olduğunda ödül için stake edilebilir. Oy hakkı ve gelirden doğrudan pay yoktur.
+- Değer tokena nasıl ulaşır: Gelir, bir rezerv için LINK almakta kullanılır. Stake edenler ayrı bir ödül kazanır ama yer sınırlıdır.
+- Ana risk: Piyasaya hâlâ çok sayıda yeni token giriyor.
+- Piyasa değeri: $5,78 Mr
+- Proje geliri: $58,6 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $58,6 Mn · %1
+- Son bir yılda yeni token: %9,9
+- Web sitesi: https://chain.link
+
+Veri tarihi: 30 Ara 2026. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
+
+Bilgi verir, yatırım tavsiyesi değildir.

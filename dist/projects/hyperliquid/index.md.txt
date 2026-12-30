@@ -1,0 +1,19 @@
+﻿# Hyperliquid (HYPE): What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/hyperliquid/
+
+> Hyperliquid in plain words: An exchange for trading with borrowed money. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- Works like: An exchange for trading with borrowed money
+- What holding it gives you: It pays network fees, can be staked and gives votes. No direct payment.
+- How value reaches the token: Almost all trading fees are used to buy HYPE.
+- Main risk: Nearly all income comes from high-risk trading. Many tokens are not in circulation yet.
+- Market value: $15.3B
+- Project income: $745M
+- Used to buy, burn or pay tokens: $745M · 4.9%
+- New tokens in the last year: -1.5%
+- Website: https://hyperfoundation.org
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

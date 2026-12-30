@@ -1,0 +1,19 @@
+﻿# Raydium (RAY): What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/raydium/
+
+> Raydium in plain words: An exchange on Solana. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- Works like: An exchange on Solana
+- What holding it gives you: No direct payment. Your token gains if purchases raise its price.
+- How value reaches the token: 12% of trading fees are used to buy RAY, which the project keeps at a public address.
+- Main risk: Income follows short-term trading on Solana and can fall within weeks.
+- Market value: $341M
+- Project income: $21.6M
+- Used to buy, burn or pay tokens: $14.8M · 4.3%
+- New tokens in the last year: 0.5%
+- Website: https://raydium.io
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

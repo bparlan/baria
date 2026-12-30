@@ -1,0 +1,19 @@
+﻿# Safe (SAFE): What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/safe/
+
+> Safe in plain words: A shared wallet. BariaSAFE runs on it. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- Works like: A shared wallet. BariaSAFE runs on it
+- What holding it gives you: Votes on the project. It can be staked to support checks on transactions.
+- How value reaches the token: Stakers earn a reward, paid by the project’s own treasury for now.
+- Main risk: The wallet is free to use, and early in 2026 the project was not yet profitable.
+- Market value: $45M
+- Project income: $1.51M
+- Used to buy, burn or pay tokens: none
+- New tokens in the last year: 19%
+- Website: https://safe.global
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

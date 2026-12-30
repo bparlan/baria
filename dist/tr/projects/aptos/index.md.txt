@@ -1,0 +1,19 @@
+﻿# Aptos (APT) nedir? Ne sağlar, riskleri neler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/aptos/
+
+> Sade dille Aptos: Hızlı bir işlem ağı. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.
+
+- Benzediği yapı: Hızlı bir işlem ağı
+- Sahibine ne sağlar: Ağ ücretlerini öder, ödül için stake edilebilir ve oy hakkı verir.
+- Değer tokena nasıl ulaşır: Ağ ücretlerinin tamamı yok edilir. Stake edenler yeni token kazanır.
+- Ana risk: Yok edilen ücretler yeni tokenların yanında hâlâ küçük ve birçok ağ aynı kullanıcılar için yarışıyor.
+- Piyasa değeri: $296 Mn
+- Proje geliri: $988 B
+- Token alımı, yakımı veya ödemesi için kullanılan: $988 B · %0,3
+- Son bir yılda yeni token: %19
+- Web sitesi: https://aptosnetwork.com
+
+Veri tarihi: 30 Ara 2026. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
+
+Bilgi verir, yatırım tavsiyesi değildir.

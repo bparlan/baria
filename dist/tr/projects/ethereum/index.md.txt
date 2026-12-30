@@ -1,0 +1,20 @@
+﻿# Ethereum (ETH) nedir? Ne sağlar, riskleri neler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/ethereum/
+
+> Sade dille Ethereum: Takas ve mutabakat ağı. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.
+
+- BariaDAO: tutuyoruz
+- Benzediği yapı: Takas ve mutabakat ağı
+- Sahibine ne sağlar: Ağ ücretlerini öder ve ödül için stake edilebilir. Değişikliklerde resmî bir oy hakkı yoktur.
+- Değer tokena nasıl ulaşır: Kullanıcılar ücretleri ETH ile öder ve bir bölümü yakılır (yok edilir). Stake edenler ödül kazanır.
+- Ana risk: Üzerine kurulan ucuz ağlar artık ona çok az ödüyor.
+- Piyasa değeri: $188 Mr
+- Proje geliri: $55 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $55 Mn
+- Son bir yılda yeni token: %0,8
+- Web sitesi: https://ethereum.org
+
+Veri tarihi: 30 Ara 2026. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
+
+Bilgi verir, yatırım tavsiyesi değildir.

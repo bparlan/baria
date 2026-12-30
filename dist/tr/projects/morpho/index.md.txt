@@ -1,0 +1,20 @@
+﻿# Morpho (MORPHO) nedir? Ne sağlar, riskleri neler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/morpho/
+
+> Sade dille Morpho: Kredi altyapısı. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.
+
+- BariaDAO: tutuyoruz
+- Benzediği yapı: Kredi altyapısı
+- Sahibine ne sağlar: Ücretin devreye alınması dahil, proje için oy hakkı. Bugün geliri yoktur.
+- Değer tokena nasıl ulaşır: Bugün tokena hiçbir şey ulaşmıyor. Sahipleri oylamayla bir ücreti devreye alabilir.
+- Ana risk: Token hiçbir şey kazanmazken proje büyüyebilir.
+- Piyasa değeri: $1,04 Mr
+- Proje geliri: yok
+- Token alımı, yakımı veya ödemesi için kullanılan: yok
+- Son bir yılda yeni token: %31
+- Web sitesi: https://morpho.org
+
+Veri tarihi: 30 Ara 2026. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
+
+Bilgi verir, yatırım tavsiyesi değildir.

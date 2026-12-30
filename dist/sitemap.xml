@@ -73,6 +73,798 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/"/>
   </url>
   <url>
+    <loc>https://baria.bparlan.com/projects/bitcoin/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/bitcoin/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/bitcoin/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/bitcoin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/bitcoin/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/bitcoin/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/bitcoin/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/bitcoin/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/bitcoin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/bitcoin/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/bitcoin/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/bitcoin/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/bitcoin/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/bitcoin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/bitcoin/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/zcash/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/zcash/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/zcash/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/zcash/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/zcash/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/zcash/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/zcash/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/zcash/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/zcash/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/zcash/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/zcash/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/zcash/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/zcash/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/zcash/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/zcash/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/ethereum/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/ethereum/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/ethereum/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/ethereum/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/ethereum/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/ethereum/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/ethereum/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/ethereum/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/ethereum/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/ethereum/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/ethereum/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/ethereum/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/ethereum/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/ethereum/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/ethereum/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/solana/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/solana/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/solana/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/solana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/solana/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/solana/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/solana/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/solana/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/solana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/solana/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/solana/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/solana/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/solana/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/solana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/solana/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/near/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/near/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/near/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/near/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/near/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/near/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/near/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/near/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/near/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/near/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/near/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/near/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/near/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/near/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/near/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/arbitrum/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/arbitrum/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/arbitrum/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/arbitrum/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/arbitrum/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/arbitrum/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/arbitrum/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/arbitrum/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/arbitrum/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/arbitrum/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/arbitrum/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/arbitrum/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/arbitrum/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/arbitrum/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/arbitrum/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/aptos/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/aptos/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/aptos/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/aptos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/aptos/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/aptos/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/aptos/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/aptos/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/aptos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/aptos/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/aptos/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/aptos/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/aptos/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/aptos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/aptos/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/hyperliquid/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/hyperliquid/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/hyperliquid/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/hyperliquid/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/hyperliquid/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/hyperliquid/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/hyperliquid/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/hyperliquid/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/hyperliquid/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/hyperliquid/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/hyperliquid/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/hyperliquid/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/hyperliquid/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/hyperliquid/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/hyperliquid/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/uniswap/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/uniswap/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/uniswap/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/uniswap/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/uniswap/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/uniswap/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/uniswap/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/uniswap/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/uniswap/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/uniswap/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/uniswap/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/uniswap/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/uniswap/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/uniswap/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/uniswap/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/pump/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/pump/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/pump/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/pump/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/pump/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/pump/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/pump/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/pump/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/pump/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/pump/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/pump/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/pump/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/pump/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/pump/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/pump/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/raydium/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/raydium/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/raydium/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/raydium/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/raydium/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/raydium/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/raydium/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/raydium/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/raydium/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/raydium/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/raydium/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/raydium/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/raydium/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/raydium/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/raydium/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/curve/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/curve/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/curve/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/curve/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/curve/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/curve/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/curve/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/curve/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/curve/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/curve/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/curve/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/curve/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/curve/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/curve/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/curve/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/aerodrome/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/aerodrome/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/aerodrome/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/aerodrome/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/aerodrome/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/aerodrome/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/aerodrome/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/aerodrome/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/aerodrome/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/aerodrome/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/aerodrome/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/aerodrome/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/aerodrome/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/aerodrome/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/aerodrome/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/aave/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/aave/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/aave/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/aave/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/aave/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/aave/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/aave/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/aave/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/aave/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/aave/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/aave/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/aave/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/aave/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/aave/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/aave/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/morpho/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/morpho/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/morpho/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/morpho/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/morpho/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/morpho/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/morpho/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/morpho/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/morpho/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/morpho/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/morpho/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/morpho/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/morpho/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/morpho/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/morpho/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/ondo/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/ondo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/ondo/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/ondo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/ondo/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/ondo/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/ondo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/ondo/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/ondo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/ondo/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/ondo/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/ondo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/ondo/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/ondo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/ondo/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/pendle/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/pendle/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/pendle/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/pendle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/pendle/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/pendle/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/pendle/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/pendle/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/pendle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/pendle/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/pendle/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/pendle/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/pendle/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/pendle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/pendle/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/yieldbasis/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/yieldbasis/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/yieldbasis/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/yieldbasis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/yieldbasis/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/yieldbasis/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/yieldbasis/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/yieldbasis/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/yieldbasis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/yieldbasis/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/yieldbasis/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/yieldbasis/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/yieldbasis/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/yieldbasis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/yieldbasis/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/chainlink/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/chainlink/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/chainlink/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/chainlink/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/chainlink/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/chainlink/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/chainlink/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/chainlink/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/chainlink/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/chainlink/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/chainlink/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/chainlink/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/chainlink/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/chainlink/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/chainlink/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/pyth/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/pyth/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/pyth/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/pyth/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/pyth/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/pyth/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/pyth/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/pyth/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/pyth/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/pyth/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/pyth/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/pyth/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/pyth/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/pyth/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/pyth/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/graph/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/graph/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/graph/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/graph/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/graph/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/graph/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/graph/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/graph/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/graph/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/graph/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/graph/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/graph/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/graph/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/graph/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/graph/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/bittensor/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/bittensor/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/bittensor/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/bittensor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/bittensor/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/bittensor/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/bittensor/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/bittensor/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/bittensor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/bittensor/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/bittensor/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/bittensor/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/bittensor/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/bittensor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/bittensor/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/pearl/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/pearl/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/pearl/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/pearl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/pearl/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/pearl/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/pearl/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/pearl/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/pearl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/pearl/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/pearl/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/pearl/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/pearl/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/pearl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/pearl/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/render/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/render/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/render/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/render/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/render/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/render/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/render/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/render/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/render/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/render/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/render/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/render/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/render/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/render/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/render/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/akash/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/akash/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/akash/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/akash/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/akash/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/akash/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/akash/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/akash/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/akash/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/akash/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/akash/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/akash/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/akash/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/akash/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/akash/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/beam/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/beam/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/beam/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/beam/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/beam/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/beam/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/beam/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/beam/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/beam/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/beam/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/beam/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/beam/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/beam/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/beam/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/beam/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/helium/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/helium/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/helium/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/helium/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/helium/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/helium/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/helium/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/helium/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/helium/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/helium/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/helium/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/helium/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/helium/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/helium/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/helium/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/bio/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/bio/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/bio/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/bio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/bio/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/bio/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/bio/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/bio/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/bio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/bio/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/bio/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/bio/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/bio/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/bio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/bio/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/metaplex/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/metaplex/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/metaplex/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/metaplex/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/metaplex/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/metaplex/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/metaplex/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/metaplex/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/metaplex/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/metaplex/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/metaplex/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/metaplex/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/metaplex/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/metaplex/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/metaplex/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/base/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/base/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/base/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/base/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/base/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/base/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/base/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/base/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/base/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/base/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/base/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/base/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/base/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/base/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/base/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/cowswap/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/cowswap/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/cowswap/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/cowswap/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/cowswap/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/cowswap/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/cowswap/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/cowswap/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/cowswap/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/cowswap/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/cowswap/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/cowswap/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/cowswap/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/cowswap/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/cowswap/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/yo/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/yo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/yo/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/yo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/yo/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/yo/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/yo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/yo/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/yo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/yo/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/yo/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/yo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/yo/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/yo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/yo/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/projects/safe/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/safe/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/safe/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/safe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/safe/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/safe/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/safe/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/safe/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/safe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/safe/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/safe/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/safe/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/safe/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/safe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/safe/"/>
+  </url>
+  <url>
     <loc>https://baria.bparlan.com/rebalancer/</loc>
     <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/rebalancer/"/>

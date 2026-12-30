@@ -1,0 +1,19 @@
+﻿# Pyth (PYTH): What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/pyth/
+
+> Pyth in plain words: A price data provider for markets. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- Works like: A price data provider for markets
+- What holding it gives you: Votes on the project. It can be staked to stand behind the data.
+- How value reaches the token: Each month, a third of the shared treasury is used to buy PYTH.
+- Main risk: Income is small beside its market value, and Chainlink is a strong competitor.
+- Market value: $307M
+- Project income: $3.9M
+- Used to buy, burn or pay tokens: $2.69M · 0.9%
+- New tokens in the last year: 37%
+- Website: https://www.pyth.network
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

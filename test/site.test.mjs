@@ -63,14 +63,29 @@ test("every listed project is explained in every language, with a card to jump t
     const page = read(`dist/${lang.path}projects/index.html`);
     assert.doesNotMatch(read(`dist/${lang.path}projects/index.md.txt`), /undefined|\[object|NaN/);
     for (const key of keys) {
-      assert.ok(home.includes(`href="./projects/#${key}"`), key);
-      assert.ok(page.includes(`id="${key}"`), key);
+      assert.ok(home.includes(`href="./projects/${key}/"`), key);
+      assert.ok(page.includes(`href="./${key}/"`), key);
+      const own = read(`dist/${lang.path}projects/${key}/index.html`);
+      const p = glossary.projects[key];
+      assert.doesNotMatch(own, /undefined|NaN|\[object|\{\w+\}/, key);
+      assert.ok(own.includes(`<link rel="canonical" href="${site.url}/${lang.path}projects/${key}/">`), key);
+      assert.equal(own.match(/<h1/g).length, 1, key);
+      assert.ok(own.match(/<title>(.*?)<\/title>/)[1].includes(p.name), key);
+      const graph = JSON.parse(own.match(/<script type="application\/ld\+json">(.*?)<\/script>/)[1])["@graph"];
+      assert.equal(graph.find((x) => x["@type"] === "DefinedTerm").name, p.name);
+      assert.equal(graph.find((x) => x["@type"] === "BreadcrumbList").itemListElement.length, 3);
+      for (const [, ref] of own.matchAll(/(?:href|src)="(\.\.?\/[^"?]*)/g)) {
+        const target = new URL(ref, at(`dist/${lang.path}projects/${key}/index.html`));
+        assert.ok(existsSync(ref.endsWith("/") ? new URL("index.html", target) : target), `${key}: ${ref} is missing`);
+      }
+      assert.doesNotMatch(read(`dist/${lang.path}projects/${key}/index.md.txt`), /undefined|\[object|NaN|\{\w+\}/);
+      assert.ok(read("dist/sitemap.xml").includes(`<loc>${site.url}/${lang.path}projects/${key}/</loc>`), key);
     }
   }
 });
 
-test("both pages with a logo wall start its buttons", () => {
-  for (const file of ["app.js", "projects.js"]) assert.match(read(`src/${file}`), /^startWall\(\);$/m);
+test("the home page starts the buttons of its logo wall", () => {
+  assert.match(read("src/app.js"), /^startWall\(\);$/m);
 });
 
 test("a view follows its rule: size and age, or money that keeps reaching holders", () => {

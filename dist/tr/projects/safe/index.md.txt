@@ -1,0 +1,19 @@
+﻿# Safe (SAFE) nedir? Ne sağlar, riskleri neler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/safe/
+
+> Sade dille Safe: Ortak cüzdan. BariaSAFE bunun üzerinde çalışır. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.
+
+- Benzediği yapı: Ortak cüzdan. BariaSAFE bunun üzerinde çalışır
+- Sahibine ne sağlar: Proje için oy hakkı. İşlem denetimlerini desteklemek için stake edilebilir.
+- Değer tokena nasıl ulaşır: Stake edenler ödül kazanır; şimdilik bunu projenin kendi hazinesi öder.
+- Ana risk: Cüzdan ücretsizdir ve proje 2026 başında henüz kâr etmiyordu.
+- Piyasa değeri: $45 Mn
+- Proje geliri: $1,51 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: yok
+- Son bir yılda yeni token: %19
+- Web sitesi: https://safe.global
+
+Veri tarihi: 30 Ara 2026. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
+
+Bilgi verir, yatırım tavsiyesi değildir.

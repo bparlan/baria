@@ -1,0 +1,21 @@
+﻿# Bio Protocol (BIO): What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/bio/
+
+> Bio Protocol in plain words: Shared funding for science. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- BariaDAO: we hold
+- Held as vBIO, the staked form of BIO.
+- Works like: Shared funding for science
+- What holding it gives you: Votes, and a way to support research groups and join their early funding.
+- How value reaches the token: Its value rests on research that succeeds and earns money.
+- Main risk: Medical research is slow and often fails. This is one of the riskiest projects here.
+- Market value: $29.7M
+- Project income: no data
+- Used to buy, burn or pay tokens: no data
+- New tokens in the last year: 21%
+- Website: https://www.bio.xyz
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

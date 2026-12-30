@@ -1,0 +1,20 @@
+﻿# Aerodrome (AERO) nedir? Ne sağlar, riskleri neler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/aerodrome/
+
+> Sade dille Aerodrome: Base’deki ana borsa. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.
+
+- BariaDAO: tutuyoruz
+- Benzediği yapı: Base’deki ana borsa
+- Sahibine ne sağlar: Kilitlenen tokenlar, hangi havuzların ödül alacağını oylar.
+- Değer tokena nasıl ulaşır: İşlem ücretleri, tokenlarını kilitleyip oy verenlere gider.
+- Ana risk: Ödül olarak çok sayıda yeni token üretilir. Ekim 2026’da Velodrome ile birleşti ve yeni bir tokena geçmeye başladı; bu yüzden rakamlarını karşılaştırmak zor.
+- Piyasa değeri: yeni tokena geçiyor
+- Proje geliri: $82 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $81,6 Mn
+- Son bir yılda yeni token: veri yok
+- Web sitesi: https://aerodrome.finance
+
+Veri tarihi: 30 Ara 2026. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
+
+Bilgi verir, yatırım tavsiyesi değildir.

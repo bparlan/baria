@@ -1,0 +1,20 @@
+﻿# Helium (HNT): What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/helium/
+
+> Helium in plain words: Wireless networks built by their users. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- BariaDAO: we watch
+- Works like: Wireless networks built by their users
+- What holding it gives you: Votes, and it can be locked to support the network.
+- How value reaches the token: Phone companies pay for data, and HNT is destroyed for it.
+- Main risk: In January 2026 the project stopped using its income to buy HNT. New tokens are still made.
+- Market value: $35.1M
+- Project income: no data
+- Used to buy, burn or pay tokens: no data
+- New tokens in the last year: 13%
+- Website: https://www.helium.com
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

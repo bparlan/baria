@@ -1,0 +1,19 @@
+﻿# Pyth (PYTH) nedir? Ne sağlar, riskleri neler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/pyth/
+
+> Sade dille Pyth: Piyasalar için fiyat verisi sağlayıcısı. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.
+
+- Benzediği yapı: Piyasalar için fiyat verisi sağlayıcısı
+- Sahibine ne sağlar: Proje için oy hakkı. Verinin arkasında durmak için stake edilebilir.
+- Değer tokena nasıl ulaşır: Her ay ortak hazinenin üçte biriyle PYTH satın alınır.
+- Ana risk: Geliri piyasa değerinin yanında küçük ve Chainlink güçlü bir rakip.
+- Piyasa değeri: $307 Mn
+- Proje geliri: $3,9 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $2,69 Mn · %0,9
+- Son bir yılda yeni token: %37
+- Web sitesi: https://www.pyth.network
+
+Veri tarihi: 30 Ara 2026. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
+
+Bilgi verir, yatırım tavsiyesi değildir.

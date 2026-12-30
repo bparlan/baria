@@ -1,0 +1,19 @@
+﻿# The Graph (GRT): What It Is, What It Gives You, Risks | BariaDAO
+
+Source: https://baria.bparlan.com/projects/graph/
+
+> The Graph in plain words: A search index for blockchain data. What holding it gives you, how value reaches the token, the main risk, and figures updated every week.
+
+- Works like: A search index for blockchain data
+- What holding it gives you: It can be lent to data providers for a share of fees and rewards.
+- How value reaches the token: Apps pay for data, and 1% of these fees is destroyed.
+- Main risk: New tokens are made each year as rewards. Use may not grow enough to balance them.
+- Market value: $148M
+- Project income: no data
+- Used to buy, burn or pay tokens: no data
+- New tokens in the last year: 4.3%
+- Website: https://thegraph.com
+
+Data from Dec 30, 2026. Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.
+
+Information, not investment advice.

@@ -1,0 +1,19 @@
+﻿# CoW Swap (COW) nedir? Ne sağlar, riskleri neler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/cowswap/
+
+> Sade dille CoW Swap: En iyi işlemi arayan borsa. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.
+
+- Benzediği yapı: En iyi işlemi arayan borsa
+- Sahibine ne sağlar: Projenin kuralları ve hazinesi için oy hakkı. Doğrudan ödeme yoktur.
+- Değer tokena nasıl ulaşır: Proje geliriyle COW satın alabilir, ama yapıp yapmayacağına ve zamanına kendisi karar verir.
+- Ana risk: Alımlar garanti değildir ve başka hizmetler bu fikri kopyalayabilir.
+- Piyasa değeri: $70,3 Mn
+- Proje geliri: veri yok
+- Token alımı, yakımı veya ödemesi için kullanılan: veri yok
+- Son bir yılda yeni token: %4,5
+- Web sitesi: https://cow.fi
+
+Veri tarihi: 30 Ara 2026. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
+
+Bilgi verir, yatırım tavsiyesi değildir.

@@ -1,0 +1,19 @@
+﻿# Metaplex (MPLX) nedir? Ne sağlar, riskleri neler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/metaplex/
+
+> Sade dille Metaplex: Solana’da token oluşturma araçları. Tutmak sana ne sağlar, değer tokena nasıl ulaşır, ana riski ve her hafta yenilenen rakamlar.
+
+- Benzediği yapı: Solana’da token oluşturma araçları
+- Sahibine ne sağlar: Proje için oy hakkı. Doğrudan ödeme yoktur.
+- Değer tokena nasıl ulaşır: Gelirin yarısıyla ortak hazine için MPLX satın alınır.
+- Ana risk: Küçük bir proje ve geliri 2026’da sert düştü.
+- Piyasa değeri: $17,7 Mn
+- Proje geliri: $2,8 Mn
+- Token alımı, yakımı veya ödemesi için kullanılan: $1,4 Mn · %7,9
+- Son bir yılda yeni token: -%16
+- Web sitesi: https://www.metaplex.com
+
+Veri tarihi: 30 Ara 2026. Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.
+
+Bilgi verir, yatırım tavsiyesi değildir.
