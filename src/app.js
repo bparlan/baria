@@ -1,8 +1,10 @@
 // Browser logic: reads the public state of BariaSAFE. The support signature lives in support.js.
 import { drawChart } from "./chart.js";
+import { brandImage } from "./brand.js";
+import { startStudies } from "./visuals.js";
 import { startSupport } from "./support.js";
 
-const { lang, safe, support, history, t } = JSON.parse(document.getElementById("page-data").textContent);
+const { lang, root, brands, safe, support, history, t } = JSON.parse(document.getElementById("page-data").textContent);
 const $ = (id) => document.getElementById(id);
 const usd = (n) => new Intl.NumberFormat(lang, { style: "currency", currency: "USD", currencyDisplay: "narrowSymbol" }).format(n);
 const amount = (n) => new Intl.NumberFormat(lang, { maximumSignificantDigits: 5 }).format(n);
@@ -69,7 +71,7 @@ async function showHoldings(chains) {
       const tr = document.createElement("tr");
       const { explorer, name } = safe.chains[h.chain];
       const asset = el("td", "");
-      asset.append(link(h.symbol, h.address === "native" ? `${explorer}/address/${safe.address}` : `${explorer}/token/${h.address}?a=${safe.address}`));
+      asset.append(brandImage(root, brands, h.brand), link(h.symbol, h.address === "native" ? `${explorer}/address/${safe.address}` : `${explorer}/token/${h.address}?a=${safe.address}`));
       if (name) asset.append(" ", el("small", name));
       const value = !h.price ? t.noPrice : complete ? (h.estimate ? "≈ " : "") + usd(h.value) : "–";
       tr.append(asset, el("td", amount(h.quantity), { class: "mono" }), el("td", value, { class: "mono" }));
@@ -81,6 +83,16 @@ async function showHoldings(chains) {
     $("safe-total").classList.add("unavailable");
     return;
   }
+  // The treasury as one line, each token in its own colour.
+  const priced = shown.filter((h) => h.value);
+  $("safe-stripe").replaceChildren(
+    ...priced.map((h) => {
+      const part = document.createElement("i");
+      part.style.flexGrow = h.value;
+      part.style.background = brands[h.brand].color;
+      return part;
+    }),
+  );
   const total = list.reduce((sum, h) => sum + (h.value ?? 0), 0);
   $("safe-total").textContent = usd(total);
   const today = new Date().toISOString().slice(0, 10);
@@ -107,6 +119,7 @@ async function loadState() {
   const words = ownersHex.slice(2).match(/.{64}/g).slice(2);
   const owners = words.map((w) => "0x" + w.slice(24));
   $("safe-threshold").textContent = t.of.replace("{n}", Number(threshold)).replace("{total}", owners.length);
+  setStudies({ need: Number(threshold), total: owners.length });
   $("safe-nonce").textContent = Number(nonce);
 
   // Signers without a public profile are named by their last four characters.
@@ -152,6 +165,7 @@ async function loadRecent() {
 }
 
 chart(history);
+const setStudies = startStudies({ need: 2, total: safe.signers.length });
 loadState().catch((error) => {
   console.error("Safe state:", error);
   $("safe-status").textContent = $("safe-total").classList.contains("unavailable") ? t.failed : `${t.failed} ${t.snapshot}`;

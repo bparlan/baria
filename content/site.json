@@ -23,19 +23,19 @@
     "explorer": "https://basescan.org",
     "app": "https://app.safe.global/transactions/history?safe=base:0x37Dd1341c168Cf89d640331fDb527E67478A678d",
     "tokens": [
-      { "symbol": "ETH", "chain": "base", "address": "native", "decimals": 18, "price": "coingecko:ethereum" },
-      { "symbol": "USDC", "chain": "base", "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913", "decimals": 6, "price": "base:0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913" },
-      { "symbol": "AAVE", "chain": "base", "address": "0x63706e401c06ac8513145b7687A14804d17f814b", "decimals": 18, "price": "base:0x63706e401c06ac8513145b7687A14804d17f814b" },
-      { "symbol": "LINK", "chain": "base", "address": "0x88Fb150BDc53A65fe94Dea0c9BA0a6dAf8C6e196", "decimals": 18, "price": "base:0x88Fb150BDc53A65fe94Dea0c9BA0a6dAf8C6e196" },
-      { "symbol": "MORPHO", "chain": "base", "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842", "decimals": 18, "price": "base:0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842" },
-      { "symbol": "CRV", "chain": "base", "address": "0x8Ee73c484A26e0A5df2Ee2a4960B789967dd0415", "decimals": 18, "price": "base:0x8Ee73c484A26e0A5df2Ee2a4960B789967dd0415" },
-      { "symbol": "AERO", "chain": "base", "address": "0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee", "decimals": 18, "price": "base:0x940181a94A35A4569E4529A3CDfB74e38FD98631" },
-      { "symbol": "YO", "chain": "base", "address": "0x1925450f5e5fB974b0AaE1F3408cF5286FBD1A72", "decimals": 18 },
-      { "symbol": "yoBTC", "chain": "base", "address": "0xbCbc8cb4D1e8ED048a6276a5E94A3e952660BcbC", "decimals": 8, "price": "base:0xbCbc8cb4D1e8ED048a6276a5E94A3e952660BcbC" },
-      { "symbol": "sAERO Maxi", "chain": "base", "address": "0x1aF2695aA808dCf725B6B1Cffb482c8C32107CCE", "decimals": 18, "price": "base:0x940181a94A35A4569E4529A3CDfB74e38FD98631", "estimate": true },
-      { "symbol": "yoETH (Euler)", "chain": "base", "address": "0xf4480166d66CFb9c5E12C843A8F844F512989289", "decimals": 18, "price": "base:0x3A43AEC53490CB9Fa922847385D82fe25d0E9De7", "estimate": true },
-      { "symbol": "UNI", "chain": "eth", "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984", "decimals": 18, "price": "ethereum:0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984" },
-      { "symbol": "ETH", "chain": "eth", "address": "native", "decimals": 18, "price": "coingecko:ethereum" }
+      { "symbol": "ETH", "brand": "ETH", "chain": "base", "address": "native", "decimals": 18, "price": "coingecko:ethereum" },
+      { "symbol": "USDC", "brand": "USD", "chain": "base", "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913", "decimals": 6, "price": "base:0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913" },
+      { "symbol": "AAVE", "brand": "AAVE", "chain": "base", "address": "0x63706e401c06ac8513145b7687A14804d17f814b", "decimals": 18, "price": "base:0x63706e401c06ac8513145b7687A14804d17f814b" },
+      { "symbol": "LINK", "brand": "LINK", "chain": "base", "address": "0x88Fb150BDc53A65fe94Dea0c9BA0a6dAf8C6e196", "decimals": 18, "price": "base:0x88Fb150BDc53A65fe94Dea0c9BA0a6dAf8C6e196" },
+      { "symbol": "MORPHO", "brand": "MORPHO", "chain": "base", "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842", "decimals": 18, "price": "base:0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842" },
+      { "symbol": "CRV", "brand": "CRV", "chain": "base", "address": "0x8Ee73c484A26e0A5df2Ee2a4960B789967dd0415", "decimals": 18, "price": "base:0x8Ee73c484A26e0A5df2Ee2a4960B789967dd0415" },
+      { "symbol": "AERO", "brand": "AERO", "chain": "base", "address": "0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee", "decimals": 18, "price": "base:0x940181a94A35A4569E4529A3CDfB74e38FD98631" },
+      { "symbol": "YO", "brand": "YO", "chain": "base", "address": "0x1925450f5e5fB974b0AaE1F3408cF5286FBD1A72", "decimals": 18 },
+      { "symbol": "yoBTC", "brand": "BTC", "chain": "base", "address": "0xbCbc8cb4D1e8ED048a6276a5E94A3e952660BcbC", "decimals": 8, "price": "base:0xbCbc8cb4D1e8ED048a6276a5E94A3e952660BcbC" },
+      { "symbol": "sAERO Maxi", "brand": "AERO", "chain": "base", "address": "0x1aF2695aA808dCf725B6B1Cffb482c8C32107CCE", "decimals": 18, "price": "base:0x940181a94A35A4569E4529A3CDfB74e38FD98631", "estimate": true },
+      { "symbol": "yoETH (Euler)", "brand": "ETH", "chain": "base", "address": "0xf4480166d66CFb9c5E12C843A8F844F512989289", "decimals": 18, "price": "base:0x3A43AEC53490CB9Fa922847385D82fe25d0E9De7", "estimate": true },
+      { "symbol": "UNI", "brand": "UNI", "chain": "eth", "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984", "decimals": 18, "price": "ethereum:0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984" },
+      { "symbol": "ETH", "brand": "ETH", "chain": "eth", "address": "native", "decimals": 18, "price": "coingecko:ethereum" }
     ],
     "signers": [
       { "name": "Parlan", "x": "bparlan", "address": "0xaD5d1F9e5B07ea8ABD262Ed16aAF21cfa9C8EB18" },
@@ -56,15 +56,15 @@
     "view": "https://base.easscan.org/address/0x37Dd1341c168Cf89d640331fDb527E67478A678d"
   },
   "protocols": [
-    { "name": "Safe", "url": "https://safe.global", "logo": "safe" },
-    { "name": "Base", "url": "https://base.org", "logo": "base" },
-    { "name": "Arbitrum", "url": "https://arbitrum.io", "logo": "arbitrum" },
-    { "name": "Aerodrome", "url": "https://aerodrome.finance", "logo": "aerodrome" },
-    { "name": "CoW Swap", "url": "https://cow.fi", "logo": "cowswap" },
-    { "name": "Uniswap", "url": "https://uniswap.org", "logo": "uniswap" },
-    { "name": "YO", "url": "https://yo.xyz", "logo": "yo" },
-    { "name": "Aave", "url": "https://aave.com", "logo": "aave" },
-    { "name": "Morpho", "url": "https://morpho.org", "logo": "morpho" }
+    { "name": "Safe", "url": "https://safe.global", "logo": "safe.svg" },
+    { "name": "Base", "url": "https://base.org", "logo": "base.svg" },
+    { "name": "Arbitrum", "url": "https://arbitrum.io", "logo": "arbitrum.svg" },
+    { "name": "Aerodrome", "url": "https://aerodrome.finance", "logo": "AERO.svg" },
+    { "name": "CoW Swap", "url": "https://cow.fi", "logo": "cowswap.svg" },
+    { "name": "Uniswap", "url": "https://uniswap.org", "logo": "UNI.svg" },
+    { "name": "YO", "url": "https://yo.xyz", "logo": "YO.png" },
+    { "name": "Aave", "url": "https://aave.com", "logo": "AAVE.svg" },
+    { "name": "Morpho", "url": "https://morpho.org", "logo": "MORPHO.png" }
   ],
   "links": [
     { "name": "X", "url": "https://x.com/bparlan", "icon": "x" },

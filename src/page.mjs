@@ -13,6 +13,11 @@ function signer(s, explorer, icons) {
   return `<li>${name} <a class="mono" href="${explorer}/address/${s.address}" ${ext}>${tail}</a></li>`;
 }
 
+// A logo is decoration beside a name that is always written out.
+export const logo = (root, file, size, dark) => `<img src="${root}logos/${file}" width="${size}" height="${size}" alt="" loading="lazy"${dark ? ' class="dark"' : ""}>`;
+export const brandLogo = (root, brands, key, size = 22) => logo(root, brands[key].file, size, brands[key].dark);
+export const study = (name) => `<canvas class="study" data-study="${name}" aria-hidden="true"></canvas>`;
+
 export const money = (lang, n) => new Intl.NumberFormat(lang.code, { style: "currency", currency: "USD", currencyDisplay: "narrowSymbol" }).format(n);
 export const longDate = (lang, iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString(lang.code, { timeZone: "UTC", day: "numeric", month: "short", year: "numeric" });
 
@@ -109,17 +114,21 @@ ${body}
 `;
 }
 
-export function renderPage({ lang, t, site, history, logos, icons, version }) {
+// One study for each roadmap item, in the same order in every language.
+const ROADMAP = ["needles", "ridges", "seeds", "pendulum", "voices", "realm"];
+
+export function renderPage({ lang, t, site, history, brands, icons, version }) {
   const [snapshotDate, snapshotValue] = history.at(-1);
   const snapshot = t.safe.snapshot.replace("{date}", longDate(lang, snapshotDate));
   const { safe, support } = site;
   // Only what the browser script needs.
-  const data = { lang: lang.code, safe, support, history, t: { ...t.safe, snapshot, support: t.support } };
+  const root = lang.path ? "../" : "./";
+  const data = { lang: lang.code, root, brands, safe, support, history, t: { ...t.safe, snapshot, support: t.support } };
   const body = `    <header class="box wide hero">
       <h1>BARIA<span>DAO</span></h1>
       <p class="slogan">${esc(t.slogan)}</p>
       <p class="motto">${t.motto.map((m) => `<span>${esc(m)}</span>`).join(" ")}</p>
-      <nav class="tools" aria-label="${esc(t.tools.calculator)}, ${esc(t.tools.rebalancer)}"><a class="button" href="./calculator/">${esc(t.tools.calculator)}</a> <a class="button" href="./rebalancer/">${esc(t.tools.rebalancer)}</a></nav>
+      <nav class="tools" aria-label="${esc(t.tools.calculator)}, ${esc(t.tools.rebalancer)}"><a class="tool" href="./calculator/">${study("rails")}<span>${esc(t.tools.calculator)}</span></a> <a class="tool" href="./rebalancer/">${study("balance")}<span>${esc(t.tools.rebalancer)}</span></a></nav>
     </header>
 
     <section class="box option" id="support">
@@ -147,6 +156,7 @@ export function renderPage({ lang, t, site, history, logos, icons, version }) {
 
     <section class="box wide" id="safe">
       <h2>${esc(t.safe.title)}</h2>
+      ${study("knot")}
       <p>${esc(t.safe.body)}</p>
       <p class="label">${esc(t.safe.address)}</p>
       <p><a class="mono address" href="${safe.explorer}/address/${safe.address}" ${ext}>${safe.address}</a></p>
@@ -164,6 +174,7 @@ export function renderPage({ lang, t, site, history, logos, icons, version }) {
         <div><dt>${esc(t.safe.executed)}</dt><dd id="safe-nonce">–</dd></div>
       </dl>
       <h3>${esc(t.safe.holdings)}</h3>
+      <div class="stripe" id="safe-stripe" aria-hidden="true"></div>
       <table class="holdings">
         <thead><tr><th scope="col">${esc(t.safe.asset)}</th><th scope="col">${esc(t.safe.amount)}</th><th scope="col">${esc(t.safe.value)}</th></tr></thead>
         <tbody id="safe-holdings"><tr><td>–</td><td>–</td><td>–</td></tr></tbody>
@@ -191,7 +202,7 @@ export function renderPage({ lang, t, site, history, logos, icons, version }) {
       <p>${esc(t.protocols.body)}</p>
       <ul class="logos">
 ${site.protocols
-  .map((p) => `        <li><a href="${p.url}" ${ext}>${logos[p.logo] ?? `<span class="textmark" aria-hidden="true">${esc(p.name[0])}</span>`}<span>${esc(p.name)}</span></a></li>`)
+  .map((p) => `        <li><a href="${p.url}" ${ext}>${logo(root, p.logo, 44)}<span>${esc(p.name)}</span></a></li>`)
   .join("\n")}
       </ul>
     </section>
@@ -204,12 +215,12 @@ ${site.protocols
 
     <section class="wide roadmap">
       <div class="heading"><h2>${esc(t.roadmap.title)}</h2><p>${esc(t.roadmap.body)}</p></div>
-${t.roadmap.items.map((i) => `      <div class="box"><h3>${esc(i.title)}</h3><p>${esc(i.body)}</p></div>`).join("\n")}
+${t.roadmap.items.map((i, n) => `      <div class="box">${study(ROADMAP[n])}<h3>${esc(i.title)}</h3><p>${esc(i.body)}</p></div>`).join("\n")}
     </section>
 
     <section class="box wide questions">
       <h2>${esc(t.questions.title)}</h2>
-${t.questions.items.map(({ q, a }) => `      <h3>${esc(q)}</h3>\n      <p>${esc(a)}</p>`).join("\n")}
+${t.questions.items.map(({ q, a }) => `      <details><summary><h3>${esc(q)}</h3></summary><p>${esc(a)}</p></details>`).join("\n")}
     </section>
 
     <section class="box wide">

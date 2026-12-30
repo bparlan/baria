@@ -53,6 +53,8 @@ After publishing, run `npm run indexnow` to tell Bing, Yandex and others. Google
 - `src/calculator-page.mjs`, `src/calculator.js`, `src/model.js`: the calculator's page, controls and maths
 - `src/support.js`, `src/eas.js`: free wallet signatures, stored publicly with the [Ethereum Attestation Service](https://attest.org) on Base
 - `scripts/history.mjs`: rebuilds the chart data
+- `src/visuals.js`: the looping line and point drawings. Each is a function of time and size, and `data-study` on a canvas chooses one
+- `content/brands.json`: logo file and colour of each token
 - `src/styles.css`, `src/logos/`, `src/icons/`: design, logos and icons
 
 ## Connect

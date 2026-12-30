@@ -41,6 +41,14 @@ export function drawChart({ box, rows, points, lang, usd, label, names }) {
     const y = (v) => height - pad.bottom - (v / top) * (height - pad.top - pad.bottom);
 
     const root = svg("svg", { viewBox: `0 0 ${width} ${height}`, height, role: "img", tabindex: 0, "aria-label": `${label}: ${long(points[0][0])} ${usd(points[0][1])}, ${long(points.at(-1)[0])} ${usd(points.at(-1)[1])}` });
+    // The line is a thin opening onto the page's moving colours.
+    const colours = ["#ff2400", "#d01010", "#e8a11d", "#bec101", "#0aba27", "#02a985", "#4a4dff", "#ae00f3", "#df00be", "#ff2400"];
+    const gradient = svg("linearGradient", { id: `${box.id}-light`, gradientUnits: "userSpaceOnUse", x1: 0, x2: width * 2.4, y1: 0, y2: 0, spreadMethod: "repeat" });
+    colours.forEach((colour, i) => gradient.append(svg("stop", { offset: i / (colours.length - 1), "stop-color": colour })));
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      gradient.append(svg("animateTransform", { attributeName: "gradientTransform", type: "translate", from: "0 0", to: `${-width * 2.4} 0`, dur: "36s", repeatCount: "indefinite" }));
+    }
+    root.append(gradient);
     for (let v = 0; v <= top; v += step) {
       root.append(svg("line", { class: "grid", x1: pad.left, x2: width - pad.right, y1: y(v), y2: y(v) }));
       root.append(svg("text", { x: pad.left - 8, y: y(v) + 4, "text-anchor": "end" }, dollars(v)));
@@ -52,7 +60,7 @@ export function drawChart({ box, rows, points, lang, usd, label, names }) {
       root.append(svg("text", { x: x(t), y: height - 6, "text-anchor": anchor }, day(new Date(t).toISOString().slice(0, 10), { month: "short", year: "2-digit" })));
     }
     if (names) root.append(svg("polyline", { class: "line second", points: points.map(([, , v], i) => `${x(times[i]).toFixed(1)},${y(v).toFixed(1)}`).join(" ") }));
-    root.append(svg("polyline", { class: "line", points: points.map(([, v], i) => `${x(times[i]).toFixed(1)},${y(v).toFixed(1)}`).join(" ") }));
+    root.append(svg("polyline", { class: "line", style: `stroke: url(#${box.id}-light)`, points: points.map(([, v], i) => `${x(times[i]).toFixed(1)},${y(v).toFixed(1)}`).join(" ") }));
     root.append(svg("circle", { class: "dot", cx: x(last), cy: y(points.at(-1)[1]), r: 4 }));
 
     const hair = svg("line", { class: "hair", y1: pad.top, y2: height - pad.bottom });

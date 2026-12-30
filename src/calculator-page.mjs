@@ -1,8 +1,8 @@
 // View layer for /calculator/. The numbers in the results come from calculator.js in the browser.
 import { SLICES } from "./model.js";
-import { esc, ext, longDate, renderShell } from "./page.mjs";
+import { brandLogo, esc, ext, longDate, renderShell, study } from "./page.mjs";
 
-export function renderCalculator({ lang, t, site, calculator, facts, icons, version }) {
+export function renderCalculator({ lang, t, site, calculator, facts, brands, icons, version }) {
   const c = t.calculator;
   const l = c.labels;
   const { defaults, projects, cases } = calculator;
@@ -18,7 +18,7 @@ export function renderCalculator({ lang, t, site, calculator, facts, icons, vers
     const f = facts.facts[p.id];
     const info = c.info[p.id];
     return `      <div class="box project">
-        <h3>${esc(p.name)} <span class="mono">${p.symbol}</span></h3>
+        <h3>${brandLogo(root, brands, p.symbol, 28)}${esc(p.name)} <span class="mono">${p.symbol}</span></h3>
         <p><b>${esc(l.role)}:</b> ${esc(info.role)}</p>
         <p><b>${esc(l.owns)}:</b> ${esc(info.owns)}</p>
         <p><b>${esc(l.route)}:</b> ${esc(info.route)}</p>
@@ -38,10 +38,12 @@ export function renderCalculator({ lang, t, site, calculator, facts, icons, vers
 
   // The size comparison, with the numbers filled in.
   const sliceBody = c.sliceBody.replace("{size}", big(calculator.compare.marketCap)).replace("{slice}", price(calculator.compare.marketCap / SLICES));
+  const root = lang.path ? "../../" : "../";
   const back = `<a class="button back" href="../">${icons.arrow}${esc(c.back)}</a>`;
 
   const body = `    <header class="box wide calc-title">
       <p>${back}</p>
+      ${study("rails")}
       <h1 lang="en">${esc(c.h1)}</h1>
       <p class="slogan">${esc(c.subtitle)}</p>
       <p>${esc(c.intro)}</p>
@@ -55,7 +57,7 @@ export function renderCalculator({ lang, t, site, calculator, facts, icons, vers
         <div>${field("years", c.years, 1, 20)}</div>
       </div>
       <fieldset><legend>${esc(c.projects)}</legend>
-${projects.map((p) => `        <label class="check"><input type="checkbox" name="project" value="${p.id}" checked> ${esc(p.name)}</label>`).join("\n")}
+${projects.map((p) => `        <label class="check"><input type="checkbox" name="project" value="${p.id}" checked> ${brandLogo(root, brands, p.symbol)} ${esc(p.name)}</label>`).join("\n")}
       </fieldset>
     </form>
 
@@ -135,6 +137,8 @@ ${projects.map(card).join("\n")}
   const data = {
     lang: lang.code,
     today: facts.date,
+    root,
+    brands,
     targetDate: calculator.targetDate,
     cases,
     inflation: defaults.inflation,

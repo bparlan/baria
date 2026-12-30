@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Playfair+Display:ital@0;1&display=swap">
-  <link rel="stylesheet" href="../styles.css?v=8ee4b2ed">
+  <link rel="stylesheet" href="../styles.css?v=a53403bc">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -47,6 +47,7 @@
   <main id="main" class="container">
     <header class="box wide calc-title">
       <p><a class="button back" href="../"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21 12H4M11 5l-7 7 7 7"/></svg>Back to BariaDAO</a></p>
+      <canvas class="study" data-study="rails" aria-hidden="true"></canvas>
       <h1 lang="en">Own the Rails</h1>
       <p class="slogan">A calculator for crypto infrastructure</p>
       <p>The rails are the systems finance runs on. If more of finance moves to blockchains, the projects that carry it could grow with it. Test that idea here: choose projects, an amount and a future.</p>
@@ -60,12 +61,12 @@
         <div><label for="years">Years</label><input id="years" name="years" type="number" inputmode="decimal" min="1" max="20" step="1" value="20"></div>
       </div>
       <fieldset><legend>Projects, in equal parts</legend>
-        <label class="check"><input type="checkbox" name="project" value="bitcoin" checked> Bitcoin</label>
-        <label class="check"><input type="checkbox" name="project" value="ethereum" checked> Ethereum</label>
-        <label class="check"><input type="checkbox" name="project" value="chainlink" checked> Chainlink</label>
-        <label class="check"><input type="checkbox" name="project" value="uniswap" checked> Uniswap</label>
-        <label class="check"><input type="checkbox" name="project" value="aave" checked> Aave</label>
-        <label class="check"><input type="checkbox" name="project" value="morpho" checked> Morpho</label>
+        <label class="check"><input type="checkbox" name="project" value="bitcoin" checked> <img src="../logos/BTC.svg" width="22" height="22" alt="" loading="lazy"> Bitcoin</label>
+        <label class="check"><input type="checkbox" name="project" value="ethereum" checked> <img src="../logos/ETH.svg" width="22" height="22" alt="" loading="lazy"> Ethereum</label>
+        <label class="check"><input type="checkbox" name="project" value="chainlink" checked> <img src="../logos/LINK.svg" width="22" height="22" alt="" loading="lazy"> Chainlink</label>
+        <label class="check"><input type="checkbox" name="project" value="uniswap" checked> <img src="../logos/UNI.svg" width="22" height="22" alt="" loading="lazy"> Uniswap</label>
+        <label class="check"><input type="checkbox" name="project" value="aave" checked> <img src="../logos/AAVE.svg" width="22" height="22" alt="" loading="lazy"> Aave</label>
+        <label class="check"><input type="checkbox" name="project" value="morpho" checked> <img src="../logos/MORPHO.png" width="22" height="22" alt="" loading="lazy"> Morpho</label>
       </fieldset>
     </form>
 
@@ -128,7 +129,7 @@
     <section class="wide roadmap">
       <div class="heading"><h2>The projects</h2><p>What each one does, what it earns and how that reaches the token. Income is for the last 12 months.</p></div>
       <div class="box project">
-        <h3>Bitcoin <span class="mono">BTC</span></h3>
+        <h3><img src="../logos/BTC.svg" width="28" height="28" alt="" loading="lazy">Bitcoin <span class="mono">BTC</span></h3>
         <p><b>Works like:</b> Digital gold</p>
         <p><b>What holding it gives you:</b> The coin itself. No income and no vote.</p>
         <p><b>How value reaches the token:</b> It has no income. Its value rests on limited supply and on people wanting to hold it.</p>
@@ -145,7 +146,7 @@
         <p class="actions"><a class="button" href="https://bitcoin.org" target="_blank" rel="noopener noreferrer">Website</a></p>
       </div>
       <div class="box project">
-        <h3>Ethereum <span class="mono">ETH</span></h3>
+        <h3><img src="../logos/ETH.svg" width="28" height="28" alt="" loading="lazy">Ethereum <span class="mono">ETH</span></h3>
         <p><b>Works like:</b> A settlement network</p>
         <p><b>What holding it gives you:</b> It pays network fees and can be staked for rewards. No formal vote on changes.</p>
         <p><b>How value reaches the token:</b> Users pay fees in ETH and part of them is destroyed. Stakers earn rewards.</p>
@@ -162,7 +163,7 @@
         <p class="actions"><a class="button" href="https://ethereum.org" target="_blank" rel="noopener noreferrer">Website</a></p>
       </div>
       <div class="box project">
-        <h3>Chainlink <span class="mono">LINK</span></h3>
+        <h3><img src="../logos/LINK.svg" width="28" height="28" alt="" loading="lazy">Chainlink <span class="mono">LINK</span></h3>
         <p><b>Works like:</b> A data provider for markets</p>
         <p><b>What holding it gives you:</b> It can be staked for a reward when places are free. No vote and no direct share of income.</p>
         <p><b>How value reaches the token:</b> Income is used to buy LINK for a reserve. Stakers earn a separate reward, but places are limited.</p>
@@ -179,7 +180,7 @@
         <p class="actions"><a class="button" href="https://chain.link" target="_blank" rel="noopener noreferrer">Website</a></p>
       </div>
       <div class="box project">
-        <h3>Uniswap <span class="mono">UNI</span></h3>
+        <h3><img src="../logos/UNI.svg" width="28" height="28" alt="" loading="lazy">Uniswap <span class="mono">UNI</span></h3>
         <p><b>Works like:</b> An exchange</p>
         <p><b>What holding it gives you:</b> Votes on the project’s rules, fees and treasury. No direct payment, but destroyed tokens make yours a larger share.</p>
         <p><b>How value reaches the token:</b> Part of the trading fees is used to destroy UNI.</p>
@@ -196,7 +197,7 @@
         <p class="actions"><a class="button" href="https://uniswap.org" target="_blank" rel="noopener noreferrer">Website</a></p>
       </div>
       <div class="box project">
-        <h3>Aave <span class="mono">AAVE</span></h3>
+        <h3><img src="../logos/AAVE.svg" width="28" height="28" alt="" loading="lazy">Aave <span class="mono">AAVE</span></h3>
         <p><b>Works like:</b> A bank for loans</p>
         <p><b>What holding it gives you:</b> Votes on the project’s rules and treasury. No direct payment.</p>
         <p><b>How value reaches the token:</b> Income goes to a shared treasury, which can buy AAVE. The data shows no purchases since May 2026.</p>
@@ -213,7 +214,7 @@
         <p class="actions"><a class="button" href="https://aave.com" target="_blank" rel="noopener noreferrer">Website</a></p>
       </div>
       <div class="box project">
-        <h3>Morpho <span class="mono">MORPHO</span></h3>
+        <h3><img src="../logos/MORPHO.png" width="28" height="28" alt="" loading="lazy">Morpho <span class="mono">MORPHO</span></h3>
         <p><b>Works like:</b> Lending infrastructure</p>
         <p><b>What holding it gives you:</b> Votes on the project, including whether to switch on its fee. No income today.</p>
         <p><b>How value reaches the token:</b> Nothing reaches the token today. Holders could vote to switch on a fee.</p>
@@ -249,7 +250,7 @@
       <p class="note">For information only. This page does not accept deposits and is not investment advice.</p>
     </footer>
   </main>
-  <script type="application/json" id="page-data">{"lang":"en","today":"2026-12-28","targetDate":"2030-12-31","cases":{"repeat":{"past":true},"slow":{"growth":10,"reach":50},"strong":{"growth":40,"reach":75},"bank":{"targets":true}},"inflation":3,"floor":5,"compare":{"marketCap":800000000000},"projects":[{"id":"bitcoin","symbol":"BTC","stake":0,"target":500000,"price":48338,"marketCap":972775675797,"supply":20124390.625,"maxSupply":21000000,"supplyGrowth":0.83,"revenue":null,"toHolders":null,"price1y":87874.42325228718,"price5y":49042.88311037666},{"id":"ethereum","symbol":"ETH","stake":2.8,"target":40000,"price":1536.56,"marketCap":187980037525,"supply":122343908.08498049,"maxSupply":null,"supplyGrowth":0.83,"revenue":55039131,"toHolders":55039131,"price1y":2940.3372068995527,"price5y":3908.4149494147036},{"id":"chainlink","symbol":"LINK","stake":4.3,"target":200,"price":7.43,"marketCap":5784104647,"supply":778099970.424884,"maxSupply":1000000000,"supplyGrowth":9.91,"revenue":58624358,"toHolders":58624358,"price1y":12.448990103826587,"price5y":22.109400316500707},{"id":"uniswap","symbol":"UNI","stake":0,"target":100,"price":4.46,"marketCap":2697609466,"supply":605321632.0275135,"maxSupply":883606265.4297156,"supplyGrowth":0.9,"revenue":73155603,"toHolders":73155603,"price1y":6.287371005673141,"price5y":18.129576447760886},{"id":"aave","symbol":"AAVE","stake":0,"target":3500,"price":91.67,"marketCap":1415858341,"supply":15447181.328057235,"maxSupply":16000000,"supplyGrowth":1.67,"revenue":99687661,"toHolders":12688663,"price1y":155.32554594457525,"price5y":282.5966729954682},{"id":"morpho","symbol":"MORPHO","stake":0,"target":60,"price":1.47,"marketCap":1044295736,"supply":710398419.747754,"maxSupply":1000000000,"supplyGrowth":31.17,"revenue":0,"toHolders":0,"price1y":1.1791412616310004,"price5y":null}],"t":{"cases":{"repeat":{"name":"The past repeats","text":"Each token keeps changing in price as it did over the last five years, but more slowly over time. Where there is no five-year price, the average of the others is used."},"slow":{"name":"Slow growth","text":"On-chain finance grows 10% a year. Half of that reaches the tokens."},"strong":{"name":"Strong growth","text":"On-chain finance grows 40% a year at first, then slows towards normal growth. Three quarters of it reaches the tokens."},"bank":{"name":"Bank targets","text":"Every token reaches the price Standard Chartered has forecast for the end of 2030, then grows 5% a year."}},"staking":"Staking rewards add {amount} of this.","noStaking":"None of the chosen projects pays a staking reward.","result":"Result after {years} years","monthlyIncome":"Taking out 4% a year would give {amount} a month in today’s money.","chart":"Value over time","now":"now {amount}","noIncome":"no income","larger":"already larger","none":"Choose at least one project."}}</script>
-  <script type="module" src="../calculator.js?v=8ee4b2ed"></script>
+  <script type="application/json" id="page-data">{"lang":"en","today":"2026-12-28","root":"../","brands":{"BTC":{"file":"BTC.svg","color":"#F7931A"},"ETH":{"file":"ETH.svg","color":"#627EEA"},"USD":{"file":"USDC.svg","color":"#2775CA"},"SOL":{"file":"SOL.svg","color":"#9945FF"},"LINK":{"file":"LINK.svg","color":"#3B62DC"},"UNI":{"file":"UNI.svg","color":"#FF2A8D"},"AAVE":{"file":"AAVE.svg","color":"#9391F7"},"MORPHO":{"file":"MORPHO.png","color":"#2E6BFF"},"ONDO":{"file":"ONDO.png","color":"#D9D9D9","dark":true},"AERO":{"file":"AERO.svg","color":"#FF1100"},"NEAR":{"file":"NEAR.svg","color":"#5CE6A0"},"ZEC":{"file":"ZEC.svg","color":"#ECB244"},"RENDER":{"file":"RENDER.svg","color":"#D9322E"},"GRT":{"file":"GRT.svg","color":"#6F4CFF"},"AKT":{"file":"AKT.svg","color":"#F0533F"},"BIO":{"file":"BIO.png","color":"#CFEFB0"},"CRV":{"file":"CRV.svg","color":"#FFD13B"},"YO":{"file":"YO.png","color":"#D6FF34"}},"targetDate":"2030-12-31","cases":{"repeat":{"past":true},"slow":{"growth":10,"reach":50},"strong":{"growth":40,"reach":75},"bank":{"targets":true}},"inflation":3,"floor":5,"compare":{"marketCap":800000000000},"projects":[{"id":"bitcoin","symbol":"BTC","stake":0,"target":500000,"price":48338,"marketCap":972775675797,"supply":20124390.625,"maxSupply":21000000,"supplyGrowth":0.83,"revenue":null,"toHolders":null,"price1y":87874.42325228718,"price5y":49042.88311037666},{"id":"ethereum","symbol":"ETH","stake":2.8,"target":40000,"price":1536.56,"marketCap":187980037525,"supply":122343908.08498049,"maxSupply":null,"supplyGrowth":0.83,"revenue":55039131,"toHolders":55039131,"price1y":2940.3372068995527,"price5y":3908.4149494147036},{"id":"chainlink","symbol":"LINK","stake":4.3,"target":200,"price":7.43,"marketCap":5784104647,"supply":778099970.424884,"maxSupply":1000000000,"supplyGrowth":9.91,"revenue":58624358,"toHolders":58624358,"price1y":12.448990103826587,"price5y":22.109400316500707},{"id":"uniswap","symbol":"UNI","stake":0,"target":100,"price":4.46,"marketCap":2697609466,"supply":605321632.0275135,"maxSupply":883606265.4297156,"supplyGrowth":0.9,"revenue":73155603,"toHolders":73155603,"price1y":6.287371005673141,"price5y":18.129576447760886},{"id":"aave","symbol":"AAVE","stake":0,"target":3500,"price":91.67,"marketCap":1415858341,"supply":15447181.328057235,"maxSupply":16000000,"supplyGrowth":1.67,"revenue":99687661,"toHolders":12688663,"price1y":155.32554594457525,"price5y":282.5966729954682},{"id":"morpho","symbol":"MORPHO","stake":0,"target":60,"price":1.47,"marketCap":1044295736,"supply":710398419.747754,"maxSupply":1000000000,"supplyGrowth":31.17,"revenue":0,"toHolders":0,"price1y":1.1791412616310004,"price5y":null}],"t":{"cases":{"repeat":{"name":"The past repeats","text":"Each token keeps changing in price as it did over the last five years, but more slowly over time. Where there is no five-year price, the average of the others is used."},"slow":{"name":"Slow growth","text":"On-chain finance grows 10% a year. Half of that reaches the tokens."},"strong":{"name":"Strong growth","text":"On-chain finance grows 40% a year at first, then slows towards normal growth. Three quarters of it reaches the tokens."},"bank":{"name":"Bank targets","text":"Every token reaches the price Standard Chartered has forecast for the end of 2030, then grows 5% a year."}},"staking":"Staking rewards add {amount} of this.","noStaking":"None of the chosen projects pays a staking reward.","result":"Result after {years} years","monthlyIncome":"Taking out 4% a year would give {amount} a month in today’s money.","chart":"Value over time","now":"now {amount}","noIncome":"no income","larger":"already larger","none":"Choose at least one project."}}</script>
+  <script type="module" src="../calculator.js?v=a53403bc"></script>
 </body>
 </html>

@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Noto+Serif+Display:ital@0;1&display=swap">
-  <link rel="stylesheet" href="../../styles.css?v=8ee4b2ed">
+  <link rel="stylesheet" href="../../styles.css?v=a53403bc">
 </head>
 <body>
   <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
@@ -47,6 +47,7 @@
   <main id="main" class="container">
     <header class="box wide calc-title">
       <p><a class="button back" href="../"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21 12H4M11 5l-7 7 7 7"/></svg>Πίσω στο BariaDAO</a></p>
+      <canvas class="study" data-study="rails" aria-hidden="true"></canvas>
       <h1 lang="en">Own the Rails</h1>
       <p class="slogan">Ένας υπολογιστής για τις υποδομές crypto</p>
       <p>«Rails», δηλαδή ράγες, είναι τα συστήματα πάνω στα οποία λειτουργούν τα χρηματοοικονομικά. Αν μεγαλύτερο μέρος τους περάσει σε blockchain, τα έργα που τα στηρίζουν μπορεί να μεγαλώσουν μαζί τους. Δοκιμάστε την ιδέα εδώ: επιλέξτε έργα, ποσό και ένα μέλλον.</p>
@@ -60,12 +61,12 @@
         <div><label for="years">Έτη</label><input id="years" name="years" type="number" inputmode="decimal" min="1" max="20" step="1" value="20"></div>
       </div>
       <fieldset><legend>Έργα, σε ίσα μέρη</legend>
-        <label class="check"><input type="checkbox" name="project" value="bitcoin" checked> Bitcoin</label>
-        <label class="check"><input type="checkbox" name="project" value="ethereum" checked> Ethereum</label>
-        <label class="check"><input type="checkbox" name="project" value="chainlink" checked> Chainlink</label>
-        <label class="check"><input type="checkbox" name="project" value="uniswap" checked> Uniswap</label>
-        <label class="check"><input type="checkbox" name="project" value="aave" checked> Aave</label>
-        <label class="check"><input type="checkbox" name="project" value="morpho" checked> Morpho</label>
+        <label class="check"><input type="checkbox" name="project" value="bitcoin" checked> <img src="../../logos/BTC.svg" width="22" height="22" alt="" loading="lazy"> Bitcoin</label>
+        <label class="check"><input type="checkbox" name="project" value="ethereum" checked> <img src="../../logos/ETH.svg" width="22" height="22" alt="" loading="lazy"> Ethereum</label>
+        <label class="check"><input type="checkbox" name="project" value="chainlink" checked> <img src="../../logos/LINK.svg" width="22" height="22" alt="" loading="lazy"> Chainlink</label>
+        <label class="check"><input type="checkbox" name="project" value="uniswap" checked> <img src="../../logos/UNI.svg" width="22" height="22" alt="" loading="lazy"> Uniswap</label>
+        <label class="check"><input type="checkbox" name="project" value="aave" checked> <img src="../../logos/AAVE.svg" width="22" height="22" alt="" loading="lazy"> Aave</label>
+        <label class="check"><input type="checkbox" name="project" value="morpho" checked> <img src="../../logos/MORPHO.png" width="22" height="22" alt="" loading="lazy"> Morpho</label>
       </fieldset>
     </form>
 
@@ -128,7 +129,7 @@
     <section class="wide roadmap">
       <div class="heading"><h2>Τα έργα</h2><p>Τι κάνει το καθένα, τι κερδίζει και πώς φτάνει αυτό στο token. Τα εισοδήματα αφορούν τους τελευταίους 12 μήνες.</p></div>
       <div class="box project">
-        <h3>Bitcoin <span class="mono">BTC</span></h3>
+        <h3><img src="../../logos/BTC.svg" width="28" height="28" alt="" loading="lazy">Bitcoin <span class="mono">BTC</span></h3>
         <p><b>Μοιάζει με:</b> Ψηφιακός χρυσός</p>
         <p><b>Τι σας δίνει η κατοχή του:</b> Το ίδιο το νόμισμα. Χωρίς εισόδημα και χωρίς ψήφο.</p>
         <p><b>Πώς φτάνει η αξία στο token:</b> Δεν έχει εισόδημα. Η αξία του στηρίζεται στην περιορισμένη προσφορά και στην επιθυμία των ανθρώπων να το κρατούν.</p>
@@ -145,7 +146,7 @@
         <p class="actions"><a class="button" href="https://bitcoin.org" target="_blank" rel="noopener noreferrer">Ιστότοπος</a></p>
       </div>
       <div class="box project">
-        <h3>Ethereum <span class="mono">ETH</span></h3>
+        <h3><img src="../../logos/ETH.svg" width="28" height="28" alt="" loading="lazy">Ethereum <span class="mono">ETH</span></h3>
         <p><b>Μοιάζει με:</b> Δίκτυο διακανονισμού</p>
         <p><b>Τι σας δίνει η κατοχή του:</b> Πληρώνει τις προμήθειες του δικτύου και μπορεί να γίνει staking για ανταμοιβές. Χωρίς επίσημη ψήφο για αλλαγές.</p>
         <p><b>Πώς φτάνει η αξία στο token:</b> Οι χρήστες πληρώνουν προμήθειες σε ETH και μέρος τους καταστρέφεται. Όσοι κάνουν staking κερδίζουν ανταμοιβές.</p>
@@ -162,7 +163,7 @@
         <p class="actions"><a class="button" href="https://ethereum.org" target="_blank" rel="noopener noreferrer">Ιστότοπος</a></p>
       </div>
       <div class="box project">
-        <h3>Chainlink <span class="mono">LINK</span></h3>
+        <h3><img src="../../logos/LINK.svg" width="28" height="28" alt="" loading="lazy">Chainlink <span class="mono">LINK</span></h3>
         <p><b>Μοιάζει με:</b> Πάροχος δεδομένων για αγορές</p>
         <p><b>Τι σας δίνει η κατοχή του:</b> Μπορεί να γίνει staking για ανταμοιβή όταν υπάρχουν θέσεις. Χωρίς ψήφο και χωρίς άμεσο μερίδιο εισοδήματος.</p>
         <p><b>Πώς φτάνει η αξία στο token:</b> Το εισόδημα χρησιμοποιείται για αγορά LINK σε ένα αποθεματικό. Όσοι κάνουν staking παίρνουν ξεχωριστή ανταμοιβή, αλλά οι θέσεις είναι περιορισμένες.</p>
@@ -179,7 +180,7 @@
         <p class="actions"><a class="button" href="https://chain.link" target="_blank" rel="noopener noreferrer">Ιστότοπος</a></p>
       </div>
       <div class="box project">
-        <h3>Uniswap <span class="mono">UNI</span></h3>
+        <h3><img src="../../logos/UNI.svg" width="28" height="28" alt="" loading="lazy">Uniswap <span class="mono">UNI</span></h3>
         <p><b>Μοιάζει με:</b> Ανταλλακτήριο</p>
         <p><b>Τι σας δίνει η κατοχή του:</b> Ψήφος για τους κανόνες, τις προμήθειες και το ταμείο του έργου. Χωρίς άμεση πληρωμή, αλλά τα token που καταστρέφονται μεγαλώνουν το μερίδιό σας.</p>
         <p><b>Πώς φτάνει η αξία στο token:</b> Μέρος των προμηθειών συναλλαγών χρησιμοποιείται για την καταστροφή UNI.</p>
@@ -196,7 +197,7 @@
         <p class="actions"><a class="button" href="https://uniswap.org" target="_blank" rel="noopener noreferrer">Ιστότοπος</a></p>
       </div>
       <div class="box project">
-        <h3>Aave <span class="mono">AAVE</span></h3>
+        <h3><img src="../../logos/AAVE.svg" width="28" height="28" alt="" loading="lazy">Aave <span class="mono">AAVE</span></h3>
         <p><b>Μοιάζει με:</b> Τράπεζα δανείων</p>
         <p><b>Τι σας δίνει η κατοχή του:</b> Ψήφος για τους κανόνες και το ταμείο του έργου. Χωρίς άμεση πληρωμή.</p>
         <p><b>Πώς φτάνει η αξία στο token:</b> Το εισόδημα πηγαίνει σε κοινό ταμείο που μπορεί να αγοράζει AAVE. Τα δεδομένα δεν δείχνουν αγορές από τον Μάιο του 2026.</p>
@@ -213,7 +214,7 @@
         <p class="actions"><a class="button" href="https://aave.com" target="_blank" rel="noopener noreferrer">Ιστότοπος</a></p>
       </div>
       <div class="box project">
-        <h3>Morpho <span class="mono">MORPHO</span></h3>
+        <h3><img src="../../logos/MORPHO.png" width="28" height="28" alt="" loading="lazy">Morpho <span class="mono">MORPHO</span></h3>
         <p><b>Μοιάζει με:</b> Υποδομή δανεισμού</p>
         <p><b>Τι σας δίνει η κατοχή του:</b> Ψήφος για το έργο, ακόμη και για την ενεργοποίηση της προμήθειάς του. Σήμερα δεν έχει εισόδημα.</p>
         <p><b>Πώς φτάνει η αξία στο token:</b> Σήμερα τίποτα δεν φτάνει στο token. Οι κάτοχοι θα μπορούσαν να ψηφίσουν την ενεργοποίηση προμήθειας.</p>
@@ -249,7 +250,7 @@
       <p class="note">Μόνο για ενημέρωση. Η σελίδα δεν δέχεται καταθέσεις και δεν αποτελεί επενδυτική συμβουλή.</p>
     </footer>
   </main>
-  <script type="application/json" id="page-data">{"lang":"el","today":"2026-12-28","targetDate":"2030-12-31","cases":{"repeat":{"past":true},"slow":{"growth":10,"reach":50},"strong":{"growth":40,"reach":75},"bank":{"targets":true}},"inflation":3,"floor":5,"compare":{"marketCap":800000000000},"projects":[{"id":"bitcoin","symbol":"BTC","stake":0,"target":500000,"price":48338,"marketCap":972775675797,"supply":20124390.625,"maxSupply":21000000,"supplyGrowth":0.83,"revenue":null,"toHolders":null,"price1y":87874.42325228718,"price5y":49042.88311037666},{"id":"ethereum","symbol":"ETH","stake":2.8,"target":40000,"price":1536.56,"marketCap":187980037525,"supply":122343908.08498049,"maxSupply":null,"supplyGrowth":0.83,"revenue":55039131,"toHolders":55039131,"price1y":2940.3372068995527,"price5y":3908.4149494147036},{"id":"chainlink","symbol":"LINK","stake":4.3,"target":200,"price":7.43,"marketCap":5784104647,"supply":778099970.424884,"maxSupply":1000000000,"supplyGrowth":9.91,"revenue":58624358,"toHolders":58624358,"price1y":12.448990103826587,"price5y":22.109400316500707},{"id":"uniswap","symbol":"UNI","stake":0,"target":100,"price":4.46,"marketCap":2697609466,"supply":605321632.0275135,"maxSupply":883606265.4297156,"supplyGrowth":0.9,"revenue":73155603,"toHolders":73155603,"price1y":6.287371005673141,"price5y":18.129576447760886},{"id":"aave","symbol":"AAVE","stake":0,"target":3500,"price":91.67,"marketCap":1415858341,"supply":15447181.328057235,"maxSupply":16000000,"supplyGrowth":1.67,"revenue":99687661,"toHolders":12688663,"price1y":155.32554594457525,"price5y":282.5966729954682},{"id":"morpho","symbol":"MORPHO","stake":0,"target":60,"price":1.47,"marketCap":1044295736,"supply":710398419.747754,"maxSupply":1000000000,"supplyGrowth":31.17,"revenue":0,"toHolders":0,"price1y":1.1791412616310004,"price5y":null}],"t":{"cases":{"repeat":{"name":"Το παρελθόν επαναλαμβάνεται","text":"Η τιμή κάθε token συνεχίζει να αλλάζει όπως τα τελευταία πέντε χρόνια, αλλά πιο αργά με τον καιρό. Όπου δεν υπάρχει τιμή πενταετίας, χρησιμοποιείται ο μέσος όρος των άλλων."},"slow":{"name":"Αργή ανάπτυξη","text":"Τα χρηματοοικονομικά on-chain μεγαλώνουν 10% τον χρόνο. Το μισό φτάνει στα token."},"strong":{"name":"Ισχυρή ανάπτυξη","text":"Τα χρηματοοικονομικά on-chain μεγαλώνουν στην αρχή 40% τον χρόνο και μετά επιβραδύνονται προς την κανονική ανάπτυξη. Τα τρία τέταρτα φτάνουν στα token."},"bank":{"name":"Στόχοι τράπεζας","text":"Κάθε token φτάνει στην τιμή που προβλέπει η Standard Chartered για το τέλος του 2030 και μετά αυξάνεται 5% τον χρόνο."}},"staking":"Οι ανταμοιβές staking προσθέτουν {amount} σε αυτό.","noStaking":"Κανένα από τα επιλεγμένα έργα δεν δίνει ανταμοιβή staking.","result":"Αποτέλεσμα μετά από {years} έτη","monthlyIncome":"Αν αποσύρετε 4% τον χρόνο, θα παίρνετε {amount} τον μήνα σε σημερινά χρήματα.","chart":"Η αξία στον χρόνο","now":"τώρα {amount}","noIncome":"χωρίς εισόδημα","larger":"ήδη πάνω","none":"Επιλέξτε τουλάχιστον ένα έργο."}}</script>
-  <script type="module" src="../../calculator.js?v=8ee4b2ed"></script>
+  <script type="application/json" id="page-data">{"lang":"el","today":"2026-12-28","root":"../../","brands":{"BTC":{"file":"BTC.svg","color":"#F7931A"},"ETH":{"file":"ETH.svg","color":"#627EEA"},"USD":{"file":"USDC.svg","color":"#2775CA"},"SOL":{"file":"SOL.svg","color":"#9945FF"},"LINK":{"file":"LINK.svg","color":"#3B62DC"},"UNI":{"file":"UNI.svg","color":"#FF2A8D"},"AAVE":{"file":"AAVE.svg","color":"#9391F7"},"MORPHO":{"file":"MORPHO.png","color":"#2E6BFF"},"ONDO":{"file":"ONDO.png","color":"#D9D9D9","dark":true},"AERO":{"file":"AERO.svg","color":"#FF1100"},"NEAR":{"file":"NEAR.svg","color":"#5CE6A0"},"ZEC":{"file":"ZEC.svg","color":"#ECB244"},"RENDER":{"file":"RENDER.svg","color":"#D9322E"},"GRT":{"file":"GRT.svg","color":"#6F4CFF"},"AKT":{"file":"AKT.svg","color":"#F0533F"},"BIO":{"file":"BIO.png","color":"#CFEFB0"},"CRV":{"file":"CRV.svg","color":"#FFD13B"},"YO":{"file":"YO.png","color":"#D6FF34"}},"targetDate":"2030-12-31","cases":{"repeat":{"past":true},"slow":{"growth":10,"reach":50},"strong":{"growth":40,"reach":75},"bank":{"targets":true}},"inflation":3,"floor":5,"compare":{"marketCap":800000000000},"projects":[{"id":"bitcoin","symbol":"BTC","stake":0,"target":500000,"price":48338,"marketCap":972775675797,"supply":20124390.625,"maxSupply":21000000,"supplyGrowth":0.83,"revenue":null,"toHolders":null,"price1y":87874.42325228718,"price5y":49042.88311037666},{"id":"ethereum","symbol":"ETH","stake":2.8,"target":40000,"price":1536.56,"marketCap":187980037525,"supply":122343908.08498049,"maxSupply":null,"supplyGrowth":0.83,"revenue":55039131,"toHolders":55039131,"price1y":2940.3372068995527,"price5y":3908.4149494147036},{"id":"chainlink","symbol":"LINK","stake":4.3,"target":200,"price":7.43,"marketCap":5784104647,"supply":778099970.424884,"maxSupply":1000000000,"supplyGrowth":9.91,"revenue":58624358,"toHolders":58624358,"price1y":12.448990103826587,"price5y":22.109400316500707},{"id":"uniswap","symbol":"UNI","stake":0,"target":100,"price":4.46,"marketCap":2697609466,"supply":605321632.0275135,"maxSupply":883606265.4297156,"supplyGrowth":0.9,"revenue":73155603,"toHolders":73155603,"price1y":6.287371005673141,"price5y":18.129576447760886},{"id":"aave","symbol":"AAVE","stake":0,"target":3500,"price":91.67,"marketCap":1415858341,"supply":15447181.328057235,"maxSupply":16000000,"supplyGrowth":1.67,"revenue":99687661,"toHolders":12688663,"price1y":155.32554594457525,"price5y":282.5966729954682},{"id":"morpho","symbol":"MORPHO","stake":0,"target":60,"price":1.47,"marketCap":1044295736,"supply":710398419.747754,"maxSupply":1000000000,"supplyGrowth":31.17,"revenue":0,"toHolders":0,"price1y":1.1791412616310004,"price5y":null}],"t":{"cases":{"repeat":{"name":"Το παρελθόν επαναλαμβάνεται","text":"Η τιμή κάθε token συνεχίζει να αλλάζει όπως τα τελευταία πέντε χρόνια, αλλά πιο αργά με τον καιρό. Όπου δεν υπάρχει τιμή πενταετίας, χρησιμοποιείται ο μέσος όρος των άλλων."},"slow":{"name":"Αργή ανάπτυξη","text":"Τα χρηματοοικονομικά on-chain μεγαλώνουν 10% τον χρόνο. Το μισό φτάνει στα token."},"strong":{"name":"Ισχυρή ανάπτυξη","text":"Τα χρηματοοικονομικά on-chain μεγαλώνουν στην αρχή 40% τον χρόνο και μετά επιβραδύνονται προς την κανονική ανάπτυξη. Τα τρία τέταρτα φτάνουν στα token."},"bank":{"name":"Στόχοι τράπεζας","text":"Κάθε token φτάνει στην τιμή που προβλέπει η Standard Chartered για το τέλος του 2030 και μετά αυξάνεται 5% τον χρόνο."}},"staking":"Οι ανταμοιβές staking προσθέτουν {amount} σε αυτό.","noStaking":"Κανένα από τα επιλεγμένα έργα δεν δίνει ανταμοιβή staking.","result":"Αποτέλεσμα μετά από {years} έτη","monthlyIncome":"Αν αποσύρετε 4% τον χρόνο, θα παίρνετε {amount} τον μήνα σε σημερινά χρήματα.","chart":"Η αξία στον χρόνο","now":"τώρα {amount}","noIncome":"χωρίς εισόδημα","larger":"ήδη πάνω","none":"Επιλέξτε τουλάχιστον ένα έργο."}}</script>
+  <script type="module" src="../../calculator.js?v=a53403bc"></script>
 </body>
 </html>

@@ -1,8 +1,10 @@
 // Browser logic for /rebalancer/. It only replays past prices. Nothing that is typed here leaves the page.
-import { drawChart } from "./chart.js?v=8ee4b2ed";
-import { daysIn, everyStart, prepare, replay, TECHNIQUES, withoutOne } from "./rebalance.js?v=8ee4b2ed";
+import { drawChart } from "./chart.js?v=a53403bc";
+import { brandName } from "./brand.js?v=a53403bc";
+import { startStudies } from "./visuals.js?v=a53403bc";
+import { daysIn, everyStart, prepare, replay, TECHNIQUES, withoutOne } from "./rebalance.js?v=a53403bc";
 
-const { lang, years, band, cost, assets, prices: file, t } = JSON.parse(document.getElementById("page-data").textContent);
+const { lang, root, brands, years, band, cost, assets, prices: file, t } = JSON.parse(document.getElementById("page-data").textContent);
 const $ = (id) => document.getElementById(id);
 const number = (options) => (n) => new Intl.NumberFormat(lang, options).format(n);
 const usd = number({ style: "currency", currency: "USD", currencyDisplay: "narrowSymbol", maximumFractionDigits: 0 });
@@ -25,11 +27,16 @@ function read(input) {
 function assetRow({ symbol, target, part, tokens, change }, _, mix) {
   const widest = Math.max(...mix.flatMap((m) => [m.target, m.part]));
   const tr = document.createElement("tr");
-  for (const text of [symbol, signedWhole(change), signedWhole(tokens)]) tr.append(Object.assign(document.createElement("td"), { textContent: text }));
+  for (const content of [brandName(root, brands, symbol), signedWhole(change), signedWhole(tokens)]) {
+    const td = document.createElement("td");
+    td.append(content);
+    tr.append(td);
+  }
   const cell = document.createElement("td");
   const bar = Object.assign(document.createElement("div"), { className: "bar" });
   const fillBar = document.createElement("span");
   const mark = document.createElement("i");
+  fillBar.style.background = brands[symbol].color;
   fillBar.style.width = `${(part / widest) * 100}%`;
   mark.style.left = `${(target / widest) * 100}%`;
   bar.append(fillBar, mark);
@@ -99,6 +106,7 @@ function update() {
   }, 60);
 }
 
+startStudies();
 $("rebalancer").addEventListener("submit", (e) => e.preventDefault());
 try {
   const res = await fetch(file);

@@ -1,0 +1,20 @@
+{
+  "BTC": { "file": "BTC.svg", "color": "#F7931A" },
+  "ETH": { "file": "ETH.svg", "color": "#627EEA" },
+  "USD": { "file": "USDC.svg", "color": "#2775CA" },
+  "SOL": { "file": "SOL.svg", "color": "#9945FF" },
+  "LINK": { "file": "LINK.svg", "color": "#3B62DC" },
+  "UNI": { "file": "UNI.svg", "color": "#FF2A8D" },
+  "AAVE": { "file": "AAVE.svg", "color": "#9391F7" },
+  "MORPHO": { "file": "MORPHO.png", "color": "#2E6BFF" },
+  "ONDO": { "file": "ONDO.png", "color": "#D9D9D9", "dark": true },
+  "AERO": { "file": "AERO.svg", "color": "#FF1100" },
+  "NEAR": { "file": "NEAR.svg", "color": "#5CE6A0" },
+  "ZEC": { "file": "ZEC.svg", "color": "#ECB244" },
+  "RENDER": { "file": "RENDER.svg", "color": "#D9322E" },
+  "GRT": { "file": "GRT.svg", "color": "#6F4CFF" },
+  "AKT": { "file": "AKT.svg", "color": "#F0533F" },
+  "BIO": { "file": "BIO.png", "color": "#CFEFB0" },
+  "CRV": { "file": "CRV.svg", "color": "#FFD13B" },
+  "YO": { "file": "YO.png", "color": "#D6FF34" }
+}

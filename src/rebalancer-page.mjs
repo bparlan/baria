@@ -1,17 +1,19 @@
 // View layer for /rebalancer/. The numbers in the results come from rebalancer.js in the browser.
-import { esc, ext, longDate, renderShell } from "./page.mjs";
+import { brandLogo, esc, ext, longDate, renderShell, study } from "./page.mjs";
 import { TECHNIQUES } from "./rebalance.js";
 
-export function renderRebalancer({ lang, t, site, rebalancer, history5y, icons, version }) {
+export function renderRebalancer({ lang, t, site, rebalancer, history5y, brands, icons, version }) {
   const r = t.rebalancer;
   const { defaults, years, assets, band, cost, sources } = rebalancer;
   const percent = (n) => new Intl.NumberFormat(lang.code, { style: "percent", maximumFractionDigits: 1 }).format(n / 100);
+  const root = lang.path ? "../../" : "../";
   const back = `<a class="button back" href="../">${icons.arrow}${esc(t.calculator.back)}</a>`;
   const span = (n) => esc((n === 1 ? r.year : r.years).replace("{n}", n));
   const head = (cells) => `<thead><tr>${cells.map((c) => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead>`;
 
   const body = `    <header class="box wide calc-title">
       <p>${back}</p>
+      ${study("balance")}
       <h1>${esc(r.h1)}</h1>
       <p class="slogan">${esc(r.subtitle)}</p>
       <p>${esc(r.intro)}</p>
@@ -22,7 +24,7 @@ export function renderRebalancer({ lang, t, site, rebalancer, history5y, icons, 
       <h2>${esc(r.form)}</h2>
       <div class="amount"><label for="amount">${esc(r.amount)}</label><input id="amount" type="number" inputmode="decimal" min="1" max="100000000" step="any" value="${defaults.amount}"></div>
       <fieldset class="weights"><legend>${esc(r.mix)}</legend>
-${assets.map((a) => `        <div><label for="w-${a.symbol}" title="${esc(a.name)}">${a.symbol}</label><input id="w-${a.symbol}" type="number" inputmode="decimal" min="0" max="100" step="any" value="${a.weight}" aria-label="${esc(a.name)}"></div>`).join("\n")}
+${assets.map((a) => `        <div><label for="w-${a.symbol}" title="${esc(a.name)}">${brandLogo(root, brands, a.symbol, 18)}${a.symbol}</label><input id="w-${a.symbol}" type="number" inputmode="decimal" min="0" max="100" step="any" value="${a.weight}" aria-label="${esc(a.name)}"></div>`).join("\n")}
       </fieldset>
       <p class="note" id="sum" role="status"></p>
       <p class="actions"><button type="button" id="default-mix">${esc(r.defaultMix)}</button> <button type="button" id="equal">${esc(r.equal)}</button></p>
@@ -103,7 +105,7 @@ ${TECHNIQUES.map((k) => `        <li><label><input type="checkbox" name="techniq
 
   const text = Object.fromEntries(["higher", "lower", "same", "bothLost", "bothWon", "simple", "tradesText", "oneTrade", "noTrades", "falls", "left", "sum", "none", "failed", "luckCount", "luckText", "luckRange", "one", "points", "chart", "rebalanced", "held"].map((k) => [k, r[k]]));
   const data = {
-    lang: lang.code, years, band, cost, prices: `${"../".repeat((lang.path + "rebalancer/").split("/").length - 1)}prices.json?v=${history5y.end}`,
+    lang: lang.code, root, brands, years, band, cost, prices: `${"../".repeat((lang.path + "rebalancer/").split("/").length - 1)}prices.json?v=${history5y.end}`,
     assets: assets.map(({ symbol, name, weight, range }) => ({ symbol, name, weight, range })), t: text,
   };
   return renderShell({ lang, t, site, icons, version, slug: "rebalancer/", title: r.title, description: r.description, script: "rebalancer.js", data, body });

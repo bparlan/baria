@@ -1,8 +1,10 @@
 // Browser logic for /calculator/. Nothing that is typed here leaves the page.
-import { drawChart } from "./chart.js?v=8ee4b2ed";
-import { simulate, SLICES } from "./model.js?v=8ee4b2ed";
+import { drawChart } from "./chart.js?v=a53403bc";
+import { startStudies } from "./visuals.js?v=a53403bc";
+import { brandName } from "./brand.js?v=a53403bc";
+import { simulate, SLICES } from "./model.js?v=a53403bc";
 
-const { lang, today, targetDate, cases, inflation, floor, compare, projects, t } = JSON.parse(document.getElementById("page-data").textContent);
+const { lang, today, targetDate, cases, inflation, floor, compare, projects, root, brands, t } = JSON.parse(document.getElementById("page-data").textContent);
 const $ = (id) => document.getElementById(id);
 const form = $("calculator");
 const usd = (n, options = {}) => new Intl.NumberFormat(lang, { style: "currency", currency: "USD", currencyDisplay: "narrowSymbol", maximumFractionDigits: 0, ...options }).format(n);
@@ -55,14 +57,14 @@ function update() {
   $("real").textContent = usd(result.real);
   $("income").textContent = t.monthlyIncome.replace("{amount}", usd((result.real * 0.04) / 12));
   $("need").replaceChildren(
-    ...result.projects.map((r, i) => row([r.symbol, times(r.multiple), [big(r.marketCap), small(t.now.replace("{amount}", big(chosen[i].marketCap)))], r.incomeNeeded === null ? t.noIncome : [big(r.incomeNeeded), small(t.now.replace("{amount}", big(chosen[i].revenue)))]])),
+    ...result.projects.map((r, i) => row([brandName(root, brands, r.symbol), times(r.multiple), [big(r.marketCap), small(t.now.replace("{amount}", big(chosen[i].marketCap)))], r.incomeNeeded === null ? t.noIncome : [big(r.incomeNeeded), small(t.now.replace("{amount}", big(chosen[i].revenue)))]])),
   );
   $("slices").replaceChildren(
     ...result.projects.map((r, i) => {
       const p = chosen[i];
       const cost = (p.price * p.supply) / SLICES;
       const growth = compare.marketCap / p.marketCap;
-      return row([r.symbol, usd(cost), count(r.slices), growth > 1 ? times(growth) : t.larger]);
+      return row([brandName(root, brands, r.symbol), usd(cost), count(r.slices), growth > 1 ? times(growth) : t.larger]);
     }),
   );
   const firstYear = Number(today.slice(0, 4));
@@ -71,5 +73,6 @@ function update() {
 }
 
 document.getElementById("main").addEventListener("input", update);
+startStudies();
 form.addEventListener("submit", (e) => e.preventDefault());
 update();
