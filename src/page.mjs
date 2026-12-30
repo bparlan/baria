@@ -119,6 +119,7 @@ export function renderPage({ lang, t, site, history, logos, icons, version }) {
       <h1>BARIA<span>DAO</span></h1>
       <p class="slogan">${esc(t.slogan)}</p>
       <p class="motto">${t.motto.map((m) => `<span>${esc(m)}</span>`).join(" ")}</p>
+      <nav class="tools" aria-label="${esc(t.tools.calculator)}, ${esc(t.tools.rebalancer)}"><a class="button" href="./calculator/">${esc(t.tools.calculator)}</a> <a class="button" href="./rebalancer/">${esc(t.tools.rebalancer)}</a></nav>
     </header>
 
     <section class="box option" id="support">

@@ -229,3 +229,26 @@ section > p + table { margin-top: 20px; }
   .need, .need td { font-size: 14px; }
   th, td { padding-left: 6px; }
 }
+
+.hero .tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; max-width: 520px; margin: 32px auto 0; }
+.hero .tools .button { display: grid; place-items: center; }
+select { width: 100%; min-height: 48px; padding: 8px 12px; border: var(--line); border-radius: 0; background: var(--paper); color: inherit; font: 500 18px var(--sans); }
+.cases + h2 { margin-top: 32px; }
+.drift { font-variant-numeric: tabular-nums; }
+.fields.two { grid-template-columns: 1fr 1fr; }
+.fields + .note { margin-top: 12px; }
+.weights { gap: 12px 20px; }
+.weights label { display: block; margin-bottom: 4px; font-size: 15px; font-weight: 300; }
+.legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 20px; margin-top: 12px; font-size: 14px; font-weight: 400; }
+.legend > span { display: flex; align-items: center; gap: 8px; }
+.key { width: 26px; border-top: 2px solid currentColor; }
+.key.second { border-top-style: dashed; }
+.bar-key { width: 22px; height: 8px; background: var(--ink); }
+.mark-key { width: 3px; height: 16px; background: var(--ink); }
+.chart .second { stroke-dasharray: 5 5; }
+.drift td:last-child { width: 44%; padding-right: 4px; }
+.bar { position: relative; height: 16px; margin-top: 4px; }
+.bar span { position: absolute; left: 0; top: 4px; height: 8px; background: var(--ink); }
+.bar i { position: absolute; top: 0; margin-left: -1px; width: 3px; height: 16px; background: var(--ink); outline: 2px solid var(--paper); }
+.meter { height: 14px; margin: 20px 0; border: var(--line); }
+.meter span { display: block; height: 100%; background: var(--ink); }

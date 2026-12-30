@@ -2,8 +2,9 @@
 import { createHash } from "node:crypto";
 import { cpSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { renderCalculator } from "./src/calculator-page.mjs";
-import { calculatorText, llmsText, pageText, robotsText, sitemap, textAddress } from "./src/discovery.mjs";
+import { calculatorText, llmsText, pageText, rebalancerText, robotsText, sitemap, textAddress } from "./src/discovery.mjs";
 import { renderPage } from "./src/page.mjs";
+import { renderRebalancer } from "./src/rebalancer-page.mjs";
 
 const here = (path) => new URL(path, import.meta.url);
 const text = (path) => readFileSync(here(path), "utf8");
@@ -13,6 +14,8 @@ const site = json("content/site.json");
 const history = json("content/history.json");
 const calculator = json("content/calculator.json");
 const facts = json("content/projects.json");
+const rebalancer = json("content/rebalancer.json");
+const history5y = json("content/prices.json");
 const svgs = (dir) =>
   Object.fromEntries(
     readdirSync(here(dir))
@@ -21,7 +24,7 @@ const svgs = (dir) =>
   );
 const logos = svgs("src/logos/");
 const icons = svgs("src/icons/");
-const scripts = ["app.js", "calculator.js", "chart.js", "eas.js", "model.js", "support.js"];
+const scripts = ["app.js", "calculator.js", "chart.js", "eas.js", "model.js", "rebalance.js", "rebalancer.js", "support.js"];
 // Changes whenever the script or styles change, so caches never serve an old copy.
 const version = createHash("sha256").update([...scripts, "styles.css"].map((f) => text(`src/${f}`)).join("")).digest("hex").slice(0, 8);
 
@@ -30,6 +33,8 @@ const texts = Object.fromEntries(site.languages.map((l) => [l.code, json(`conten
 for (const lang of site.languages) {
   mkdirSync(here(`dist/${lang.path}calculator/`), { recursive: true });
   writeFileSync(here(`dist/${lang.path}index.html`), renderPage({ lang, t: texts[lang.code], site, history, logos, icons, version }));
+  mkdirSync(here(`dist/${lang.path}rebalancer/`), { recursive: true });
+  writeFileSync(here(`dist/${lang.path}rebalancer/index.html`), renderRebalancer({ lang, t: texts[lang.code], site, rebalancer, history5y, icons, version }));
   writeFileSync(here(`dist/${lang.path}calculator/index.html`), renderCalculator({ lang, t: texts[lang.code], site, calculator, facts, icons, version }));
 }
 // The host sends .txt files without a character set. This mark at the start tells browsers and readers it is UTF-8.
@@ -38,10 +43,11 @@ for (const lang of site.languages) {
   const t = texts[lang.code];
   writeFileSync(here(`dist/${textAddress(lang)}`), utf8 + pageText({ lang, t, site, history }));
   writeFileSync(here(`dist/${textAddress(lang, "calculator/")}`), utf8 + calculatorText({ lang, t, site, calculator, facts }));
+  writeFileSync(here(`dist/${textAddress(lang, "rebalancer/")}`), utf8 + rebalancerText({ lang, t, site, rebalancer, history5y }));
 }
 writeFileSync(here("dist/llms.txt"), utf8 + llmsText({ site, texts, history }));
 writeFileSync(here("dist/robots.txt"), robotsText(site));
-writeFileSync(here("dist/sitemap.xml"), sitemap({ site, pages: [{ slug: "", updated: history.at(-1)[0] }, { slug: "calculator/", updated: facts.date }] }));
+writeFileSync(here("dist/sitemap.xml"), sitemap({ site, pages: [{ slug: "", updated: history.at(-1)[0] }, { slug: "calculator/", updated: facts.date }, { slug: "rebalancer/", updated: history5y.dates.at(-1) }] }));
 cpSync(here("src/public/"), here("dist/"), { recursive: true }); // Share image, icon and IndexNow key
 for (const file of ["styles.css", "favicon.svg"]) cpSync(here(`src/${file}`), here(`dist/${file}`));
 for (const file of scripts) writeFileSync(here(`dist/${file}`), text(`src/${file}`).replace(/from "(\.\/[a-z]+\.js)"/g, `from "$1?v=${version}"`));

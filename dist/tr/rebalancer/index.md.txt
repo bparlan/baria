@@ -1,0 +1,49 @@
+﻿# Rebalancer: Portföyü Dengelemek Neyi Değiştirirdi? | BariaDAO
+
+Source: https://baria.bparlan.com/tr/rebalancer/
+
+> Bir kripto dağılımı seç ve otomatik dengelemenin yalnızca tutmaya kıyasla neyi değiştireceğini gerçek geçmiş fiyatlarla gör.
+
+Fiyatlar değiştikçe seçtiğin dağılım kayar. Dengeleme, büyüyenden biraz satıp geride kalandan alarak dağılımı yeniden kurar. Bunun hiçbir şey yapmamaya kıyasla neyi değiştireceğini gör.
+
+Bu sayfa bir gösterimdir. Asla işlem yapmaz ve cüzdan istemez.
+
+## Tutmaya kıyasla dengeleme
+
+Temkinli dağılım, başlangıçta 1.000 $ ve 5 puanlık sınırla:
+
+| Başlangıç | Dengelenen | Yalnızca tutulan | Fark | Dengelemenin daha yüksek bittiği dönemler |
+|---|---|---|---|---|
+| 1 yıl önce | $662 | $654 | 1.2% | 107 / 211 |
+| 2 yıl önce | $431 | $416 | 3.6% | 98 / 159 |
+| 3 yıl önce | $990 | $843 | 17.4% | 54 / 106 |
+| 5 yıl önce | $891 | $763 | 16.7% | – |
+
+## Hedef dağılım (%)
+
+- Bitcoin (BTC): 30%
+- Ethereum (ETH): 25%
+- Aave (AAVE): 10%
+- Morpho (MORPHO): 10%
+- Ondo (ONDO): 5%
+- Chainlink (LINK): 5%
+- Uniswap (UNI): 5%
+- Pendle (PENDLE): 5%
+- Render (RENDER): 5%
+
+## Nasıl hesaplanıyor?
+
+- Kural: haftada bir dağılıma bakarız. Bir varlık hedefinden fazla uzaklaştıysa her şey hedefe geri döner.
+- Maliyet: her işlem, ücretler ve fiyat farkları için işlem tutarının 0.5% kadarına mal olur.
+- Tutma: aynı başlangıç ve aynı dağılım, ama hiçbir şey satılmaz.
+- Ne zaman işe yarar: fiyatlar inip çıkarken. Ne zaman zarar verir: bir varlık sürekli yükselirken, çünkü erken satılır.
+- Geriye bakış: bu dağılım Kasım 2026’da seçildi. Bu projelerin ayakta kaldığını zaten biliyorduk.
+- Dahil olmayanlar: vergiler, stake ödülleri ve iki hafta arasındaki fiyatlar.
+
+## Lütfen oku
+
+BariaSAFE bu varlıkların bazılarını tutuyor, yani tarafsız değiliz. Geçmiş sonuçlar geleceği göstermez. Bu sayfa bilgi verir, teklif veya yatırım tavsiyesi değildir. Otomatik dengeleme yol haritamızda; bugün çalışan bir sistem yok. Girdiğin bilgiler tarayıcında kalır.
+
+Veri tarihi: 2026-12-29
+
+Kaynaklar: [DefiLlama](https://defillama.com), [Vanguard, Rational rebalancing](https://corporate.vanguard.com/content/dam/corp/research/pdf/rational_rebalancing_analytical_approach_to_multiasset_portfolio_rebalancing.pdf)

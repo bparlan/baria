@@ -1,4 +1,4 @@
-// A single-series line chart in plain SVG, with a crosshair readout and the same numbers as a table.
+// A line chart in plain SVG with one line, or two when "names" is given, with a crosshair readout and the same numbers as a table.
 const NS = "http://www.w3.org/2000/svg";
 const svg = (tag, attrs, text) => {
   const node = document.createElementNS(NS, tag);
@@ -14,13 +14,13 @@ export function gridStep(max) {
 }
 
 let redraw;
-export function drawChart({ box, rows, points, lang, usd, label }) {
+export function drawChart({ box, rows, points, lang, usd, label, names }) {
   const day = (iso, options) => new Date(`${iso}T12:00:00Z`).toLocaleDateString(lang, { timeZone: "UTC", ...options });
   const long = (iso) => day(iso, { day: "numeric", month: "short", year: "numeric" });
   rows.replaceChildren(
-    ...[...points].reverse().map(([date, value]) => {
+    ...[...points].reverse().map(([date, ...values]) => {
       const tr = document.createElement("tr");
-      for (const text of [long(date), usd(value)]) tr.append(Object.assign(document.createElement("td"), { textContent: text }));
+      for (const text of [long(date), ...values.map(usd)]) tr.append(Object.assign(document.createElement("td"), { textContent: text }));
       return tr;
     }),
   );
@@ -32,7 +32,7 @@ export function drawChart({ box, rows, points, lang, usd, label }) {
     const pad = { left: 46, right: 10, top: 14, bottom: 26 };
     const times = points.map(([d]) => Date.parse(d));
     const [first, last] = [times[0], times.at(-1)];
-    const max = Math.max(...points.map(([, v]) => v));
+    const max = Math.max(...points.flatMap(([, ...values]) => values));
     const step = gridStep(max);
     const top = Math.ceil(max / step) * step;
     const dollars = (v) => new Intl.NumberFormat(lang, { style: "currency", currency: "USD", currencyDisplay: "narrowSymbol", maximumFractionDigits: 0 }).format(v);
@@ -51,6 +51,7 @@ export function drawChart({ box, rows, points, lang, usd, label }) {
       const anchor = i === 0 ? "start" : i === ticks - 1 ? "end" : "middle";
       root.append(svg("text", { x: x(t), y: height - 6, "text-anchor": anchor }, day(new Date(t).toISOString().slice(0, 10), { month: "short", year: "2-digit" })));
     }
+    if (names) root.append(svg("polyline", { class: "line second", points: points.map(([, , v], i) => `${x(times[i]).toFixed(1)},${y(v).toFixed(1)}`).join(" ") }));
     root.append(svg("polyline", { class: "line", points: points.map(([, v], i) => `${x(times[i]).toFixed(1)},${y(v).toFixed(1)}`).join(" ") }));
     root.append(svg("circle", { class: "dot", cx: x(last), cy: y(points.at(-1)[1]), r: 4 }));
 
@@ -65,15 +66,15 @@ export function drawChart({ box, rows, points, lang, usd, label }) {
     let index = points.length - 1;
     const show = (i) => {
       index = Math.max(0, Math.min(points.length - 1, i));
-      const [date, value] = points[index];
+      const [date, value, second] = points[index];
       const px = x(times[index]);
       hair.setAttribute("x1", px);
       hair.setAttribute("x2", px);
       dot.setAttribute("cx", px);
       dot.setAttribute("cy", y(value));
       cursor.setAttribute("visibility", "visible");
-      tip.children[0].textContent = usd(value);
-      tip.children[1].textContent = long(date);
+      tip.children[0].textContent = names ? `${names[0]}: ${usd(value)}` : usd(value);
+      tip.children[1].textContent = names ? `${names[1]}: ${usd(second)} · ${long(date)}` : long(date);
       tip.hidden = false;
       tip.style.left = `${Math.max(0, Math.min(width - tip.offsetWidth, px - tip.offsetWidth / 2))}px`;
     };

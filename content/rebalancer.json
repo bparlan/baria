@@ -1,0 +1,21 @@
+{
+  "defaults": { "amount": 1000, "years": 2, "band": 5 },
+  "years": [1, 2, 3, 5],
+  "bands": [2, 5, 10],
+  "cost": 0.5,
+  "assets": [
+    { "symbol": "BTC", "name": "Bitcoin", "id": "bitcoin", "weight": 30 },
+    { "symbol": "ETH", "name": "Ethereum", "id": "ethereum", "weight": 25 },
+    { "symbol": "AAVE", "name": "Aave", "id": "aave", "weight": 10 },
+    { "symbol": "MORPHO", "name": "Morpho", "id": "morpho", "weight": 10 },
+    { "symbol": "ONDO", "name": "Ondo", "id": "ondo-finance", "weight": 5 },
+    { "symbol": "LINK", "name": "Chainlink", "id": "chainlink", "weight": 5 },
+    { "symbol": "UNI", "name": "Uniswap", "id": "uniswap", "weight": 5 },
+    { "symbol": "PENDLE", "name": "Pendle", "id": "pendle", "weight": 5 },
+    { "symbol": "RENDER", "name": "Render", "id": "render-token", "weight": 5 }
+  ],
+  "sources": [
+    { "name": "DefiLlama", "url": "https://defillama.com" },
+    { "name": "Vanguard, Rational rebalancing", "url": "https://corporate.vanguard.com/content/dam/corp/research/pdf/rational_rebalancing_analytical_approach_to_multiasset_portfolio_rebalancing.pdf" }
+  ]
+}

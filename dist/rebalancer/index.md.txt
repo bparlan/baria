@@ -1,0 +1,49 @@
+﻿# Rebalancer: What Would It Have Changed? | BariaDAO
+
+Source: https://baria.bparlan.com/rebalancer/
+
+> Choose a crypto mix and see, with real past prices, what automatic rebalancing would have changed compared with simply holding.
+
+Prices move, so a chosen mix drifts. Rebalancing sells some of what grew and buys what fell behind, until the mix is right again. See what that would have changed compared with doing nothing.
+
+This page is a demonstration. It never trades and never asks for a wallet.
+
+## Rebalancing compared with holding
+
+With the conservative mix, $1,000 at the start and a limit of 5 points:
+
+| Start | Rebalanced | Only held | Difference | Periods where rebalancing ended higher |
+|---|---|---|---|---|
+| 1 year ago | $662 | $654 | 1.2% | 107 of 211 |
+| 2 years ago | $431 | $416 | 3.6% | 98 of 159 |
+| 3 years ago | $990 | $843 | 17.4% | 54 of 106 |
+| 5 years ago | $891 | $763 | 16.7% | – |
+
+## Target mix (%)
+
+- Bitcoin (BTC): 30%
+- Ethereum (ETH): 25%
+- Aave (AAVE): 10%
+- Morpho (MORPHO): 10%
+- Ondo (ONDO): 5%
+- Chainlink (LINK): 5%
+- Uniswap (UNI): 5%
+- Pendle (PENDLE): 5%
+- Render (RENDER): 5%
+
+## How it is calculated
+
+- Rule: once a week we look at the mix. If any asset is too far from its target, everything goes back to the target.
+- Costs: each trade costs 0.5% of the amount traded, for fees and price differences.
+- Holding: the same start and the same mix, but nothing is ever sold.
+- When it helps: prices that swing up and down. When it hurts: one asset that keeps rising, because it is sold too early.
+- Hindsight: this mix was chosen in November 2026. We already knew that these projects had survived.
+- Not included: taxes, staking rewards, and prices between two weeks.
+
+## Please read this
+
+BariaSAFE holds some of these assets, so we are not neutral. Past results do not predict the future. This is information, not an offer or investment advice. An automatic rebalancer is on our roadmap; none is running today. What you enter stays in your browser.
+
+Data from 2026-12-29
+
+Sources: [DefiLlama](https://defillama.com), [Vanguard, Rational rebalancing](https://corporate.vanguard.com/content/dam/corp/research/pdf/rational_rebalancing_analytical_approach_to_multiasset_portfolio_rebalancing.pdf)

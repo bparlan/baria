@@ -31,12 +31,15 @@ for (const lang of site.languages) {
     for (const [, path] of html.matchAll(new RegExp(`(?:href|content)="${site.url}/([^"]*)"`, "g"))) {
       assert.ok(existsSync(at(`dist/${path === "" || path.endsWith("/") ? path + "index.html" : path}`)), `${path} is missing`);
     }
-    const calculator = read(`dist/${lang.path}calculator/index.html`);
-    assert.doesNotMatch(calculator, /undefined|NaN|\[object/);
-    assert.match(calculator, new RegExp(`<link rel="canonical" href="${site.url}/${lang.path}calculator/">`));
-    for (const [, ref] of calculator.matchAll(/(?:href|src)="(\.\.?\/[^"?]*)/g)) {
-      const target = new URL(ref, at(`dist/${lang.path}calculator/index.html`));
-      assert.ok(existsSync(ref.endsWith("/") ? new URL("index.html", target) : target), `${ref} is missing`);
+    for (const tool of ["calculator", "rebalancer"]) {
+      assert.ok(html.includes(`href="./${tool}/"`), `the landing page links to ${tool}`);
+      const page = read(`dist/${lang.path}${tool}/index.html`);
+      assert.doesNotMatch(page, /undefined|NaN|\[object/);
+      assert.match(page, new RegExp(`<link rel="canonical" href="${site.url}/${lang.path}${tool}/">`));
+      for (const [, ref] of page.matchAll(/(?:href|src)="(\.\.?\/[^"?]*)/g)) {
+        const target = new URL(ref, at(`dist/${lang.path}${tool}/index.html`));
+        assert.ok(existsSync(ref.endsWith("/") ? new URL("index.html", target) : target), `${ref} is missing`);
+      }
     }
     for (const { q, a } of t.questions.items) assert.ok(q && a);
     for (const [, ref] of html.matchAll(/(?:href|src)="(\.\.?\/[^"?]*)/g)) {
@@ -95,7 +98,7 @@ test("support signature is packaged the way EAS expects", () => {
 test("search engines and AI assistants get every language", () => {
   const map = read("dist/sitemap.xml");
   const index = read("dist/llms.txt");
-  for (const file of ["llms.txt", ...site.languages.flatMap((l) => [`${l.path}index.md.txt`, `${l.path}calculator/index.md.txt`])]) {
+  for (const file of ["llms.txt", ...site.languages.flatMap((l) => [`${l.path}index.md.txt`, `${l.path}calculator/index.md.txt`, `${l.path}rebalancer/index.md.txt`])]) {
     assert.ok(read(`dist/${file}`).startsWith("\uFEFF#"), `${file} must start with the UTF-8 mark`);
   }
   assert.match(read("dist/robots.txt"), new RegExp(`Allow: /\\n\\nSitemap: ${site.url}/sitemap.xml`));
@@ -103,6 +106,8 @@ test("search engines and AI assistants get every language", () => {
     assert.ok(map.includes(`<loc>${site.url}/${lang.path}</loc>`));
     assert.ok(map.includes(`<loc>${site.url}/${lang.path}calculator/</loc>`));
     assert.doesNotMatch(read(`dist/${lang.path}calculator/index.md.txt`), /undefined|\[object|NaN/);
+    assert.ok(map.includes(`<loc>${site.url}/${lang.path}rebalancer/</loc>`));
+    assert.doesNotMatch(read(`dist/${lang.path}rebalancer/index.md.txt`), /undefined|\[object|NaN|\{\w+\}/);
     const text = read(`dist/${lang.path}index.md.txt`);
     assert.ok(index.includes(`${site.url}/${lang.path}index.md.txt`));
     assert.ok(text.includes(site.safe.address));

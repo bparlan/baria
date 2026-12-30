@@ -1,5 +1,5 @@
 // Collects free support signatures as public offchain attestations on EAS (Base). Sends no transaction.
-import { signedPackage, supportRequest, toHex } from "./eas.js?v=c39baffe";
+import { signedPackage, supportRequest, toHex } from "./eas.js?v=4cae8e10";
 
 const $ = (id) => document.getElementById(id);
 

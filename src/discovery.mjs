@@ -1,4 +1,5 @@
 import { SLICES } from "./model.js";
+import { everyStart, replay } from "./rebalance.js";
 
 // Files for search engines and AI assistants, made from the same content as the page.
 // Text copies end in .md.txt so that any web server sends them as readable text instead of a download.
@@ -103,6 +104,35 @@ export function calculatorText({ lang, t, site, calculator, facts }) {
   ].join("\n\n") + "\n";
 }
 
+export function rebalancerText({ lang, t, site, rebalancer, history5y }) {
+  const r = t.rebalancer;
+  const { defaults, cost, assets } = rebalancer;
+  const options = { ...history5y, weights: Object.fromEntries(assets.map((a) => [a.symbol, a.weight])), amount: 1000, band: defaults.band, cost };
+  const rows = rebalancer.years.map((years) => {
+    const { value, held, difference } = replay({ ...options, years });
+    const starts = everyStart({ ...options, years });
+    return `| ${(years === 1 ? r.year : r.years).replace("{n}", years)} | $${Math.round(value)} | $${Math.round(held)} | ${(difference * 100).toFixed(1)}% | ${starts.count < 20 ? "–" : r.luckCount.replace("{better}", starts.better).replace("{count}", starts.count)} |`;
+  });
+  return [
+    `# ${r.title}`,
+    `Source: ${site.url}/${lang.path}rebalancer/`,
+    `> ${r.description}`,
+    r.intro,
+    r.never,
+    `## ${r.result}`,
+    r.textResult,
+    `| ${r.textHead.join(" | ")} |\n|---|---|---|---|---|\n${rows.join("\n")}`,
+    `## ${r.mix}`,
+    list(assets.map((a) => `${a.name} (${a.symbol}): ${a.weight}%`)),
+    `## ${t.calculator.howTitle}`,
+    list(r.how.map((h) => h.replace("{cost}", `${cost}%`))),
+    `## ${t.calculator.noteTitle}`,
+    r.note,
+    t.calculator.date.replace("{date}", history5y.dates.at(-1)),
+    `${t.calculator.sources}: ${rebalancer.sources.map((s) => `[${s.name}](${s.url})`).join(", ")}`,
+  ].join("\n\n") + "\n";
+}
+
 export function llmsText({ site, texts, history }) {
   const t = texts.en;
   const [date, value] = history.at(-1);
@@ -115,7 +145,7 @@ export function llmsText({ site, texts, history }) {
       "Token: none. Deposits: not accepted",
       "Status: early. Roadmap items are not available yet",
     ]),
-    `## Pages\n\n${list(site.languages.flatMap((l) => [`[${texts[l.code].title}](${site.url}/${textAddress(l)}): ${l.name}`, `[${texts[l.code].calculator.title}](${site.url}/${textAddress(l, "calculator/")}): ${l.name}`]))}`,
+    `## Pages\n\n${list(site.languages.flatMap((l) => [`[${texts[l.code].title}](${site.url}/${textAddress(l)}): ${l.name}`, `[${texts[l.code].calculator.title}](${site.url}/${textAddress(l, "calculator/")}): ${l.name}`, `[${texts[l.code].rebalancer.title}](${site.url}/${textAddress(l, "rebalancer/")}): ${l.name}`]))}`,
     `## Links\n\n${list(site.links.map((l) => `[${l.name}](${l.url})`))}`,
   ].join("\n\n") + "\n";
 }
