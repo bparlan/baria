@@ -15,6 +15,7 @@ function complete(node, base) {
   return node;
 }
 complete(document.body, location.href);
+for (const icon of document.querySelectorAll('link[rel~="icon"], link[rel="apple-touch-icon"]')) icon.href = icon.href;
 
 const pages = new Map();
 function page(url) {
