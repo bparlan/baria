@@ -53,30 +53,41 @@ Desteğini göstermek için cüzdanınla imza at. Ücretsizdir: gas ücreti ve i
 
 ## Kullandıklarımız ve desteklediklerimiz
 
-Hazinenin kullandığı veya tuttuğu, ya da uzun vadede izlediğimiz ağlar ve projeler. Ne yaptığını okumak için birini seç. Burada yer almaları ortaklık anlamına gelmez.
+BariaDAO’nun kullandığı, desteklediği veya izlediği ağlar ve projeler. Bir bakış seç ya da ne yaptığını okumak için bir projeye dokun. Burada yer almaları ortaklık anlamına gelmez.
 
 - [Bitcoin](https://bitcoin.org): Dijital altın
 - [Zcash](https://z.cash): Gizli dijital para
-- [USDC](https://www.circle.com/usdc): Dijital dolar
 - [Ethereum](https://ethereum.org): Takas ve mutabakat ağı
 - [Solana](https://solana.com): Hızlı bir işlem ağı
 - [NEAR](https://near.org): Blokzincirler arası işlem ağı
-- [Base](https://base.org): Ethereum üzerine kurulu düşük maliyetli ağ
 - [Arbitrum](https://arbitrum.io): Ethereum üzerine kurulu düşük maliyetli ağ
-- [Chainlink](https://chain.link): Piyasalar için veri sağlayıcısı
+- [Aptos](https://aptosnetwork.com): Hızlı bir işlem ağı
+- [Hyperliquid](https://hyperfoundation.org): Borç parayla işlem yapılan bir borsa
 - [Uniswap](https://uniswap.org): Borsa
+- [Pump.fun](https://pump.fun): Meme coin çıkarma sitesi
+- [Raydium](https://raydium.io): Solana üzerinde bir borsa
+- [Curve](https://curve.finance): Fiyatı birbirine yakın varlıkların borsası
+- [Aerodrome](https://aerodrome.finance): Base’deki ana borsa
 - [Aave](https://aave.com): Kredi bankası
 - [Morpho](https://morpho.org): Kredi altyapısı
 - [Ondo](https://ondo.finance): Blokzincirde tahvil ve hisse
-- [Aerodrome](https://aerodrome.finance): Base’deki ana borsa
-- [Curve](https://curve.finance): Fiyatı birbirine yakın varlıkların borsası
+- [Pendle](https://www.pendle.finance): Sabit ve gelecekteki getiriler pazarı
+- [Yield Basis](https://yieldbasis.com): Bitcoin ile işlem ücreti kazanma yolu
+- [Chainlink](https://chain.link): Piyasalar için veri sağlayıcısı
+- [Pyth](https://www.pyth.network): Piyasalar için fiyat verisi sağlayıcısı
+- [The Graph](https://thegraph.com): Blokzincir verisi için arama dizini
+- [Bittensor](https://bittensor.com): Yapay zekâ hizmetleri pazarı
+- [Pearl](https://pearlresearch.ai): Yapay zekâ bilgisayarlarıyla üretilen dijital para
+- [Render](https://rendernetwork.com): Grafik bilgisayarları pazarı
+- [Akash](https://akash.network): Bulut bilgisayarları pazarı
+- [Beam](https://onbeam.com): Oyunlar için bir ağ
+- [Helium](https://www.helium.com): Kullanıcılarının kurduğu kablosuz ağlar
+- [Bio Protocol](https://www.bio.xyz): Bilim için ortak finansman
+- [Metaplex](https://www.metaplex.com): Solana’da token oluşturma araçları
+- [Base](https://base.org): Ethereum üzerine kurulu düşük maliyetli ağ
 - [CoW Swap](https://cow.fi): En iyi işlemi arayan borsa
 - [YO](https://yo.xyz): İyi getiri arayan bir hizmet
 - [Safe](https://safe.global): Ortak cüzdan. BariaSAFE bunun üzerinde çalışır
-- [Render](https://rendernetwork.com): Grafik bilgisayarları pazarı
-- [Akash](https://akash.network): Bulut bilgisayarları pazarı
-- [The Graph](https://thegraph.com): Blokzincir verisi için arama dizini
-- [Bio Protocol](https://www.bio.xyz): Bilim için ortak finansman
 
 ## Yol haritası
 

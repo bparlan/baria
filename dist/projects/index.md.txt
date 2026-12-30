@@ -2,9 +2,45 @@
 
 Source: https://baria.bparlan.com/projects/
 
-> What each project in the BariaDAO portfolio does, what holding it gives you, how value reaches its token, and what can go wrong.
+> What each project on BariaDAO’s list does, what holding it gives you, how value reaches its token, and what can go wrong.
 
 These are the projects BariaDAO uses, holds or follows for the long term. Each one is explained the same way, so you can compare them.
+
+## Foundations
+
+Worth more than $5 billion and at least five years old.
+
+- Bitcoin
+- Zcash
+- Ethereum
+- Solana
+- Chainlink
+
+## Earners
+
+Over the last year, at least 2% of the market value went to holders, and last month kept that pace. Buying back and destroying tokens counts. New tokens can cancel this gain.
+
+- Hyperliquid
+- Uniswap
+- Pump.fun
+- Raydium
+- Curve
+- Aerodrome
+- Pendle
+- Yield Basis
+- Metaplex
+
+## Frontier
+
+AI, computing and science, chosen by hand. The youngest ideas and the highest risk.
+
+- Bittensor
+- Pearl
+- Render
+- Akash
+- Bio Protocol
+
+The three views are ways to read the list, not portfolios. Foundations and Earners follow a fixed rule and update every week, so projects can enter and leave. Aerodrome is placed by hand while it moves to a new token. “We watch” marks projects we study but do not support today.
 
 ## Money
 
@@ -21,13 +57,6 @@ These are the projects BariaDAO uses, holds or follows for the long term. Each o
 - What holding it gives you: The coin itself. You can send it with the amount and the addresses hidden. No income.
 - How value reaches the token: It has no income. Like Bitcoin, it can never have more than 21 million coins. Its value rests on people wanting private money.
 - Main risk: Rules against private coins can make it hard to buy and sell.
-
-### [USDC](https://www.circle.com/usdc) (USDC)
-
-- Works like: Digital dollars
-- What holding it gives you: A coin made to stay worth one dollar. The company Circle holds the reserves behind it.
-- How value reaches the token: It is not meant to grow. Circle earns the interest on the reserves; holders do not.
-- Main risk: It depends on one company and its banks. In March 2023 it fell below one dollar for a short time.
 
 ## Networks
 
@@ -52,13 +81,6 @@ These are the projects BariaDAO uses, holds or follows for the long term. Each o
 - How value reaches the token: Fees from trades between blockchains are used to buy NEAR. Stakers earn new tokens.
 - Main risk: The network itself earns little. Most of the income comes from one product.
 
-### [Base](https://base.org)
-
-- Works like: A low-cost network built on Ethereum
-- What holding it gives you: Nothing to hold. We found no official Base token. Be careful with coins sold under that name.
-- How value reaches the token: Users pay fees in ETH. Most of the income goes to Coinbase, the company that runs it.
-- Main risk: One company runs it and can change its rules.
-
 ### [Arbitrum](https://arbitrum.io) (ARB)
 
 - Works like: A low-cost network built on Ethereum
@@ -66,14 +88,21 @@ These are the projects BariaDAO uses, holds or follows for the long term. Each o
 - How value reaches the token: Fees go to a shared treasury. Holders vote on how it is used.
 - Main risk: New tokens still enter the market, and similar networks compete on price.
 
-## Finance
+### [Aptos](https://aptosnetwork.com) (APT)
 
-### [Chainlink](https://chain.link) (LINK)
+- Works like: A fast settlement network
+- What holding it gives you: It pays network fees, can be staked for rewards and gives votes.
+- How value reaches the token: All network fees are destroyed. Stakers earn new tokens.
+- Main risk: The fees destroyed are still small beside the new tokens, and many networks compete for the same users.
 
-- Works like: A data provider for markets
-- What holding it gives you: It can be staked for a reward when places are free. No vote and no direct share of income.
-- How value reaches the token: Income is used to buy LINK for a reserve. Stakers earn a separate reward, but places are limited.
-- Main risk: Many new tokens still enter the market.
+## Trading
+
+### [Hyperliquid](https://hyperfoundation.org) (HYPE)
+
+- Works like: An exchange for trading with borrowed money
+- What holding it gives you: It pays network fees, can be staked and gives votes. No direct payment.
+- How value reaches the token: Almost all trading fees are used to buy HYPE.
+- Main risk: Nearly all income comes from high-risk trading. Many tokens are not in circulation yet.
 
 ### [Uniswap](https://uniswap.org) (UNI)
 
@@ -81,6 +110,36 @@ These are the projects BariaDAO uses, holds or follows for the long term. Each o
 - What holding it gives you: Votes on the project’s rules, fees and treasury. No direct payment, but destroyed tokens make yours a larger share.
 - How value reaches the token: Part of the trading fees is used to destroy UNI.
 - Main risk: Traders can move to a cheaper exchange quickly.
+
+### [Pump.fun](https://pump.fun) (PUMP), we watch
+
+- Works like: A website for launching meme coins
+- What holding it gives you: No direct payment and no claim on the company.
+- How value reaches the token: About half of the income is used to buy and destroy PUMP.
+- Main risk: Meme coins often lose almost all their value. The company faces a lawsuit in the United States.
+
+### [Raydium](https://raydium.io) (RAY)
+
+- Works like: An exchange on Solana
+- What holding it gives you: No direct payment. Your token gains if purchases raise its price.
+- How value reaches the token: 12% of trading fees are used to buy RAY, which the project keeps at a public address.
+- Main risk: Income follows short-term trading on Solana and can fall within weeks.
+
+### [Curve](https://curve.finance) (CRV)
+
+- Works like: An exchange for assets with similar prices
+- What holding it gives you: Locked tokens give votes and a share of the fees.
+- How value reaches the token: Part of the trading fees is paid to holders who lock CRV.
+- Main risk: New tokens are still made every day, although fewer each year. Newer exchanges compete with it.
+
+### [Aerodrome](https://aerodrome.finance) (AERO)
+
+- Works like: The main exchange on Base
+- What holding it gives you: Locked tokens vote on which trading pools get rewards.
+- How value reaches the token: Trading fees go to holders who lock their tokens and vote.
+- Main risk: Many new tokens are made as rewards. In October 2026 it merged with Velodrome and began moving to a new token, so its figures are hard to compare.
+
+## Lending and yield
 
 ### [Aave](https://aave.com) (AAVE)
 
@@ -103,19 +162,111 @@ These are the projects BariaDAO uses, holds or follows for the long term. Each o
 - How value reaches the token: We found nothing that reaches the token today. Holders could vote to change that.
 - Main risk: The business can grow while the token earns nothing. About half of all tokens are still to be released.
 
-### [Aerodrome](https://aerodrome.finance) (AERO)
+### [Pendle](https://www.pendle.finance) (PENDLE)
 
-- Works like: The main exchange on Base
-- What holding it gives you: Locked tokens vote on which trading pools get rewards.
-- How value reaches the token: Trading fees go to holders who lock their tokens and vote.
-- Main risk: Many new tokens are made as rewards. In October 2026 it merged with Velodrome and began moving to a new token, so its figures are hard to compare.
+- Works like: A market for fixed and future yields
+- What holding it gives you: It can be staked for a share of the income.
+- How value reaches the token: Up to 80% of income is used to buy PENDLE for the people who stake it.
+- Main risk: Income falls when yields and trading fall, as it did in 2026.
 
-### [Curve](https://curve.finance) (CRV)
+### [Yield Basis](https://yieldbasis.com) (YB)
 
-- Works like: An exchange for assets with similar prices
+- Works like: A way to earn trading fees with bitcoin
 - What holding it gives you: Locked tokens give votes and a share of the fees.
-- How value reaches the token: Part of the trading fees is paid to holders who lock CRV.
-- Main risk: New tokens are still made every day, although fewer each year. Newer exchanges compete with it.
+- How value reaches the token: Part of the trading fees is paid to holders who lock YB.
+- Main risk: It works with borrowed money and depends on Curve. The number of tokens in circulation rose several times over in 2026.
+
+## Data
+
+### [Chainlink](https://chain.link) (LINK)
+
+- Works like: A data provider for markets
+- What holding it gives you: It can be staked for a reward when places are free. No vote and no direct share of income.
+- How value reaches the token: Income is used to buy LINK for a reserve. Stakers earn a separate reward, but places are limited.
+- Main risk: Many new tokens still enter the market.
+
+### [Pyth](https://www.pyth.network) (PYTH)
+
+- Works like: A price data provider for markets
+- What holding it gives you: Votes on the project. It can be staked to stand behind the data.
+- How value reaches the token: Each month, a third of the shared treasury is used to buy PYTH.
+- Main risk: Income is small beside its market value, and Chainlink is a strong competitor.
+
+### [The Graph](https://thegraph.com) (GRT)
+
+- Works like: A search index for blockchain data
+- What holding it gives you: It can be lent to data providers for a share of fees and rewards.
+- How value reaches the token: Apps pay for data, and 1% of these fees is destroyed.
+- Main risk: New tokens are made each year as rewards. Use may not grow enough to balance them.
+
+## AI and computing
+
+### [Bittensor](https://bittensor.com) (TAO)
+
+- Works like: A market for AI services
+- What holding it gives you: It can be staked for rewards and is used to back AI projects on the network.
+- How value reaches the token: Rewards are paid in new tokens. There can never be more than 21 million, and fewer are made every few years.
+- Main risk: Outside customers still pay little compared with the rewards the network gives out.
+
+### [Pearl](https://pearlresearch.ai) (PEARL)
+
+- Works like: Digital money mined with AI computers
+- What holding it gives you: The coin itself. No income.
+- How value reaches the token: It has no income. Its value rests on people wanting to hold it. There can never be more than 2.1 billion coins.
+- Main risk: It started in April 2026 and most coins are still to be mined. Whether the mining does useful AI work is disputed.
+
+### [Render](https://rendernetwork.com) (RENDER)
+
+- Works like: A marketplace for graphics computers
+- What holding it gives you: It pays for computing jobs and gives votes on changes.
+- How value reaches the token: Tokens used for payment are destroyed. New ones are made for the owners of the computers.
+- Main risk: If more tokens are made than destroyed, each one is worth less.
+
+### [Akash](https://akash.network) (AKT)
+
+- Works like: A marketplace for cloud computers
+- What holding it gives you: It can be staked for rewards and gives votes.
+- How value reaches the token: Users pay in dollars, and AKT is bought and destroyed for it. Some returns later as new tokens.
+- Main risk: It competes with some of the largest companies in the world.
+
+## Community and real world
+
+### [Beam](https://onbeam.com) (BEAM)
+
+- Works like: A network for games
+- What holding it gives you: It pays network fees and can be staked to help run the network.
+- How value reaches the token: We found no figures for income that reaches the token.
+- Main risk: It depends on games that people keep playing. We found few updates from 2026.
+
+### [Helium](https://www.helium.com) (HNT), we watch
+
+- Works like: Wireless networks built by their users
+- What holding it gives you: Votes, and it can be locked to support the network.
+- How value reaches the token: Phone companies pay for data, and HNT is destroyed for it.
+- Main risk: In January 2026 the project stopped using its income to buy HNT. New tokens are still made.
+
+### [Bio Protocol](https://www.bio.xyz) (BIO)
+
+- Works like: Shared funding for science
+- What holding it gives you: Votes, and a way to support research groups and join their early funding.
+- How value reaches the token: Its value rests on research that succeeds and earns money.
+- Main risk: Medical research is slow and often fails. This is one of the riskiest projects here.
+
+### [Metaplex](https://www.metaplex.com) (MPLX)
+
+- Works like: Tools for creating tokens on Solana
+- What holding it gives you: Votes on the project. No direct payment.
+- How value reaches the token: Half of the income is used to buy MPLX for a shared treasury.
+- Main risk: It is a small project, and its income fell sharply in 2026.
+
+## Tools we use
+
+### [Base](https://base.org)
+
+- Works like: A low-cost network built on Ethereum
+- What holding it gives you: Nothing to hold. We found no official Base token. Be careful with coins sold under that name.
+- How value reaches the token: Users pay fees in ETH. Most of the income goes to Coinbase, the company that runs it.
+- Main risk: One company runs it and can change its rules.
 
 ### [CoW Swap](https://cow.fi) (COW)
 
@@ -138,38 +289,8 @@ These are the projects BariaDAO uses, holds or follows for the long term. Each o
 - How value reaches the token: Stakers earn a reward, paid by the project’s own treasury for now.
 - Main risk: The wallet is free to use, and early in 2026 the project was not yet profitable.
 
-## Computing, data and science
-
-### [Render](https://rendernetwork.com) (RENDER)
-
-- Works like: A marketplace for graphics computers
-- What holding it gives you: It pays for computing jobs and gives votes on changes.
-- How value reaches the token: Tokens used for payment are destroyed. New ones are made for the owners of the computers.
-- Main risk: If more tokens are made than destroyed, each one is worth less.
-
-### [Akash](https://akash.network) (AKT)
-
-- Works like: A marketplace for cloud computers
-- What holding it gives you: It can be staked for rewards and gives votes.
-- How value reaches the token: Users pay in dollars, and AKT is bought and destroyed for it. Some returns later as new tokens.
-- Main risk: It competes with some of the largest companies in the world.
-
-### [The Graph](https://thegraph.com) (GRT)
-
-- Works like: A search index for blockchain data
-- What holding it gives you: It can be lent to data providers for a share of fees and rewards.
-- How value reaches the token: Apps pay for data, and 1% of these fees is destroyed.
-- Main risk: New tokens are made each year as rewards. Use may not grow enough to balance them.
-
-### [Bio Protocol](https://www.bio.xyz) (BIO)
-
-- Works like: Shared funding for science
-- What holding it gives you: Votes, and a way to support research groups and join their early funding.
-- How value reaches the token: Its value rests on research that succeeds and earns money.
-- Main risk: Medical research is slow and often fails. This is one of the riskiest projects here.
-
 ## Please read this
 
 Being here does not mean a partnership, and it is not a recommendation. BariaSAFE holds some of these tokens, so we are not neutral. This is information, not investment advice.
 
-Sources: [DefiLlama](https://defillama.com), [CoinGecko](https://www.coingecko.com), [The Block on Aero](https://theblock.co/news/defi/2026-10-21-aerodrome-velodrome-merge-aero-421514), [Akash](https://akash.network/roadmap/aep-76/), [Render](https://know.rendernetwork.com/basics/burn-mint-equilibrium), [The Graph](https://thegraph.com/docs/en/tokenomics), [Safe Foundation](https://safefoundation.org/blog/safe-launches-safenet-beta), [YO](https://docs.yo.xyz/user-guides/usdyo-token), [Curve](https://news.curve.finance/crv-emission-rate-gets-a-cut-as-programmed/), [Blockworks on Ondo](https://blockworks.com/token-transparency/filing/ondo)
+Sources: [DefiLlama](https://defillama.com), [CoinGecko](https://www.coingecko.com), [The Block on Aero](https://theblock.co/news/defi/2026-10-21-aerodrome-velodrome-merge-aero-421514), [Akash](https://akash.network/roadmap/aep-76/), [Render](https://know.rendernetwork.com/basics/burn-mint-equilibrium), [The Graph](https://thegraph.com/docs/en/tokenomics), [Safe Foundation](https://safefoundation.org/blog/safe-launches-safenet-beta), [YO](https://docs.yo.xyz/user-guides/usdyo-token), [Curve](https://news.curve.finance/crv-emission-rate-gets-a-cut-as-programmed/), [Blockworks on Ondo](https://blockworks.com/token-transparency/filing/ondo), [Raydium](https://docs.raydium.io/ray/ray-buybacks), [Pendle](https://investor.pendle.finance/), [Aptos](https://aptosnetwork.com/currents/aptos-tokenomics-update), [The Block on Pyth](https://www.theblock.co/news/business/2025-12-12-pyth-token-buyback-program-33-dao-treasury-monthly-pyth-purchases-382357), [Blockworks on Helium](https://blockworks.com/news/helium-potential-path-deflationary-tokenomics), [Blockworks on Metaplex](https://blockworks.com/api/investor-report/metaplex-token-holder-report-q3-2026/pdf), [FalconX on Bittensor](https://www.falconx.io/newsroom/state-of-bittensor-subnet-adoption-trends-network-mechanics-and-covenants-departure), [Elfa on Pearl](https://www.elfa.ai/research/pearl), [Binance Research on Yield Basis](https://www.binance.com/en-BH/research/projects/yield-basis), [Solana Compass on Pump.fun](https://solanacompass.com/news/federal-judge-clears-solana-labs-and-foundation-from-burwick-laws-class-action-lawsuit)

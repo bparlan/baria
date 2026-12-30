@@ -53,30 +53,41 @@ Source: https://baria.bparlan.com/el/
 
 ## Χρησιμοποιούμε και στηρίζουμε
 
-Δίκτυα και έργα που το ταμείο χρησιμοποιεί ή κρατά, ή που παρακολουθούμε μακροπρόθεσμα. Επιλέξτε ένα για να διαβάσετε τι κάνει. Η αναφορά τους δεν σημαίνει συνεργασία.
+Δίκτυα και έργα που η BariaDAO χρησιμοποιεί, στηρίζει ή παρακολουθεί. Επιλέξτε μια ματιά, ή ένα έργο για να διαβάσετε τι κάνει. Η αναφορά τους δεν σημαίνει συνεργασία.
 
 - [Bitcoin](https://bitcoin.org): Ψηφιακός χρυσός
 - [Zcash](https://z.cash): Ιδιωτικό ψηφιακό χρήμα
-- [USDC](https://www.circle.com/usdc): Ψηφιακά δολάρια
 - [Ethereum](https://ethereum.org): Δίκτυο διακανονισμού
 - [Solana](https://solana.com): Γρήγορο δίκτυο συναλλαγών
 - [NEAR](https://near.org): Δίκτυο για συναλλαγές ανάμεσα σε blockchain
-- [Base](https://base.org): Δίκτυο χαμηλού κόστους πάνω στο Ethereum
 - [Arbitrum](https://arbitrum.io): Δίκτυο χαμηλού κόστους πάνω στο Ethereum
-- [Chainlink](https://chain.link): Πάροχος δεδομένων για αγορές
+- [Aptos](https://aptosnetwork.com): Γρήγορο δίκτυο συναλλαγών
+- [Hyperliquid](https://hyperfoundation.org): Ανταλλακτήριο για συναλλαγές με δανεικά χρήματα
 - [Uniswap](https://uniswap.org): Ανταλλακτήριο
+- [Pump.fun](https://pump.fun): Ιστότοπος για την έκδοση meme coin
+- [Raydium](https://raydium.io): Ανταλλακτήριο στο Solana
+- [Curve](https://curve.finance): Ανταλλακτήριο για στοιχεία με παρόμοια τιμή
+- [Aerodrome](https://aerodrome.finance): Το κύριο ανταλλακτήριο της Base
 - [Aave](https://aave.com): Τράπεζα δανείων
 - [Morpho](https://morpho.org): Υποδομή δανεισμού
 - [Ondo](https://ondo.finance): Ομόλογα και μετοχές σε blockchain
-- [Aerodrome](https://aerodrome.finance): Το κύριο ανταλλακτήριο της Base
-- [Curve](https://curve.finance): Ανταλλακτήριο για στοιχεία με παρόμοια τιμή
+- [Pendle](https://www.pendle.finance): Αγορά για σταθερές και μελλοντικές αποδόσεις
+- [Yield Basis](https://yieldbasis.com): Τρόπος να κερδίζετε τέλη συναλλαγών με bitcoin
+- [Chainlink](https://chain.link): Πάροχος δεδομένων για αγορές
+- [Pyth](https://www.pyth.network): Πάροχος τιμών για τις αγορές
+- [The Graph](https://thegraph.com): Ευρετήριο αναζήτησης για δεδομένα blockchain
+- [Bittensor](https://bittensor.com): Αγορά υπηρεσιών τεχνητής νοημοσύνης
+- [Pearl](https://pearlresearch.ai): Ψηφιακό χρήμα που εξορύσσεται με υπολογιστές τεχνητής νοημοσύνης
+- [Render](https://rendernetwork.com): Αγορά για υπολογιστές γραφικών
+- [Akash](https://akash.network): Αγορά για υπολογιστές cloud
+- [Beam](https://onbeam.com): Δίκτυο για παιχνίδια
+- [Helium](https://www.helium.com): Ασύρματα δίκτυα που χτίζουν οι χρήστες τους
+- [Bio Protocol](https://www.bio.xyz): Κοινή χρηματοδότηση για την επιστήμη
+- [Metaplex](https://www.metaplex.com): Εργαλεία για δημιουργία token στο Solana
+- [Base](https://base.org): Δίκτυο χαμηλού κόστους πάνω στο Ethereum
 - [CoW Swap](https://cow.fi): Ανταλλακτήριο που ψάχνει την καλύτερη συναλλαγή
 - [YO](https://yo.xyz): Υπηρεσία που αναζητά καλές αποδόσεις
 - [Safe](https://safe.global): Κοινό πορτοφόλι. Σε αυτό λειτουργεί το BariaSAFE
-- [Render](https://rendernetwork.com): Αγορά για υπολογιστές γραφικών
-- [Akash](https://akash.network): Αγορά για υπολογιστές cloud
-- [The Graph](https://thegraph.com): Ευρετήριο αναζήτησης για δεδομένα blockchain
-- [Bio Protocol](https://www.bio.xyz): Κοινή χρηματοδότηση για την επιστήμη
 
 ## Οδικός χάρτης
 

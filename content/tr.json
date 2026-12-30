@@ -73,7 +73,7 @@
   },
   "protocols": {
     "title": "Kullandıklarımız ve desteklediklerimiz",
-    "body": "Hazinenin kullandığı veya tuttuğu, ya da uzun vadede izlediğimiz ağlar ve projeler. Ne yaptığını okumak için birini seç. Burada yer almaları ortaklık anlamına gelmez.",
+    "body": "BariaDAO’nun kullandığı, desteklediği veya izlediği ağlar ve projeler. Bir bakış seç ya da ne yaptığını okumak için bir projeye dokun. Burada yer almaları ortaklık anlamına gelmez.",
     "button": "Tüm projelerin açıklaması"
   },
   "calculator": {
@@ -353,7 +353,7 @@
   },
   "projects": {
     "title": "Kullandığımız ve Desteklediğimiz Projeler | BariaDAO",
-    "description": "BariaDAO portföyündeki her proje ne yapar, tutmak sana ne sağlar, değer tokena nasıl ulaşır ve ne ters gidebilir.",
+    "description": "BariaDAO listesindeki her proje ne yapar, tutmak sana ne sağlar, değer tokena nasıl ulaşır ve ne ters gidebilir.",
     "h1": "Projeler",
     "subtitle": "Ne yaparlar ve tutmak sana ne sağlar",
     "intro": "Bunlar BariaDAO’nun kullandığı, tuttuğu veya uzun vadede izlediği projeler. Karşılaştırabilmen için her biri aynı şekilde anlatılıyor.",
@@ -361,26 +361,42 @@
     "groups": {
       "money": "Para",
       "networks": "Ağlar",
-      "finance": "Finans",
-      "computing": "Bilgi işlem, veri ve bilim"
+      "trading": "Alım satım",
+      "lending": "Borç verme ve getiri",
+      "data": "Veri",
+      "computing": "Yapay zekâ ve bilgi işlem",
+      "community": "Topluluk ve gerçek dünya",
+      "tools": "Kullandığımız araçlar"
     },
     "noData": "veri yok",
     "company": "Şirketin geliri",
     "migrating": "yeni tokena geçiyor",
     "noToken": "tokenı yok",
-    "dataNote": "Gelirler son 12 aya aittir. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.",
+    "dataNote": "Gelirler son 12 aya aittir. Yanındaki yüzde, bunu piyasa değeriyle karşılaştırır. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.",
+    "toolsBody": "BariaSAFE’in üzerinde çalıştığı veya işlem yaptığı hizmetler.",
+    "watch": "izliyoruz",
+    "young": "bir yaşından küçük",
+    "watchNote": "“İzliyoruz” işareti, incelediğimiz ama bugün desteklemediğimiz projeleri gösterir.",
+    "views": {
+      "label": "Listeye bak",
+      "all": "Tümü",
+      "foundations": "Temeller",
+      "earners": "Gelir getirenler",
+      "frontier": "Öncüler"
+    },
+    "rules": {
+      "all": "Tek liste, üç bakış. Bir proje birden fazla bakışta yer alabilir veya hiçbirinde olmayabilir.",
+      "foundations": "Değeri 5 milyar doların üzerinde ve en az beş yaşında.",
+      "earners": "Son bir yılda piyasa değerinin en az %2’si token sahiplerine gitti ve geçen ay da aynı hızda sürdü. Tokenların geri alınması ve yok edilmesi de sayılır. Yeni tokenlar bu kazancı silebilir.",
+      "frontier": "Yapay zekâ, bilgi işlem ve bilim; elle seçildi. En genç fikirler ve en yüksek risk."
+    },
+    "viewsNote": "Bu üç bakış listeyi okumanın yollarıdır, portföy değildir. Temeller ve Gelir getirenler sabit bir kurala uyar ve her hafta güncellenir; projeler girip çıkabilir. Aerodrome, yeni tokena geçerken elle yerleştirildi.",
     "info": {
       "zcash": {
         "role": "Gizli dijital para",
         "owns": "Yalnızca coin. Tutarı ve adresleri gizleyerek gönderebilirsin. Geliri yoktur.",
         "route": "Geliri yoktur. Bitcoin gibi en fazla 21 milyon adet olabilir. Değeri, insanların gizli para istemesine dayanır.",
         "risk": "Gizli coinlere karşı kurallar, alıp satmayı zorlaştırabilir."
-      },
-      "usdc": {
-        "role": "Dijital dolar",
-        "owns": "Bir dolar değerinde kalmak için yapılmış bir coin. Karşılığındaki rezervleri Circle şirketi tutar.",
-        "route": "Büyümesi amaçlanmaz. Rezervlerin faizini Circle kazanır, tutanlar kazanmaz.",
-        "risk": "Tek bir şirkete ve onun bankalarına bağlıdır. Mart 2023’te kısa süre bir doların altına düştü."
       },
       "solana": {
         "role": "Hızlı bir işlem ağı",
@@ -465,6 +481,78 @@
         "owns": "Oy hakkı ve araştırma gruplarını destekleyip erken finansmanlarına katılma yolu.",
         "route": "Değeri, başarılı olan ve para kazanan araştırmalara dayanır.",
         "risk": "Tıbbi araştırma yavaştır ve sık sık başarısız olur. Buradaki en riskli projelerden biridir."
+      },
+      "hyperliquid": {
+        "role": "Borç parayla işlem yapılan bir borsa",
+        "owns": "Ağ ücretlerini öder, stake edilebilir ve oy hakkı verir. Doğrudan ödeme yoktur.",
+        "route": "İşlem ücretlerinin neredeyse tamamıyla HYPE satın alınır.",
+        "risk": "Gelirin neredeyse tamamı yüksek riskli işlemlerden gelir. Çok sayıda token henüz dolaşımda değil."
+      },
+      "bittensor": {
+        "role": "Yapay zekâ hizmetleri pazarı",
+        "owns": "Ödül için stake edilebilir ve ağdaki yapay zekâ projelerini desteklemek için kullanılır.",
+        "route": "Ödüller yeni tokenlarla ödenir. En fazla 21 milyon adet olabilir ve birkaç yılda bir daha az üretilir.",
+        "risk": "Dışarıdan gelen müşteriler, ağın dağıttığı ödüllere göre hâlâ az ödüyor."
+      },
+      "pearl": {
+        "role": "Yapay zekâ bilgisayarlarıyla üretilen dijital para",
+        "owns": "Yalnızca coin. Geliri yoktur.",
+        "route": "Geliri yoktur. Değeri, insanların onu tutmak istemesine dayanır. En fazla 2,1 milyar adet olabilir.",
+        "risk": "Nisan 2026’da başladı ve coinlerin çoğu henüz üretilmedi. Madenciliğin yararlı bir yapay zekâ işi yapıp yapmadığı tartışmalı."
+      },
+      "aptos": {
+        "role": "Hızlı bir işlem ağı",
+        "owns": "Ağ ücretlerini öder, ödül için stake edilebilir ve oy hakkı verir.",
+        "route": "Ağ ücretlerinin tamamı yok edilir. Stake edenler yeni token kazanır.",
+        "risk": "Yok edilen ücretler yeni tokenların yanında hâlâ küçük ve birçok ağ aynı kullanıcılar için yarışıyor."
+      },
+      "raydium": {
+        "role": "Solana üzerinde bir borsa",
+        "owns": "Doğrudan ödeme yoktur. Alımlar fiyatı yükseltirse tokenın değer kazanır.",
+        "route": "İşlem ücretlerinin %12’siyle RAY satın alınır; proje bunları herkese açık bir adreste tutar.",
+        "risk": "Geliri Solana’daki kısa vadeli işlemlere bağlıdır ve haftalar içinde düşebilir."
+      },
+      "pyth": {
+        "role": "Piyasalar için fiyat verisi sağlayıcısı",
+        "owns": "Proje için oy hakkı. Verinin arkasında durmak için stake edilebilir.",
+        "route": "Her ay ortak hazinenin üçte biriyle PYTH satın alınır.",
+        "risk": "Geliri piyasa değerinin yanında küçük ve Chainlink güçlü bir rakip."
+      },
+      "pendle": {
+        "role": "Sabit ve gelecekteki getiriler pazarı",
+        "owns": "Gelirden pay almak için stake edilebilir.",
+        "route": "Gelirin en fazla %80’iyle, stake edenler için PENDLE satın alınır.",
+        "risk": "Getiriler ve işlemler azaldığında geliri de düşer; 2026’da böyle oldu."
+      },
+      "beam": {
+        "role": "Oyunlar için bir ağ",
+        "owns": "Ağ ücretlerini öder ve ağın çalışmasına yardım etmek için stake edilebilir.",
+        "route": "Tokena ulaşan gelir için bir rakam bulamadık.",
+        "risk": "İnsanların oynamaya devam ettiği oyunlara bağlıdır. 2026’dan az sayıda haber bulduk."
+      },
+      "yieldbasis": {
+        "role": "Bitcoin ile işlem ücreti kazanma yolu",
+        "owns": "Kilitlenen tokenlar oy hakkı ve ücretlerden pay verir.",
+        "route": "İşlem ücretlerinin bir kısmı YB kilitleyenlere ödenir.",
+        "risk": "Borç parayla çalışır ve Curve’e bağlıdır. Dolaşımdaki token sayısı 2026’da birkaç katına çıktı."
+      },
+      "metaplex": {
+        "role": "Solana’da token oluşturma araçları",
+        "owns": "Proje için oy hakkı. Doğrudan ödeme yoktur.",
+        "route": "Gelirin yarısıyla ortak hazine için MPLX satın alınır.",
+        "risk": "Küçük bir proje ve geliri 2026’da sert düştü."
+      },
+      "helium": {
+        "role": "Kullanıcılarının kurduğu kablosuz ağlar",
+        "owns": "Oy hakkı verir ve ağı desteklemek için kilitlenebilir.",
+        "route": "Telefon şirketleri veri için öder ve karşılığında HNT yok edilir.",
+        "risk": "Proje Ocak 2026’da geliriyle HNT almayı bıraktı. Hâlâ yeni token üretiliyor."
+      },
+      "pump": {
+        "role": "Meme coin çıkarma sitesi",
+        "owns": "Doğrudan ödeme yoktur ve şirket üzerinde hak vermez.",
+        "route": "Gelirin yaklaşık yarısıyla PUMP satın alınır ve yok edilir.",
+        "risk": "Meme coinler çoğu zaman değerinin neredeyse tamamını kaybeder. Şirkete karşı ABD’de bir dava sürüyor."
       }
     }
   },

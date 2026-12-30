@@ -9,7 +9,7 @@ The site at [baria.bparlan.com](https://baria.bparlan.com), in English, Turkish 
 - `content/en.json`, `content/tr.json`, `content/el.json`: all text, one file per language with the same keys.
 - `content/site.json`: treasury address, tokens, signers, the support statement and contact links.
 - `content/calculator.json`: projects, futures, staking rates and bank targets for `/calculator/`.
-- `content/glossary.json`: the projects on `/projects/` and in the logo wall; `content/glossary-facts.json` holds their figures (`npm run glossary`). Texts are in the language files.
+- `content/glossary.json`: the projects on `/projects/` and in the logo wall, the tools we use, the "watch" marks and the rules of the three views. Aerodrome is added to Earners by hand while its market value cannot be measured; `content/glossary-facts.json` holds their figures (`npm run glossary`). Texts are in the language files.
 - `content/rebalancer.json`: the starting mix, limits and trading cost for `/rebalancer/`. The ten techniques are in `src/rebalance.js`. `content/prices.json` holds six years of daily prices (`npm run prices`).
 - `content/projects.json`: today's prices, supply and income of those projects. Generated, do not edit by hand.
 - `content/history.json`: weekly treasury value for the chart. Generated, do not edit by hand.

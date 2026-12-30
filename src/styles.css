@@ -177,6 +177,31 @@ th:first-child, td:first-child { padding-left: 0; text-align: left; }
 .logos li { width: 104px; }
 .logos a { display: grid; justify-items: center; gap: 8px; padding: 14px 2px; font-size: 14px; font-weight: 500; text-decoration: none; }
 .logos a:hover { text-decoration: underline; }
+.logos span { text-align: center; }
+.logos small { display: block; font-size: 12px; font-weight: 300; }
+.logos li { transition: opacity 0.6s; }
+.logos .out { opacity: 0.16; }
+.logos .out:is(:hover, :focus-within) { opacity: 1; }
+.wall h3 { margin-top: 28px; }
+.wall h3 + .logos { margin-top: 6px; }
+/* One frame split into four: the chosen view is the filled part. */
+.views { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 720px; margin: 28px auto 0; border: var(--line); }
+.views[hidden] { display: none; }
+.views button { padding-inline: 6px; border: 0; }
+.views button + button { border-left: var(--line); }
+.views button:hover { background: transparent; color: inherit; text-decoration: underline; text-underline-offset: 4px; }
+.views [aria-pressed="true"], .views [aria-pressed="true"]:hover { background: var(--ink); color: var(--paper); text-decoration: none; }
+.rule { max-width: 640px; min-height: 4.6em; margin: 18px auto 0; font-size: 16px; font-weight: 300; }
+.rule + .logos { margin-top: 8px; }
+@media (max-width: 640px) {
+  .views { grid-template-columns: 1fr 1fr; }
+  .views button:nth-child(3) { border-left: 0; }
+  .views button:nth-child(n + 3) { border-top: var(--line); }
+  .rule { min-height: 11.5em; }
+}
+.tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.project .tags { margin: -4px 0 14px; font-size: 13px; font-weight: 500; }
+.tags span { padding: 1px 9px; border: var(--line); }
 
 .roadmap { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); }
 .heading { grid-column: 1 / -1; padding: 28px 0 8px; text-align: center; }
@@ -247,7 +272,7 @@ fieldset legend { grid-column: 1 / -1; }
 .project b { font-weight: 600; }
 .project dl { margin: 16px 0; font-size: 15px; font-weight: 300; }
 .project dl div { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 6px 0; border-bottom: var(--line); }
-.project dd { flex: none; font-weight: 500; }
+.project dd { max-width: 60%; font-weight: 500; text-align: right; }
 .how { padding-left: 20px; list-style: square; text-align: left; font-size: 17px; font-weight: 300; }
 ol.how { list-style: decimal; }
 .how li { margin-bottom: 8px; }
@@ -348,6 +373,6 @@ html { scroll-behavior: smooth; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .to-top, .to-top svg { transition: none; }
+  .to-top, .to-top svg, .logos li { transition: none; }
   .to-top.show::before { animation: none; }
 }

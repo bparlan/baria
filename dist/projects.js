@@ -1,4 +1,6 @@
-// Browser logic for /projects/: only the moving drawing and the edge light.
-import { startStudies } from "./visuals.js?v=56ca1b8f";
+// Browser logic for /projects/: the moving drawing, the edge light and the three views.
+import { startStudies } from "./visuals.js?v=d01f9eb5";
+import { startWall } from "./wall.js?v=d01f9eb5";
 
 startStudies();
+startWall();

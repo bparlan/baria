@@ -1,5 +1,6 @@
 // View layer: turns one language file + site.json into a full HTML page.
 import { textAddress } from "./discovery.mjs";
+import { wall } from "./wall.mjs";
 
 export const esc = (s) =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -119,7 +120,7 @@ ${body}
 // One study for each roadmap item, in the same order in every language.
 const ROADMAP = ["needles", "ridges", "seeds", "pendulum", "voices", "realm"];
 
-export function renderPage({ lang, t, site, history, brands, glossary, icons, version }) {
+export function renderPage({ lang, t, site, history, brands, glossary, glossaryFacts, facts, icons, version }) {
   const [snapshotDate, snapshotValue] = history.at(-1);
   const snapshot = t.safe.snapshot.replace("{date}", longDate(lang, snapshotDate));
   const { safe, support } = site;
@@ -202,12 +203,7 @@ export function renderPage({ lang, t, site, history, brands, glossary, icons, ve
     <section class="box wide">
       <h2>${esc(t.protocols.title)}</h2>
       <p>${esc(t.protocols.body)}</p>
-      <ul class="logos">
-${glossary.groups
-  .flatMap((group) => group.projects)
-  .map((key) => `        <li><a href="./projects/#${key}">${logo(root, glossary.projects[key].logo, 40, glossary.projects[key].dark)}<span>${esc(glossary.projects[key].name)}</span></a></li>`)
-  .join("\n")}
-      </ul>
+${wall({ t, data: { glossary, glossaryFacts, facts }, root, base: "./projects/", size: 40 })}
       <p class="actions"><a class="button" href="./projects/">${esc(t.protocols.button)}</a></p>
     </section>
 

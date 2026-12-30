@@ -1,23 +1,31 @@
 {
   "groups": [
-    { "key": "money", "projects": ["bitcoin", "zcash", "usdc"] },
-    { "key": "networks", "projects": ["ethereum", "solana", "near", "base", "arbitrum"] },
-    { "key": "finance", "projects": ["chainlink", "uniswap", "aave", "morpho", "ondo", "aerodrome", "curve", "cowswap", "yo", "safe"] },
-    { "key": "computing", "projects": ["render", "akash", "graph", "bio"] }
+    { "key": "money", "projects": ["bitcoin", "zcash"] },
+    { "key": "networks", "projects": ["ethereum", "solana", "near", "arbitrum", "aptos"] },
+    { "key": "trading", "projects": ["hyperliquid", "uniswap", "pump", "raydium", "curve", "aerodrome"] },
+    { "key": "lending", "projects": ["aave", "morpho", "ondo", "pendle", "yieldbasis"] },
+    { "key": "data", "projects": ["chainlink", "pyth", "graph"] },
+    { "key": "computing", "projects": ["bittensor", "pearl", "render", "akash"] },
+    { "key": "community", "projects": ["beam", "helium", "bio", "metaplex"] }
   ],
+  "tools": ["base", "cowswap", "yo", "safe"],
+  "views": {
+    "foundations": { "minValue": 5000000000, "minYears": 5},
+    "earners": { "minPaid": 2, "also": ["aerodrome"] },
+    "frontier": ["bittensor", "pearl", "render", "akash", "bio"]
+  },
   "projects": {
-    "bitcoin": { "name": "Bitcoin", "symbol": "BTC", "logo": "BTC.svg", "url": "https://bitcoin.org", "calculator": true },
-    "zcash": { "name": "Zcash", "symbol": "ZEC", "logo": "ZEC.svg", "url": "https://z.cash", "id": "zcash" },
-    "usdc": { "name": "USDC", "symbol": "USDC", "logo": "USDC.svg", "url": "https://www.circle.com/usdc", "id": "usd-coin", "stable": true },
-    "ethereum": { "name": "Ethereum", "symbol": "ETH", "logo": "ETH.svg", "url": "https://ethereum.org", "calculator": true },
-    "solana": { "name": "Solana", "symbol": "SOL", "logo": "SOL.svg", "url": "https://solana.com", "id": "solana", "fees": ["solana"] },
-    "near": { "name": "NEAR", "symbol": "NEAR", "logo": "NEAR.svg", "url": "https://near.org", "id": "near", "fees": ["near", "near-intents"] },
+    "bitcoin": { "name": "Bitcoin", "symbol": "BTC", "logo": "BTC.svg", "url": "https://bitcoin.org", "calculator": true, "since": 2009},
+    "zcash": { "name": "Zcash", "symbol": "ZEC", "logo": "ZEC.svg", "url": "https://z.cash", "id": "zcash", "since": 2016},
+    "ethereum": { "name": "Ethereum", "symbol": "ETH", "logo": "ETH.svg", "url": "https://ethereum.org", "calculator": true, "since": 2015, "fees": ["ethereum"] },
+    "solana": { "name": "Solana", "symbol": "SOL", "logo": "SOL.svg", "url": "https://solana.com", "id": "solana", "fees": ["solana"], "since": 2020},
+    "near": { "name": "NEAR", "symbol": "NEAR", "logo": "NEAR.svg", "url": "https://near.org", "id": "near", "fees": ["near", "near-intents"], "since": 2020},
     "base": { "name": "Base", "logo": "base.svg", "url": "https://base.org", "fees": ["base"] },
     "arbitrum": { "name": "Arbitrum", "symbol": "ARB", "logo": "arbitrum.svg", "url": "https://arbitrum.io", "id": "arbitrum", "fees": ["arbitrum"] },
-    "chainlink": { "name": "Chainlink", "symbol": "LINK", "logo": "LINK.svg", "url": "https://chain.link", "calculator": true },
-    "uniswap": { "name": "Uniswap", "symbol": "UNI", "logo": "UNI.svg", "url": "https://uniswap.org", "calculator": true },
-    "aave": { "name": "Aave", "symbol": "AAVE", "logo": "AAVE.svg", "url": "https://aave.com", "calculator": true },
-    "morpho": { "name": "Morpho", "symbol": "MORPHO", "logo": "MORPHO.png", "url": "https://morpho.org", "calculator": true },
+    "chainlink": { "name": "Chainlink", "symbol": "LINK", "logo": "LINK.svg", "url": "https://chain.link", "calculator": true, "since": 2017, "fees": ["chainlink-staking"] },
+    "uniswap": { "name": "Uniswap", "symbol": "UNI", "logo": "UNI.svg", "url": "https://uniswap.org", "calculator": true, "since": 2020, "fees": ["uniswap-v2", "uniswap-v3", "uniswap-v4"] },
+    "aave": { "name": "Aave", "symbol": "AAVE", "logo": "AAVE.svg", "url": "https://aave.com", "calculator": true, "since": 2020, "fees": ["aave-v2", "aave-v3", "aave-v4"] },
+    "morpho": { "name": "Morpho", "symbol": "MORPHO", "logo": "MORPHO.png", "url": "https://morpho.org", "calculator": true, "fees": ["morpho-blue"] },
     "ondo": { "name": "Ondo", "symbol": "ONDO", "logo": "ONDO.png", "dark": true, "url": "https://ondo.finance", "id": "ondo-finance", "fees": ["ondo-yield-assets", "ondo-global-markets"] },
     "aerodrome": { "name": "Aerodrome", "symbol": "AERO", "logo": "AERO.svg", "url": "https://aerodrome.finance", "fees": ["aerodrome-v1", "aerodrome-slipstream", "aero-basic", "aero-slipstream"] },
     "curve": { "name": "Curve", "symbol": "CRV", "logo": "CRV.svg", "url": "https://curve.finance", "id": "curve-dao-token", "fees": ["curve-dex"] },
@@ -27,7 +35,19 @@
     "render": { "name": "Render", "symbol": "RENDER", "logo": "RENDER.svg", "url": "https://rendernetwork.com", "id": "render-token", "fees": ["render-network-bme"] },
     "akash": { "name": "Akash", "symbol": "AKT", "logo": "AKT.svg", "url": "https://akash.network", "id": "akash-network" },
     "graph": { "name": "The Graph", "symbol": "GRT", "logo": "GRT.svg", "url": "https://thegraph.com", "id": "the-graph" },
-    "bio": { "name": "Bio Protocol", "symbol": "BIO", "logo": "BIO.png", "url": "https://www.bio.xyz", "id": "bio-protocol" }
+    "bio": { "name": "Bio Protocol", "symbol": "BIO", "logo": "BIO.png", "url": "https://www.bio.xyz", "id": "bio-protocol" },
+    "hyperliquid": { "name": "Hyperliquid", "symbol": "HYPE", "logo": "HYPE.png", "url": "https://hyperfoundation.org", "id": "hyperliquid", "since": 2024, "fees": ["hyperliquid-perps", "hyperliquid-spot-orderbook", "hyperliquid-l1", "hyperliquid-outcomes"] },
+    "bittensor": { "name": "Bittensor", "symbol": "TAO", "logo": "TAO.png", "dark": true, "url": "https://bittensor.com", "id": "bittensor", "since": 2021},
+    "pearl": { "name": "Pearl", "symbol": "PEARL", "logo": "PEARL.png", "dark": true, "url": "https://pearlresearch.ai", "id": "pearl-2", "since": 2026},
+    "aptos": { "name": "Aptos", "symbol": "APT", "logo": "APT.png", "url": "https://aptosnetwork.com", "id": "aptos", "since": 2022, "fees": ["aptos"] },
+    "raydium": { "name": "Raydium", "symbol": "RAY", "logo": "RAY.svg", "url": "https://raydium.io", "id": "raydium", "since": 2021, "fees": ["raydium-amm", "raydium-pool-creation"] },
+    "pyth": { "name": "Pyth", "symbol": "PYTH", "logo": "PYTH.svg", "dark": true, "url": "https://www.pyth.network", "id": "pyth-network", "since": 2023, "fees": ["pyth-core", "pyth-pro"] },
+    "pendle": { "name": "Pendle", "symbol": "PENDLE", "logo": "PENDLE.png", "url": "https://www.pendle.finance", "id": "pendle", "since": 2021, "fees": ["pendle-v2"] },
+    "beam": { "name": "Beam", "symbol": "BEAM", "logo": "BEAM.png", "url": "https://onbeam.com", "id": "beam-2", "since": 2023},
+    "yieldbasis": { "name": "Yield Basis", "symbol": "YB", "logo": "YB.png", "dark": true, "url": "https://yieldbasis.com", "id": "yield-basis", "since": 2025, "fees": ["yield-basis"] },
+    "metaplex": { "name": "Metaplex", "symbol": "MPLX", "logo": "MPLX.svg", "url": "https://www.metaplex.com", "id": "metaplex", "since": 2022, "fees": ["metaplex"] },
+    "helium": { "name": "Helium", "symbol": "HNT", "logo": "HNT.png", "url": "https://www.helium.com", "id": "helium", "since": 2019, "watch": true },
+    "pump": { "name": "Pump.fun", "symbol": "PUMP", "logo": "PUMP.png", "url": "https://pump.fun", "id": "pump-fun", "since": 2025, "fees": ["pump.fun", "pumpswap", "pump.fun-mobile-app", "pump.fun-perps"], "watch": true }
   },
   "sources": [
     { "name": "DefiLlama", "url": "https://defillama.com" },
@@ -39,6 +59,16 @@
     { "name": "Safe Foundation", "url": "https://safefoundation.org/blog/safe-launches-safenet-beta" },
     { "name": "YO", "url": "https://docs.yo.xyz/user-guides/usdyo-token" },
     { "name": "Curve", "url": "https://news.curve.finance/crv-emission-rate-gets-a-cut-as-programmed/" },
-    { "name": "Blockworks on Ondo", "url": "https://blockworks.com/token-transparency/filing/ondo" }
+    { "name": "Blockworks on Ondo", "url": "https://blockworks.com/token-transparency/filing/ondo" },
+    { "name": "Raydium", "url": "https://docs.raydium.io/ray/ray-buybacks" },
+    { "name": "Pendle", "url": "https://investor.pendle.finance/" },
+    { "name": "Aptos", "url": "https://aptosnetwork.com/currents/aptos-tokenomics-update" },
+    { "name": "The Block on Pyth", "url": "https://www.theblock.co/news/business/2025-12-12-pyth-token-buyback-program-33-dao-treasury-monthly-pyth-purchases-382357" },
+    { "name": "Blockworks on Helium", "url": "https://blockworks.com/news/helium-potential-path-deflationary-tokenomics" },
+    { "name": "Blockworks on Metaplex", "url": "https://blockworks.com/api/investor-report/metaplex-token-holder-report-q3-2026/pdf" },
+    { "name": "FalconX on Bittensor", "url": "https://www.falconx.io/newsroom/state-of-bittensor-subnet-adoption-trends-network-mechanics-and-covenants-departure" },
+    { "name": "Elfa on Pearl", "url": "https://www.elfa.ai/research/pearl" },
+    { "name": "Binance Research on Yield Basis", "url": "https://www.binance.com/en-BH/research/projects/yield-basis" },
+    { "name": "Solana Compass on Pump.fun", "url": "https://solanacompass.com/news/federal-judge-clears-solana-labs-and-foundation-from-burwick-laws-class-action-lawsuit" }
   ]
 }

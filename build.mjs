@@ -30,7 +30,7 @@ const svgs = (dir) =>
   );
 const brands = json("content/brands.json");
 const icons = svgs("src/icons/");
-const scripts = ["app.js", "brand.js", "calculator.js", "chart.js", "eas.js", "model.js", "newsletter.js", "projects.js", "rebalance.js", "rebalancer.js", "support.js", "top.js", "visuals.js"];
+const scripts = ["app.js", "brand.js", "calculator.js", "chart.js", "eas.js", "model.js", "newsletter.js", "projects.js", "rebalance.js", "rebalancer.js", "support.js", "top.js", "visuals.js", "wall.js"];
 // Changes whenever the script or styles change, so caches never serve an old copy.
 const version = createHash("sha256").update([...scripts, "styles.css"].map((f) => text(`src/${f}`)).join("")).digest("hex").slice(0, 8);
 
@@ -38,7 +38,7 @@ rmSync(here("dist/"), { recursive: true, force: true });
 const texts = Object.fromEntries(site.languages.map((l) => [l.code, json(`content/${l.code}.json`)]));
 for (const lang of site.languages) {
   mkdirSync(here(`dist/${lang.path}calculator/`), { recursive: true });
-  writeFileSync(here(`dist/${lang.path}index.html`), renderPage({ lang, t: texts[lang.code], site, history, brands, glossary, icons, version }));
+  writeFileSync(here(`dist/${lang.path}index.html`), renderPage({ lang, t: texts[lang.code], site, history, brands, glossary, glossaryFacts, facts, icons, version }));
   mkdirSync(here(`dist/${lang.path}projects/`), { recursive: true });
   writeFileSync(here(`dist/${lang.path}projects/index.html`), renderProjects({ lang, t: texts[lang.code], site, glossary, glossaryFacts, facts, icons, version }));
   mkdirSync(here(`dist/${lang.path}rebalancer/`), { recursive: true });

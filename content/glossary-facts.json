@@ -2,28 +2,22 @@
   "date": "2026-12-30",
   "facts": {
     "zcash": {
-      "marketCap": 14912382861,
+      "marketCap": 16188418566,
       "supplyGrowth": 3.7,
       "revenue": null,
       "toHolders": null
     },
-    "usdc": {
-      "marketCap": 69107156814,
-      "supplyGrowth": null,
-      "revenue": null,
-      "toHolders": null
-    },
     "solana": {
-      "marketCap": 35455351617,
+      "marketCap": 35746581566,
       "supplyGrowth": 6,
       "revenue": 22549081,
       "toHolders": 22549081
     },
     "near": {
-      "marketCap": 3041393822,
+      "marketCap": 3208804799,
       "supplyGrowth": 2.5,
-      "revenue": 12687386,
-      "toHolders": 11859884
+      "revenue": 12690504,
+      "toHolders": 11863002
     },
     "base": {
       "marketCap": null,
@@ -32,13 +26,13 @@
       "toHolders": null
     },
     "arbitrum": {
-      "marketCap": 680464807,
+      "marketCap": 696337729,
       "supplyGrowth": 25.9,
       "revenue": 5987063,
       "toHolders": null
     },
     "ondo": {
-      "marketCap": 708371965,
+      "marketCap": 710220368,
       "supplyGrowth": 54,
       "revenue": 96933,
       "toHolders": 0
@@ -50,13 +44,13 @@
       "toHolders": 81581429
     },
     "curve": {
-      "marketCap": 206952612,
+      "marketCap": 216268235,
       "supplyGrowth": 9.6,
-      "revenue": 21694395,
-      "toHolders": 21186653
+      "revenue": 21694375,
+      "toHolders": 21186635
     },
     "cowswap": {
-      "marketCap": 65653812,
+      "marketCap": 70339373,
       "supplyGrowth": 4.5,
       "revenue": null,
       "toHolders": null
@@ -68,34 +62,130 @@
       "toHolders": null
     },
     "safe": {
-      "marketCap": 43187807,
+      "marketCap": 45000455,
       "supplyGrowth": 18.5,
       "revenue": 1510972,
       "toHolders": 0
     },
     "render": {
-      "marketCap": 545406309,
+      "marketCap": 554100245,
       "supplyGrowth": 7.1,
       "revenue": 3274814,
       "toHolders": 3111097
     },
     "akash": {
-      "marketCap": 106110035,
+      "marketCap": 105900045,
       "supplyGrowth": 5.6,
       "revenue": null,
       "toHolders": null
     },
     "graph": {
-      "marketCap": 144636556,
+      "marketCap": 148334084,
       "supplyGrowth": 4.3,
       "revenue": null,
       "toHolders": null
     },
     "bio": {
-      "marketCap": 26412032,
+      "marketCap": 29746575,
       "supplyGrowth": 21.1,
       "revenue": null,
       "toHolders": null
+    },
+    "hyperliquid": {
+      "marketCap": 15324361873,
+      "supplyGrowth": -1.5,
+      "revenue": 745237443,
+      "toHolders": 745237443
+    },
+    "bittensor": {
+      "marketCap": 1852141197,
+      "supplyGrowth": 11.2,
+      "revenue": null,
+      "toHolders": null
+    },
+    "pearl": {
+      "marketCap": 597765331,
+      "supplyGrowth": null,
+      "revenue": null,
+      "toHolders": null
+    },
+    "aptos": {
+      "marketCap": 295756678,
+      "supplyGrowth": 19.4,
+      "revenue": 988485,
+      "toHolders": 988485
+    },
+    "raydium": {
+      "marketCap": 341252162,
+      "supplyGrowth": 0.5,
+      "revenue": 21550207,
+      "toHolders": 14792166
+    },
+    "pyth": {
+      "marketCap": 307353984,
+      "supplyGrowth": 37,
+      "revenue": 3904725,
+      "toHolders": 2685915
+    },
+    "pendle": {
+      "marketCap": 174263119,
+      "supplyGrowth": 5.6,
+      "revenue": 9540746,
+      "toHolders": 7405519
+    },
+    "beam": {
+      "marketCap": 192548177,
+      "supplyGrowth": 12.1,
+      "revenue": null,
+      "toHolders": null
+    },
+    "yieldbasis": {
+      "marketCap": 22858533,
+      "supplyGrowth": 277.6,
+      "revenue": 2825746,
+      "toHolders": 2735026
+    },
+    "metaplex": {
+      "marketCap": 17726177,
+      "supplyGrowth": -16.3,
+      "revenue": 2801220,
+      "toHolders": 1400603
+    },
+    "helium": {
+      "marketCap": 35089060,
+      "supplyGrowth": 13.2,
+      "revenue": null,
+      "toHolders": null
+    },
+    "pump": {
+      "marketCap": 1201496241,
+      "supplyGrowth": 18.5,
+      "revenue": 460172415,
+      "toHolders": 266168450
     }
+  },
+  "month": {
+    "ethereum": 10013798,
+    "solana": 739875,
+    "near": 2169469,
+    "base": null,
+    "arbitrum": null,
+    "chainlink": 4548834,
+    "uniswap": 6368176,
+    "aave": 0,
+    "morpho": 0,
+    "ondo": 0,
+    "aerodrome": 7325282,
+    "curve": 1210714,
+    "safe": 0,
+    "render": 832602,
+    "hyperliquid": 84902851,
+    "aptos": 66703,
+    "raydium": 650839,
+    "pyth": 734765,
+    "pendle": 356548,
+    "yieldbasis": 271510,
+    "metaplex": 33889,
+    "pump": 13174838
   }
 }

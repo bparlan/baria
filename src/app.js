@@ -4,6 +4,7 @@ import { brandImage } from "./brand.js";
 import { startStudies } from "./visuals.js";
 import { startNewsletter } from "./newsletter.js";
 import { startSupport } from "./support.js";
+import { startWall } from "./wall.js";
 
 const { lang, root, brands, safe, support, history, t } = JSON.parse(document.getElementById("page-data").textContent);
 const $ = (id) => document.getElementById(id);
@@ -177,3 +178,4 @@ loadRecent().catch((error) => {
 });
 startNewsletter({ t: t.newsletter });
 startSupport({ support, t: t.support, lang });
+startWall();

@@ -1,3 +1,4 @@
+import { VIEWS, viewsOf } from "./wall.mjs";
 import { SLICES } from "./model.js";
 import { projectParts } from "./projects-page.mjs";
 import { daysIn, everyStart, replay, TECHNIQUES, withoutOne } from "./rebalance.js";
@@ -37,7 +38,7 @@ export function pageText({ lang, t, site, history, glossary }) {
     `[${t.support.view}](${support.view})`,
     `## ${t.protocols.title}`,
     t.protocols.body,
-    list(glossary.groups.flatMap((group) => group.projects).map((key) => `[${glossary.projects[key].name}](${glossary.projects[key].url}): ${(t.projects.info[key] ?? t.calculator.info[key]).role}`)),
+    list([...glossary.groups.flatMap((group) => group.projects), ...glossary.tools].map((key) => `[${glossary.projects[key].name}](${glossary.projects[key].url}): ${(t.projects.info[key] ?? t.calculator.info[key]).role}`)),
     `## ${t.roadmap.title}`,
     t.roadmap.body,
     list(t.roadmap.items.map((i) => `${i.title}: ${i.body}`)),
@@ -154,11 +155,13 @@ export function projectsText({ lang, t, site, glossary, glossaryFacts, facts }) 
     `Source: ${site.url}/${lang.path}projects/`,
     `> ${g.description}`,
     g.intro,
-    ...glossary.groups.flatMap((group) => [
+    ...VIEWS.flatMap((view) => [`## ${g.views[view]}`, g.rules[view], list(glossary.groups.flatMap((group) => group.projects).filter((key) => viewsOf(key, { glossary, glossaryFacts, facts }).includes(view)).map((key) => glossary.projects[key].name))]),
+    `${g.viewsNote} ${g.watchNote}`,
+    ...[...glossary.groups, { key: "tools", projects: glossary.tools }].flatMap((group) => [
       `## ${g.groups[group.key]}`,
       ...group.projects.flatMap((key) => {
         const { p, info } = projectParts({ key, t, glossary, glossaryFacts, facts });
-        return [`### [${p.name}](${p.url})${p.symbol ? ` (${p.symbol})` : ""}`, list([`${l.role}: ${info.role}`, `${l.owns}: ${info.owns}`, `${l.route}: ${info.route}`, `${t.calculator.risk}: ${info.risk}`])];
+        return [`### [${p.name}](${p.url})${p.symbol ? ` (${p.symbol})` : ""}${p.watch ? `, ${g.watch}` : ""}`, list([`${l.role}: ${info.role}`, `${l.owns}: ${info.owns}`, `${l.route}: ${info.route}`, `${t.calculator.risk}: ${info.risk}`])];
       }),
     ]),
     `## ${t.calculator.noteTitle}`,

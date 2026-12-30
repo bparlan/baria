@@ -3,6 +3,7 @@ import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { gridStep } from "../src/chart.js";
+import { viewsOf } from "../src/wall.mjs";
 import { encodeString, keccak256, offchainUid, signedPackage, supportRequest } from "../src/eas.js";
 
 const at = (p) => new URL(`../${p}`, import.meta.url);
@@ -51,7 +52,11 @@ for (const lang of site.languages) {
 
 test("every listed project is explained in every language, with a card to jump to", () => {
   const glossary = JSON.parse(read("content/glossary.json"));
-  const keys = glossary.groups.flatMap((g) => g.projects);
+  const listed = glossary.groups.flatMap((g) => g.projects);
+  const keys = [...listed, ...glossary.tools];
+  assert.equal(listed.length, 29);
+  assert.ok(glossary.views.frontier.every((key) => listed.includes(key)));
+  for (const p of Object.values(glossary.projects)) assert.ok(existsSync(at(`src/logos/${p.logo}`)), p.logo);
   assert.deepEqual([...keys].sort(), Object.keys(glossary.projects).sort());
   for (const lang of site.languages) {
     const home = read(`dist/${lang.path}index.html`);
@@ -62,6 +67,23 @@ test("every listed project is explained in every language, with a card to jump t
       assert.ok(page.includes(`id="${key}"`), key);
     }
   }
+});
+
+test("both pages with a logo wall start its buttons", () => {
+  for (const file of ["app.js", "projects.js"]) assert.match(read(`src/${file}`), /^startWall\(\);$/m);
+});
+
+test("a view follows its rule: size and age, or money that keeps reaching holders", () => {
+  const views = { foundations: { minValue: 5e9, minYears: 5 }, earners: { minPaid: 2, also: ["moved"] }, frontier: ["lab"] };
+  const check = (key, since, marketCap, toHolders, month) =>
+    viewsOf(key, { glossary: { views, projects: { [key]: { since } } }, glossaryFacts: { date: "2026-12-30", facts: { [key]: { marketCap, toHolders } }, month: { [key]: month } }, facts: {} });
+  assert.deepEqual(check("old", 2021, 6e9, null), ["foundations"]);
+  assert.deepEqual(check("young", 2024, 6e9, null), []);
+  assert.deepEqual(check("payer", 2024, 100, 4, 0.4), ["earners"]);
+  assert.deepEqual(check("stopped", 2024, 100, 4, 0), []);
+  assert.deepEqual(check("little", 2024, 100, 1, 0.4), []);
+  assert.deepEqual(check("moved", 2023, null, 4, 1), ["earners"]);
+  assert.deepEqual(check("lab", 2026, 100, null), ["frontier"]);
 });
 
 test("the newsletter form is not connected: no address can leave the page", () => {

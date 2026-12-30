@@ -73,7 +73,7 @@
   },
   "protocols": {
     "title": "We use and support",
-    "body": "Networks and projects the treasury uses or holds, or that we follow for the long term. Choose one to read what it does. Listing them does not imply a partnership.",
+    "body": "Networks and projects BariaDAO uses, supports or watches. Choose a view, or choose a project to read what it does. Listing them does not imply a partnership.",
     "button": "All projects explained"
   },
   "calculator": {
@@ -353,7 +353,7 @@
   },
   "projects": {
     "title": "Projects We Use and Support | BariaDAO",
-    "description": "What each project in the BariaDAO portfolio does, what holding it gives you, how value reaches its token, and what can go wrong.",
+    "description": "What each project on BariaDAO’s list does, what holding it gives you, how value reaches its token, and what can go wrong.",
     "h1": "Projects",
     "subtitle": "What they do, and what holding them gives you",
     "intro": "These are the projects BariaDAO uses, holds or follows for the long term. Each one is explained the same way, so you can compare them.",
@@ -361,26 +361,42 @@
     "groups": {
       "money": "Money",
       "networks": "Networks",
-      "finance": "Finance",
-      "computing": "Computing, data and science"
+      "trading": "Trading",
+      "lending": "Lending and yield",
+      "data": "Data",
+      "computing": "AI and computing",
+      "community": "Community and real world",
+      "tools": "Tools we use"
     },
     "noData": "no data",
     "company": "Company income",
     "migrating": "moving to a new token",
     "noToken": "no token",
-    "dataNote": "Income is for the last 12 months. “No data” means our sources have no number, not that it is zero.",
+    "dataNote": "Income is for the last 12 months. The percentage beside it compares it with market value. “No data” means our sources have no number, not that it is zero.",
+    "toolsBody": "Services BariaSAFE runs on or trades with.",
+    "watch": "we watch",
+    "young": "under a year old",
+    "watchNote": "“We watch” marks projects we study but do not support today.",
+    "views": {
+      "label": "View the list",
+      "all": "All",
+      "foundations": "Foundations",
+      "earners": "Earners",
+      "frontier": "Frontier"
+    },
+    "rules": {
+      "all": "One list, three ways to look at it. A project can be in several views, or in none.",
+      "foundations": "Worth more than $5 billion and at least five years old.",
+      "earners": "Over the last year, at least 2% of the market value went to holders, and last month kept that pace. Buying back and destroying tokens counts. New tokens can cancel this gain.",
+      "frontier": "AI, computing and science, chosen by hand. The youngest ideas and the highest risk."
+    },
+    "viewsNote": "The three views are ways to read the list, not portfolios. Foundations and Earners follow a fixed rule and update every week, so projects can enter and leave. Aerodrome is placed by hand while it moves to a new token.",
     "info": {
       "zcash": {
         "role": "Private digital money",
         "owns": "The coin itself. You can send it with the amount and the addresses hidden. No income.",
         "route": "It has no income. Like Bitcoin, it can never have more than 21 million coins. Its value rests on people wanting private money.",
         "risk": "Rules against private coins can make it hard to buy and sell."
-      },
-      "usdc": {
-        "role": "Digital dollars",
-        "owns": "A coin made to stay worth one dollar. The company Circle holds the reserves behind it.",
-        "route": "It is not meant to grow. Circle earns the interest on the reserves; holders do not.",
-        "risk": "It depends on one company and its banks. In March 2023 it fell below one dollar for a short time."
       },
       "solana": {
         "role": "A fast settlement network",
@@ -465,6 +481,78 @@
         "owns": "Votes, and a way to support research groups and join their early funding.",
         "route": "Its value rests on research that succeeds and earns money.",
         "risk": "Medical research is slow and often fails. This is one of the riskiest projects here."
+      },
+      "hyperliquid": {
+        "role": "An exchange for trading with borrowed money",
+        "owns": "It pays network fees, can be staked and gives votes. No direct payment.",
+        "route": "Almost all trading fees are used to buy HYPE.",
+        "risk": "Nearly all income comes from high-risk trading. Many tokens are not in circulation yet."
+      },
+      "bittensor": {
+        "role": "A market for AI services",
+        "owns": "It can be staked for rewards and is used to back AI projects on the network.",
+        "route": "Rewards are paid in new tokens. There can never be more than 21 million, and fewer are made every few years.",
+        "risk": "Outside customers still pay little compared with the rewards the network gives out."
+      },
+      "pearl": {
+        "role": "Digital money mined with AI computers",
+        "owns": "The coin itself. No income.",
+        "route": "It has no income. Its value rests on people wanting to hold it. There can never be more than 2.1 billion coins.",
+        "risk": "It started in April 2026 and most coins are still to be mined. Whether the mining does useful AI work is disputed."
+      },
+      "aptos": {
+        "role": "A fast settlement network",
+        "owns": "It pays network fees, can be staked for rewards and gives votes.",
+        "route": "All network fees are destroyed. Stakers earn new tokens.",
+        "risk": "The fees destroyed are still small beside the new tokens, and many networks compete for the same users."
+      },
+      "raydium": {
+        "role": "An exchange on Solana",
+        "owns": "No direct payment. Your token gains if purchases raise its price.",
+        "route": "12% of trading fees are used to buy RAY, which the project keeps at a public address.",
+        "risk": "Income follows short-term trading on Solana and can fall within weeks."
+      },
+      "pyth": {
+        "role": "A price data provider for markets",
+        "owns": "Votes on the project. It can be staked to stand behind the data.",
+        "route": "Each month, a third of the shared treasury is used to buy PYTH.",
+        "risk": "Income is small beside its market value, and Chainlink is a strong competitor."
+      },
+      "pendle": {
+        "role": "A market for fixed and future yields",
+        "owns": "It can be staked for a share of the income.",
+        "route": "Up to 80% of income is used to buy PENDLE for the people who stake it.",
+        "risk": "Income falls when yields and trading fall, as it did in 2026."
+      },
+      "beam": {
+        "role": "A network for games",
+        "owns": "It pays network fees and can be staked to help run the network.",
+        "route": "We found no figures for income that reaches the token.",
+        "risk": "It depends on games that people keep playing. We found few updates from 2026."
+      },
+      "yieldbasis": {
+        "role": "A way to earn trading fees with bitcoin",
+        "owns": "Locked tokens give votes and a share of the fees.",
+        "route": "Part of the trading fees is paid to holders who lock YB.",
+        "risk": "It works with borrowed money and depends on Curve. The number of tokens in circulation rose several times over in 2026."
+      },
+      "metaplex": {
+        "role": "Tools for creating tokens on Solana",
+        "owns": "Votes on the project. No direct payment.",
+        "route": "Half of the income is used to buy MPLX for a shared treasury.",
+        "risk": "It is a small project, and its income fell sharply in 2026."
+      },
+      "helium": {
+        "role": "Wireless networks built by their users",
+        "owns": "Votes, and it can be locked to support the network.",
+        "route": "Phone companies pay for data, and HNT is destroyed for it.",
+        "risk": "In January 2026 the project stopped using its income to buy HNT. New tokens are still made."
+      },
+      "pump": {
+        "role": "A website for launching meme coins",
+        "owns": "No direct payment and no claim on the company.",
+        "route": "About half of the income is used to buy and destroy PUMP.",
+        "risk": "Meme coins often lose almost all their value. The company faces a lawsuit in the United States."
       }
     }
   },
