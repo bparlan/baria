@@ -1,8 +1,8 @@
 // Browser logic for /rebalancer/. It only replays past prices. Nothing that is typed here leaves the page.
-import { drawChart } from "./chart.js?v=bd9ac1a4";
-import { brandName } from "./brand.js?v=bd9ac1a4";
-import { startStudies } from "./visuals.js?v=bd9ac1a4";
-import { daysIn, everyStart, prepare, replay, TECHNIQUES, withoutOne } from "./rebalance.js?v=bd9ac1a4";
+import { drawChart } from "./chart.js?v=56ca1b8f";
+import { brandName } from "./brand.js?v=56ca1b8f";
+import { startStudies } from "./visuals.js?v=56ca1b8f";
+import { daysIn, everyStart, prepare, replay, TECHNIQUES, withoutOne } from "./rebalance.js?v=56ca1b8f";
 
 const { lang, root, brands, years, band, cost, assets, prices: file, t } = JSON.parse(document.getElementById("page-data").textContent);
 const $ = (id) => document.getElementById(id);

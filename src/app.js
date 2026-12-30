@@ -2,6 +2,7 @@
 import { drawChart } from "./chart.js";
 import { brandImage } from "./brand.js";
 import { startStudies } from "./visuals.js";
+import { startNewsletter } from "./newsletter.js";
 import { startSupport } from "./support.js";
 
 const { lang, root, brands, safe, support, history, t } = JSON.parse(document.getElementById("page-data").textContent);
@@ -174,4 +175,5 @@ loadRecent().catch((error) => {
   console.error("Safe history:", error);
   $("safe-recent").replaceChildren(row(link(t.history, safe.app)));
 });
+startNewsletter({ t: t.newsletter });
 startSupport({ support, t: t.support, lang });

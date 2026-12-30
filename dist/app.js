@@ -1,8 +1,9 @@
 // Browser logic: reads the public state of BariaSAFE. The support signature lives in support.js.
-import { drawChart } from "./chart.js?v=bd9ac1a4";
-import { brandImage } from "./brand.js?v=bd9ac1a4";
-import { startStudies } from "./visuals.js?v=bd9ac1a4";
-import { startSupport } from "./support.js?v=bd9ac1a4";
+import { drawChart } from "./chart.js?v=56ca1b8f";
+import { brandImage } from "./brand.js?v=56ca1b8f";
+import { startStudies } from "./visuals.js?v=56ca1b8f";
+import { startNewsletter } from "./newsletter.js?v=56ca1b8f";
+import { startSupport } from "./support.js?v=56ca1b8f";
 
 const { lang, root, brands, safe, support, history, t } = JSON.parse(document.getElementById("page-data").textContent);
 const $ = (id) => document.getElementById(id);
@@ -174,4 +175,5 @@ loadRecent().catch((error) => {
   console.error("Safe history:", error);
   $("safe-recent").replaceChildren(row(link(t.history, safe.app)));
 });
+startNewsletter({ t: t.newsletter });
 startSupport({ support, t: t.support, lang });

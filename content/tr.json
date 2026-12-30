@@ -2,6 +2,7 @@
   "title": "BariaDAO | Merkeziyetsiz Kolektif Zekâ",
   "description": "BariaDAO, ParlanTech ekosisteminin yönetişim katmanıdır. BariaSAFE hazinesini Base üzerinde canlı izle. Ajanlar uygular. İnsanlar karar verir.",
   "skip": "İçeriğe geç",
+  "toTop": "Başa dön",
   "slogan": "Merkeziyetsiz Kolektif Zekâ",
   "motto": [
     "Özerklik için yerel.",
@@ -521,6 +522,14 @@
         "a": "Telegram veya Discord grubuna katılabilir ya da bu sayfadaki destek metnini cüzdanınla imzalayabilirsin. İmza ücretsizdir ve para hareketi yapmaz."
       }
     ]
+  },
+  "newsletter": {
+    "title": "Baria’dan mektuplar",
+    "body": "Hazineden haberler, yeni araçlar ve yolda öğrendiklerimiz.",
+    "label": "E-posta adresin",
+    "placeholder": "sen@example.com",
+    "button": "Kaydol",
+    "soon": "Kayıt yakında açılıyor. Adresin gönderilmedi ve kaydedilmedi."
   },
   "join": {
     "title": "Baria’ya katıl",

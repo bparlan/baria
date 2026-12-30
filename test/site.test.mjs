@@ -64,6 +64,14 @@ test("every listed project is explained in every language, with a card to jump t
   }
 });
 
+test("the newsletter form is not connected: no address can leave the page", () => {
+  for (const lang of site.languages) {
+    const form = read(`dist/${lang.path}index.html`).match(/<form id="newsletter-form">.*?<\/form>/s)[0];
+    assert.doesNotMatch(form, / (action|name)=/); // Without a name, a browser never sends the field, even without scripts
+  }
+  assert.doesNotMatch(read("src/newsletter.js"), /fetch|XMLHttpRequest|sendBeacon|localStorage/);
+});
+
 test("every signer links to the explorer, and one without a profile has no other detail", () => {
   const html = read("dist/index.html");
   for (const s of site.safe.signers) {

@@ -107,8 +107,10 @@ ${body}
       <p class="note">${esc(t.disclaimer)}</p>
     </footer>
   </main>
+  <a class="to-top" href="#top" aria-label="${esc(t.toTop)}" title="${esc(t.toTop)}">${icons.arrow}</a>
   <script type="application/json" id="page-data">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>
   <script type="module" src="${root}${script}?v=${version}"></script>
+  <script type="module" src="${root}top.js?v=${version}"></script>
 </body>
 </html>
 `;
@@ -123,7 +125,7 @@ export function renderPage({ lang, t, site, history, brands, glossary, icons, ve
   const { safe, support } = site;
   // Only what the browser script needs.
   const root = lang.path ? "../" : "./";
-  const data = { lang: lang.code, root, brands, safe, support, history, t: { ...t.safe, snapshot, support: t.support } };
+  const data = { lang: lang.code, root, brands, safe, support, history, t: { ...t.safe, snapshot, support: t.support, newsletter: { soon: t.newsletter.soon } } };
   const body = `    <header class="box wide hero">
       <h1>BARIA<span>DAO</span></h1>
       <p class="slogan">${esc(t.slogan)}</p>
@@ -223,6 +225,17 @@ ${t.roadmap.items.map((i, n) => `      <div class="box">${study(ROADMAP[n])}<h3>
     <section class="box wide questions">
       <h2>${esc(t.questions.title)}</h2>
 ${t.questions.items.map(({ q, a }) => `      <details><summary><h3>${esc(q)}</h3></summary><p>${esc(a)}</p></details>`).join("\n")}
+    </section>
+
+    <section class="box wide newsletter" id="newsletter">
+      ${study("letter")}
+      <h2>${esc(t.newsletter.title)}</h2>
+      <p>${esc(t.newsletter.body)}</p>
+      <form id="newsletter-form">
+        <label for="newsletter-email">${esc(t.newsletter.label)}</label>
+        <div class="line"><input id="newsletter-email" type="email" autocomplete="email" required placeholder="${esc(t.newsletter.placeholder)}"><button type="submit">${esc(t.newsletter.button)}</button></div>
+      </form>
+      <p class="note" id="newsletter-status" role="status"></p>
     </section>
 
     <section class="box wide">

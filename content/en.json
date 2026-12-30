@@ -2,6 +2,7 @@
   "title": "BariaDAO | Decentralised Collective Intelligence",
   "description": "BariaDAO is the governance layer of the ParlanTech ecosystem. See the BariaSAFE treasury live on Base. Agents execute. Humans decide.",
   "skip": "Skip to content",
+  "toTop": "Back to top",
   "slogan": "Decentralised Collective Intelligence",
   "motto": [
     "Local for autonomy.",
@@ -521,6 +522,14 @@
         "a": "Join the Telegram or Discord group, or sign the support statement on this page with a wallet. Signing is free and does not move funds."
       }
     ]
+  },
+  "newsletter": {
+    "title": "Letters from Baria",
+    "body": "News about the treasury, new tools and what we learn on the way.",
+    "label": "Your email address",
+    "placeholder": "you@example.com",
+    "button": "Sign up",
+    "soon": "Sign-up opens soon. Your address was not sent or saved."
   },
   "join": {
     "title": "Join Baria",

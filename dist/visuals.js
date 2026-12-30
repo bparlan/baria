@@ -256,6 +256,38 @@ export const studies = {
     bright.fill();
   },
 
+  // Newsletter: a sheet of writing in the wind. The dashes are words; light runs along the lines as if read.
+  letter(c, w, h, t, e) {
+    const l = light(c, 14);
+    const rows = 17;
+    const words = 60;
+    for (let r = 0; r < rows; r++) {
+      const v = r / (rows - 1);
+      const near = mix(1, 1.3, v); // The sheet leans away at the top
+      const point = (u) => {
+        const wave = sin(u * 5.2 - t * TAU * 2 + v * 1.4) * 0.6 + sin(u * 9.5 - t * TAU * 3 - v * 2.1) * 0.25;
+        const lift = wave * mix(0.045, 0.085, e) * h * mix(0.6, 1.3, u);
+        return [w / 2 + (u - 0.5) * w * 1.04 * near, mix(h * 0.07, h * 0.97, v ** 1.12) + lift, wave];
+      };
+      let u = 0;
+      for (let k = 0; k < words && u < 1; k++) {
+        const size = 0.008 + dice[(r * 61 + k * 7) % 4000] * 0.034;
+        const end = min(1, u + size);
+        const stop = dice[(r * 31) % 4000] < 0.25 ? 0.45 + dice[r * 13] * 0.4 : 1; // Some lines end a paragraph
+        if (u > stop) break;
+        const [x1, y1, fold] = point(u);
+        const [xm, ym] = point((u + end) / 2);
+        const [x2, y2] = point(end);
+        const read = exp(-((((u + r * 0.31 - t * 3) % 1) + 1) % 1) * 7);
+        const a = min(1, (0.16 + 0.2 * v + 0.12 * fold) + read * mix(0.3, 0.8, e));
+        l.line(x1, y1, xm, ym, a);
+        l.line(xm, ym, x2, y2, a);
+        u = end + 0.007;
+      }
+    }
+    l.stroke(1.6);
+  },
+
   // Own the Rails: many tracks run through one narrow point and open again.
   rails(c, w, h, t, e) {
     const l = light(c, 14);
@@ -296,7 +328,7 @@ export const studies = {
   },
 };
 
-const SECONDS = { knot: 16, needles: 14, ridges: 12, seeds: 11, pendulum: 18, voices: 9, realm: 13, rails: 10, balance: 14, globe: 20 };
+const SECONDS = { knot: 16, needles: 14, ridges: 12, seeds: 11, pendulum: 18, voices: 9, realm: 13, rails: 10, balance: 14, globe: 20, letter: 15 };
 const still = matchMedia("(prefers-reduced-motion: reduce)");
 
 export function startStudies(options = {}) {
