@@ -1,5 +1,5 @@
 import { SLICES } from "./model.js";
-import { everyStart, replay } from "./rebalance.js";
+import { daysIn, everyStart, replay, TECHNIQUES, withoutOne } from "./rebalance.js";
 
 // Files for search engines and AI assistants, made from the same content as the page.
 // Text copies end in .md.txt so that any web server sends them as readable text instead of a download.
@@ -106,13 +106,19 @@ export function calculatorText({ lang, t, site, calculator, facts }) {
 
 export function rebalancerText({ lang, t, site, rebalancer, history5y }) {
   const r = t.rebalancer;
-  const { defaults, cost, assets } = rebalancer;
-  const options = { ...history5y, weights: Object.fromEntries(assets.map((a) => [a.symbol, a.weight])), amount: 1000, band: defaults.band, cost };
-  const rows = rebalancer.years.map((years) => {
-    const { value, held, difference } = replay({ ...options, years });
-    const starts = everyStart({ ...options, years });
-    return `| ${(years === 1 ? r.year : r.years).replace("{n}", years)} | $${Math.round(value)} | $${Math.round(held)} | ${(difference * 100).toFixed(1)}% | ${starts.count < 20 ? "–" : r.luckCount.replace("{better}", starts.better).replace("{count}", starts.count)} |`;
+  const { band, cost, assets, years: choices } = rebalancer;
+  const { dates, prices, signals } = history5y;
+  const pick = (key) => Object.fromEntries(assets.map((a) => [a.symbol, a[key]]));
+  const options = { dates, prices, signals, weights: pick("weight"), ranges: pick("range"), amount: 1000, band, cost, first: dates.length - 1 - daysIn(Math.max(...choices)) };
+  const rows = choices.map((years) => {
+    const all = replay({ ...options, years, on: TECHNIQUES });
+    const simple = replay({ ...options, years });
+    const starts = everyStart({ ...options, years, on: TECHNIQUES });
+    return `| ${(years === 1 ? r.year : r.years).replace("{n}", years)} | $${Math.round(all.value)} | $${Math.round(simple.value)} | $${Math.round(all.held)} | ${(all.difference * 100).toFixed(1)}% | ${starts.count < 20 ? "–" : r.luckCount.replace("{better}", starts.better).replace("{count}", starts.count)} |`;
   });
+  const longest = { ...options, years: Math.max(...choices), on: TECHNIQUES };
+  const one = withoutOne(longest);
+  const percent = (n) => `${(n * 100).toFixed(1)}%`;
   return [
     `# ${r.title}`,
     `Source: ${site.url}/${lang.path}rebalancer/`,
@@ -121,14 +127,20 @@ export function rebalancerText({ lang, t, site, rebalancer, history5y }) {
     r.never,
     `## ${r.result}`,
     r.textResult,
-    `| ${r.textHead.join(" | ")} |\n|---|---|---|---|---|\n${rows.join("\n")}`,
+    `| ${r.textHead.join(" | ")} |\n|---|---|---|---|---|---|\n${rows.join("\n")}`,
+    `### ${r.oneTitle}`,
+    `${r.years.replace("{n}", longest.years)}: ${r.one.replace("{name}", assets.find((a) => a.symbol === one.symbol).name).replace("{without}", percent(one.difference)).replace("{difference}", percent(replay(longest).difference))}`,
     `## ${r.mix}`,
     list(assets.map((a) => `${a.name} (${a.symbol}): ${a.weight}%`)),
+    `## ${r.techTitle}`,
+    list(TECHNIQUES.map((k) => `${r.techniques[k].name} ${r.techniques[k].text}`)),
+    `### ${r.untestedTitle}`,
+    list(r.untested),
     `## ${t.calculator.howTitle}`,
-    list(r.how.map((h) => h.replace("{cost}", `${cost}%`))),
+    list(r.how.map((h) => h.replace("{cost}", `${cost}%`).replace("{band}", band))),
     `## ${t.calculator.noteTitle}`,
     r.note,
-    t.calculator.date.replace("{date}", history5y.dates.at(-1)),
+    t.calculator.date.replace("{date}", history5y.end),
     `${t.calculator.sources}: ${rebalancer.sources.map((s) => `[${s.name}](${s.url})`).join(", ")}`,
   ].join("\n\n") + "\n";
 }

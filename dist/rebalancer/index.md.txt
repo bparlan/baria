@@ -4,46 +4,77 @@ Source: https://baria.bparlan.com/rebalancer/
 
 > Choose a crypto mix and see, with real past prices, what automatic rebalancing would have changed compared with simply holding.
 
-Prices move, so a chosen mix drifts. Rebalancing sells some of what grew and buys what fell behind, until the mix is right again. See what that would have changed compared with doing nothing.
+Prices move, so a chosen mix drifts. Rebalancing sells some of what grew and buys what fell behind. This page tests a full set of rules, not only the simple one, against doing nothing.
 
 This page is a demonstration. It never trades and never asks for a wallet.
 
 ## Rebalancing compared with holding
 
-With the conservative mix, $1,000 at the start and a limit of 5 points:
+With the default mix, $1,000 at the start and all techniques on:
 
-| Start | Rebalanced | Only held | Difference | Periods where rebalancing ended higher |
-|---|---|---|---|---|
-| 1 year ago | $662 | $654 | 1.2% | 107 of 211 |
-| 2 years ago | $431 | $416 | 3.6% | 98 of 159 |
-| 3 years ago | $990 | $843 | 17.4% | 54 of 106 |
-| 5 years ago | $891 | $763 | 16.7% | – |
+| Start | All techniques | Simple rule | Only held | Difference to holding | Starting days where it ended higher |
+|---|---|---|---|---|---|
+| 1 year ago | $756 | $755 | $704 | 7.4% | 45 of 105 |
+| 2 years ago | $827 | $538 | $836 | -1.1% | 45 of 79 |
+| 3 years ago | $2689 | $1340 | $1935 | 38.9% | 52 of 53 |
+| 5 years ago | $1739 | $1045 | $760 | 128.8% | – |
+
+### Does it depend on one asset?
+
+5 years ago: Without Zcash, the result would be 43.9% instead of 128.8%. No other single asset matters more.
 
 ## Target mix (%)
 
-- Bitcoin (BTC): 30%
-- Ethereum (ETH): 25%
-- Aave (AAVE): 10%
-- Morpho (MORPHO): 10%
+- Bitcoin (BTC): 20%
+- Ethereum (ETH): 15%
+- US dollar (USDC) (USD): 10%
+- Solana (SOL): 5%
+- Chainlink (LINK): 8%
+- Uniswap (UNI): 8%
+- Aave (AAVE): 6%
+- Morpho (MORPHO): 4%
 - Ondo (ONDO): 5%
-- Chainlink (LINK): 5%
-- Uniswap (UNI): 5%
-- Pendle (PENDLE): 5%
-- Render (RENDER): 5%
+- Aerodrome (AERO): 3%
+- NEAR (NEAR): 3%
+- Zcash (ZEC): 3%
+- Render (RENDER): 3%
+- The Graph (GRT): 3%
+- Akash (AKT): 2%
+- Bio Protocol (BIO): 2%
+
+## The techniques
+
+- Expected benefit. Trade only if swings in the last 90 days suggest a gain larger than the cost.
+- Dollar shield. Hold at least 25% in dollars while Bitcoin is below its 200-day average.
+- Falling asset filter. Do not buy an asset that is below its 200-day average and also behind Bitcoin.
+- Relative strength. Aim higher for the strongest third of assets and lower for the weakest third.
+- Calm or wild market. Act at 2.5 points when prices swing a lot, and at 6 points when they are calm.
+- Own limits. Each asset has its own lowest and highest part.
+- Let winners run. Sell only half of what grew too large.
+- Half-size trades. Correct only half of the drift each time.
+- Paired assets. When Aave and Chainlink, or Ethereum and Aerodrome, move far apart, lean towards the cheaper one.
+- Three votes. A bold, a careful and a doubting rule vote. Two must agree.
+
+### Not tested here
+
+- Trading between exchanges for a price gap, and choosing the best route. Past daily prices cannot show this.
+- News, events and market mood. We have no reliable past record of them.
+- Batch auctions and waiting for low network fees. They would lower the cost we assume.
+- Interest on idle dollars and staking. Someone who only holds can earn them too.
 
 ## How it is calculated
 
-- Rule: once a week we look at the mix. If any asset is too far from its target, everything goes back to the target.
-- Costs: each trade costs 0.5% of the amount traded, for fees and price differences.
-- Holding: the same start and the same mix, but nothing is ever sold.
-- When it helps: prices that swing up and down. When it hurts: one asset that keeps rising, because it is sold too early.
-- Hindsight: this mix was chosen in November 2026. We already knew that these projects had survived.
-- Not included: taxes, staking rewards, and prices between two weeks.
+- Simple rule: if any asset is more than 5 points from its target, go back to the target. The techniques change when, what and how much.
+- No looking ahead: each day decides with prices up to the day before.
+- Settings: they come from our research notes and general practice. We did not search for the best numbers.
+- Costs: each trade costs 0.5% of the amount sold, for fees and price differences.
+- Hindsight: this mix was chosen in 2026. We already knew that these projects had survived. That makes both results look better.
+- Not included: taxes, and prices within a day.
 
 ## Please read this
 
 BariaSAFE holds some of these assets, so we are not neutral. Past results do not predict the future. This is information, not an offer or investment advice. An automatic rebalancer is on our roadmap; none is running today. What you enter stays in your browser.
 
-Data from 2026-12-29
+Data from 2026-12-30
 
 Sources: [DefiLlama](https://defillama.com), [Vanguard, Rational rebalancing](https://corporate.vanguard.com/content/dam/corp/research/pdf/rational_rebalancing_analytical_approach_to_multiasset_portfolio_rebalancing.pdf)

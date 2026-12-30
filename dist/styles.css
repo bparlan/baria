@@ -232,13 +232,11 @@ section > p + table { margin-top: 20px; }
 
 .hero .tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; max-width: 520px; margin: 32px auto 0; }
 .hero .tools .button { display: grid; place-items: center; }
-select { width: 100%; min-height: 48px; padding: 8px 12px; border: var(--line); border-radius: 0; background: var(--paper); color: inherit; font: 500 18px var(--sans); }
 .cases + h2 { margin-top: 32px; }
 .drift { font-variant-numeric: tabular-nums; }
-.fields.two { grid-template-columns: 1fr 1fr; }
-.fields + .note { margin-top: 12px; }
-.weights { gap: 12px 20px; }
-.weights label { display: block; margin-bottom: 4px; font-size: 15px; font-weight: 300; }
+.amount { max-width: 260px; margin: 0 auto; text-align: left; }
+fieldset.weights { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.weights label, .amount label { display: block; margin-bottom: 4px; font-size: 15px; font-weight: 300; }
 .legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 20px; margin-top: 12px; font-size: 14px; font-weight: 400; }
 .legend > span { display: flex; align-items: center; gap: 8px; }
 .key { width: 26px; border-top: 2px solid currentColor; }
@@ -252,3 +250,15 @@ select { width: 100%; min-height: 48px; padding: 8px 12px; border: var(--line); 
 .bar i { position: absolute; top: 0; margin-left: -1px; width: 3px; height: 16px; background: var(--ink); outline: 2px solid var(--paper); }
 .meter { height: 14px; margin: 20px 0; border: var(--line); }
 .meter span { display: block; height: 100%; background: var(--ink); }
+.techniques { margin-top: 24px; text-align: left; font-size: 17px; font-weight: 300; }
+.techniques li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 10px 0; border-bottom: var(--line); }
+.techniques label { display: flex; align-items: baseline; gap: 12px; cursor: pointer; }
+.techniques input { flex: none; width: 18px; height: 18px; accent-color: currentColor; transform: translateY(3px); }
+.techniques b { font-weight: 600; }
+.effect { flex: none; font-weight: 500; font-variant-numeric: tabular-nums; }
+#luck + #luck-few + h3, .techniques ~ h3 { margin-top: 28px; }
+@media (max-width: 640px) {
+  .weights { gap: 10px 6px; }
+  .weights input { padding-inline: 6px; font-size: 16px; }
+  .techniques { font-size: 15px; }
+}

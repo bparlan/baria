@@ -4,46 +4,77 @@ Source: https://baria.bparlan.com/tr/rebalancer/
 
 > Bir kripto dağılımı seç ve otomatik dengelemenin yalnızca tutmaya kıyasla neyi değiştireceğini gerçek geçmiş fiyatlarla gör.
 
-Fiyatlar değiştikçe seçtiğin dağılım kayar. Dengeleme, büyüyenden biraz satıp geride kalandan alarak dağılımı yeniden kurar. Bunun hiçbir şey yapmamaya kıyasla neyi değiştireceğini gör.
+Fiyatlar değiştikçe seçtiğin dağılım kayar. Dengeleme, büyüyenden biraz satıp geride kalandan alır. Bu sayfa yalnızca basit kuralı değil, tüm kural setini hiçbir şey yapmamayla karşılaştırır.
 
 Bu sayfa bir gösterimdir. Asla işlem yapmaz ve cüzdan istemez.
 
 ## Tutmaya kıyasla dengeleme
 
-Temkinli dağılım, başlangıçta 1.000 $ ve 5 puanlık sınırla:
+Varsayılan dağılım, başlangıçta 1.000 $ ve tüm teknikler açıkken:
 
-| Başlangıç | Dengelenen | Yalnızca tutulan | Fark | Dengelemenin daha yüksek bittiği dönemler |
-|---|---|---|---|---|
-| 1 yıl önce | $662 | $654 | 1.2% | 107 / 211 |
-| 2 yıl önce | $431 | $416 | 3.6% | 98 / 159 |
-| 3 yıl önce | $990 | $843 | 17.4% | 54 / 106 |
-| 5 yıl önce | $891 | $763 | 16.7% | – |
+| Başlangıç | Tüm teknikler | Basit kural | Yalnızca tutulan | Tutmaya göre fark | Daha yüksek bittiği başlangıç günleri |
+|---|---|---|---|---|---|
+| 1 yıl önce | $756 | $755 | $704 | 7.4% | 45 / 105 |
+| 2 yıl önce | $827 | $538 | $836 | -1.1% | 45 / 79 |
+| 3 yıl önce | $2689 | $1340 | $1935 | 38.9% | 52 / 53 |
+| 5 yıl önce | $1739 | $1045 | $760 | 128.8% | – |
+
+### Tek bir varlığa mı bağlı?
+
+5 yıl önce: Zcash olmasaydı sonuç 128.8% yerine 43.9% olurdu. Başka hiçbir varlığın tek başına etkisi daha büyük değil.
 
 ## Hedef dağılım (%)
 
-- Bitcoin (BTC): 30%
-- Ethereum (ETH): 25%
-- Aave (AAVE): 10%
-- Morpho (MORPHO): 10%
+- Bitcoin (BTC): 20%
+- Ethereum (ETH): 15%
+- US dollar (USDC) (USD): 10%
+- Solana (SOL): 5%
+- Chainlink (LINK): 8%
+- Uniswap (UNI): 8%
+- Aave (AAVE): 6%
+- Morpho (MORPHO): 4%
 - Ondo (ONDO): 5%
-- Chainlink (LINK): 5%
-- Uniswap (UNI): 5%
-- Pendle (PENDLE): 5%
-- Render (RENDER): 5%
+- Aerodrome (AERO): 3%
+- NEAR (NEAR): 3%
+- Zcash (ZEC): 3%
+- Render (RENDER): 3%
+- The Graph (GRT): 3%
+- Akash (AKT): 2%
+- Bio Protocol (BIO): 2%
+
+## Teknikler
+
+- Beklenen fayda. Yalnızca son 90 günün dalgalanması, maliyetten büyük bir kazanç gösteriyorsa işlem yap.
+- Dolar kalkanı. Bitcoin 200 günlük ortalamasının altındayken en az %25 dolar tut.
+- Düşen varlık filtresi. 200 günlük ortalamasının altında olan ve Bitcoin’in de gerisinde kalan varlığı alma.
+- Göreli güç. En güçlü üçte bir için hedefi yükselt, en zayıf üçte bir için düşür.
+- Sakin veya dalgalı piyasa. Fiyatlar çok dalgalanırken 2,5 puanda, sakinken 6 puanda harekete geç.
+- Kendi sınırları. Her varlığın kendi en düşük ve en yüksek payı vardır.
+- Kazananı bırak. Fazla büyüyenin yalnızca yarısını sat.
+- Yarım işlemler. Her seferinde kaymanın yalnızca yarısını düzelt.
+- Eşli varlıklar. Aave ile Chainlink veya Ethereum ile Aerodrome çok ayrışınca ucuz olana yönel.
+- Üç oy. Cesur, temkinli ve şüpheci üç kural oy verir. İkisi anlaşmalıdır.
+
+### Burada denenmeyenler
+
+- Borsalar arası fiyat farkından işlem ve en iyi rotayı seçmek. Geçmiş günlük fiyatlar bunu gösteremez.
+- Haberler, olaylar ve piyasa havası. Bunların güvenilir bir geçmiş kaydı elimizde yok.
+- Toplu açık artırmalar ve düşük ağ ücretini beklemek. Bunlar varsaydığımız maliyeti düşürürdü.
+- Bekleyen dolarların faizi ve stake. Yalnızca tutan biri de bunları kazanabilir.
 
 ## Nasıl hesaplanıyor?
 
-- Kural: haftada bir dağılıma bakarız. Bir varlık hedefinden fazla uzaklaştıysa her şey hedefe geri döner.
-- Maliyet: her işlem, ücretler ve fiyat farkları için işlem tutarının 0.5% kadarına mal olur.
-- Tutma: aynı başlangıç ve aynı dağılım, ama hiçbir şey satılmaz.
-- Ne zaman işe yarar: fiyatlar inip çıkarken. Ne zaman zarar verir: bir varlık sürekli yükselirken, çünkü erken satılır.
-- Geriye bakış: bu dağılım Kasım 2026’da seçildi. Bu projelerin ayakta kaldığını zaten biliyorduk.
-- Dahil olmayanlar: vergiler, stake ödülleri ve iki hafta arasındaki fiyatlar.
+- Basit kural: bir varlık hedefinden 5 puandan fazla uzaklaşırsa hedefe dön. Teknikler neyin, ne zaman ve ne kadar değişeceğini belirler.
+- Geleceğe bakmak yok: her gün, yalnızca bir önceki güne kadarki fiyatlarla karar verilir.
+- Ayarlar: araştırma notlarımızdan ve genel uygulamadan gelir. En iyi sayıları aramadık.
+- Maliyet: her işlem, ücretler ve fiyat farkları için satılan tutarın 0.5% kadarına mal olur.
+- Geriye bakış: bu dağılım 2026’da seçildi. Bu projelerin ayakta kaldığını zaten biliyorduk. Bu, iki sonucu da daha iyi gösterir.
+- Dahil olmayanlar: vergiler ve gün içindeki fiyatlar.
 
 ## Lütfen oku
 
 BariaSAFE bu varlıkların bazılarını tutuyor, yani tarafsız değiliz. Geçmiş sonuçlar geleceği göstermez. Bu sayfa bilgi verir, teklif veya yatırım tavsiyesi değildir. Otomatik dengeleme yol haritamızda; bugün çalışan bir sistem yok. Girdiğin bilgiler tarayıcında kalır.
 
-Veri tarihi: 2026-12-29
+Veri tarihi: 2026-12-30
 
 Kaynaklar: [DefiLlama](https://defillama.com), [Vanguard, Rational rebalancing](https://corporate.vanguard.com/content/dam/corp/research/pdf/rational_rebalancing_analytical_approach_to_multiasset_portfolio_rebalancing.pdf)

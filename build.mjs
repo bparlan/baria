@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 import { cpSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { renderCalculator } from "./src/calculator-page.mjs";
 import { calculatorText, llmsText, pageText, rebalancerText, robotsText, sitemap, textAddress } from "./src/discovery.mjs";
+import { prepare } from "./src/rebalance.js";
 import { renderPage } from "./src/page.mjs";
 import { renderRebalancer } from "./src/rebalancer-page.mjs";
 
@@ -15,7 +16,9 @@ const history = json("content/history.json");
 const calculator = json("content/calculator.json");
 const facts = json("content/projects.json");
 const rebalancer = json("content/rebalancer.json");
-const history5y = json("content/prices.json");
+const market = json("content/prices.json");
+const days = market.prices.BTC.map((_, i) => new Date(Date.parse(market.start) + i * 86400e3).toISOString().slice(0, 10));
+const history5y = { dates: days, prices: market.prices, end: days.at(-1), signals: prepare({ dates: days, prices: market.prices }) };
 const svgs = (dir) =>
   Object.fromEntries(
     readdirSync(here(dir))
@@ -46,8 +49,9 @@ for (const lang of site.languages) {
   writeFileSync(here(`dist/${textAddress(lang, "rebalancer/")}`), utf8 + rebalancerText({ lang, t, site, rebalancer, history5y }));
 }
 writeFileSync(here("dist/llms.txt"), utf8 + llmsText({ site, texts, history }));
+cpSync(here("content/prices.json"), here("dist/prices.json"));
 writeFileSync(here("dist/robots.txt"), robotsText(site));
-writeFileSync(here("dist/sitemap.xml"), sitemap({ site, pages: [{ slug: "", updated: history.at(-1)[0] }, { slug: "calculator/", updated: facts.date }, { slug: "rebalancer/", updated: history5y.dates.at(-1) }] }));
+writeFileSync(here("dist/sitemap.xml"), sitemap({ site, pages: [{ slug: "", updated: history.at(-1)[0] }, { slug: "calculator/", updated: facts.date }, { slug: "rebalancer/", updated: history5y.end }] }));
 cpSync(here("src/public/"), here("dist/"), { recursive: true }); // Share image, icon and IndexNow key
 for (const file of ["styles.css", "favicon.svg"]) cpSync(here(`src/${file}`), here(`dist/${file}`));
 for (const file of scripts) writeFileSync(here(`dist/${file}`), text(`src/${file}`).replace(/from "(\.\/[a-z]+\.js)"/g, `from "$1?v=${version}"`));

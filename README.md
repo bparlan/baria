@@ -9,7 +9,7 @@ The site at [baria.bparlan.com](https://baria.bparlan.com), in English, Turkish 
 - `content/en.json`, `content/tr.json`, `content/el.json`: all text, one file per language with the same keys.
 - `content/site.json`: treasury address, tokens, signers, the support statement, protocol logos and contact links.
 - `content/calculator.json`: projects, futures, staking rates and bank targets for `/calculator/`.
-- `content/rebalancer.json`: the starting mix, limits and trading cost for `/rebalancer/`. `content/prices.json` holds five years of weekly prices (`npm run prices`).
+- `content/rebalancer.json`: the starting mix, limits and trading cost for `/rebalancer/`. The ten techniques are in `src/rebalance.js`. `content/prices.json` holds six years of daily prices (`npm run prices`).
 - `content/projects.json`: today's prices, supply and income of those projects. Generated, do not edit by hand.
 - `content/history.json`: weekly treasury value for the chart. Generated, do not edit by hand.
 

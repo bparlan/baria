@@ -1,11 +1,14 @@
-// Rebuilds content/prices.json: five years of weekly prices for /rebalancer/. Prices from DefiLlama. Run: npm run prices
+// Rebuilds content/prices.json: daily prices for /rebalancer/, five years plus the year before that the averages need.
+// Prices from DefiLlama. Run: npm run prices
 import { readFileSync, writeFileSync } from "node:fs";
 
 const file = (p) => new URL(`../${p}`, import.meta.url);
 const { assets } = JSON.parse(readFileSync(file("content/rebalancer.json"), "utf8"));
 const DAY = 86400;
-const today = Math.floor(Date.now() / 1000 / DAY) * DAY;
-const grid = Array.from({ length: 263 }, (_, i) => today - (262 - i) * 7 * DAY); // A little over five years
+const DAYS = 2230;
+const PART = 500; // The most days the source gives in one answer
+const start = Math.floor(Date.now() / 1000 / DAY) * DAY - (DAYS - 1) * DAY;
+const date = (i) => new Date((start + i * DAY) * 1000).toISOString().slice(0, 10);
 
 async function getJson(url) {
   for (let attempt = 0; ; attempt++) {
@@ -20,24 +23,32 @@ const prices = {};
 await Promise.all(
   assets.map(async ({ symbol, id }) => {
     const key = `coingecko:${id}`;
-    const data = await getJson(`https://coins.llama.fi/chart/${key}?start=${grid[0]}&span=${grid.length}&period=7d&searchWidth=2d`);
-    const series = (data.coins[key]?.prices ?? []).filter(({ price }, i, all) => {
-      // Drop one-week glitches: a price more than 3 times away from both its neighbours.
-      const near = [all[i - 1], all[i + 1]].filter(Boolean);
-      const glitch = near.length === 2 && (near.every((n) => n.price > 3 * price) || near.every((n) => price > 3 * n.price));
-      if (glitch) console.warn(`Ignored a price of ${price} for ${symbol}`);
-      return !glitch;
-    });
-    if (!series.length) throw new Error(`No prices for ${symbol}`);
-    prices[symbol] = grid.map((time) => {
-      if (time < series[0].timestamp - 4 * DAY) return null; // Not traded yet
-      const near = series.reduce((a, b) => (Math.abs(b.timestamp - time) < Math.abs(a.timestamp - time) ? b : a));
-      if (Math.abs(near.timestamp - time) > 14 * DAY) throw new Error(`No price for ${symbol} near ${new Date(time * 1000).toISOString()}`);
-      return Number(near.price.toPrecision(5));
-    });
+    const parts = await Promise.all(
+      Array.from({ length: Math.ceil(DAYS / PART) }, (_, i) =>
+        getJson(`https://coins.llama.fi/chart/${key}?start=${start + i * PART * DAY}&span=${Math.min(PART, DAYS - i * PART)}&period=1d&searchWidth=12h`),
+      ),
+    );
+    const row = Array(DAYS).fill(null);
+    for (const part of parts) for (const { timestamp, price } of part.coins[key]?.prices ?? []) row[Math.round((timestamp - start) / DAY)] = price;
+    row.length = DAYS;
+    const first = row.findIndex((p) => p !== null);
+    if (first < 0) throw new Error(`No prices for ${symbol}`);
+    let missing = 0;
+    for (let i = first + 1; i < DAYS; i++) {
+      missing = row[i] === null ? missing + 1 : 0;
+      if (missing > 5) throw new Error(`No price for ${symbol} near ${date(i)}`);
+      row[i] ??= row[i - 1];
+    }
+    for (let i = first + 1; i < DAYS - 1; i++) {
+      // Drop one-day glitches: far above or far below both neighbours.
+      const near = [row[i - 1], row[i + 1]];
+      if (!near.every((n) => row[i] > 1.6 * n) && !near.every((n) => n > 1.6 * row[i])) continue;
+      console.warn(`Ignored a price of ${row[i]} for ${symbol} on ${date(i)}`);
+      row[i] = row[i - 1];
+    }
+    prices[symbol] = row.map((p) => (p === null ? null : Number(p.toPrecision(5))));
   }),
 );
-const dates = grid.map((t) => new Date(t * 1000).toISOString().slice(0, 10));
-const rows = assets.map(({ symbol }) => `    ${JSON.stringify(symbol)}: ${JSON.stringify(prices[symbol])}`);
-writeFileSync(file("content/prices.json"), `{\n  "dates": ${JSON.stringify(dates)},\n  "prices": {\n${rows.join(",\n")}\n  }\n}\n`);
-console.log(`${dates.length} weeks, ${dates[0]} to ${dates.at(-1)}, ${assets.length} assets`);
+const rows = assets.map(({ symbol }) => `${JSON.stringify(symbol)}:${JSON.stringify(prices[symbol])}`);
+writeFileSync(file("content/prices.json"), `{"start":"${date(0)}","prices":{\n${rows.join(",\n")}\n}}\n`);
+console.log(`${DAYS} days, ${date(0)} to ${date(DAYS - 1)}, ${assets.length} assets`);

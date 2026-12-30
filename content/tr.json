@@ -230,17 +230,14 @@
     "title": "Rebalancer: Portföyü Dengelemek Neyi Değiştirirdi? | BariaDAO",
     "description": "Bir kripto dağılımı seç ve otomatik dengelemenin yalnızca tutmaya kıyasla neyi değiştireceğini gerçek geçmiş fiyatlarla gör.",
     "h1": "Rebalancer",
-    "subtitle": "Gerçek fiyatlarla geçmişe bakış",
-    "intro": "Fiyatlar değiştikçe seçtiğin dağılım kayar. Dengeleme, büyüyenden biraz satıp geride kalandan alarak dağılımı yeniden kurar. Bunun hiçbir şey yapmamaya kıyasla neyi değiştireceğini gör.",
+    "subtitle": "Gerçek günlük fiyatlarla geçmişe bakış",
+    "intro": "Fiyatlar değiştikçe seçtiğin dağılım kayar. Dengeleme, büyüyenden biraz satıp geride kalandan alır. Bu sayfa yalnızca basit kuralı değil, tüm kural setini hiçbir şey yapmamayla karşılaştırır.",
     "never": "Bu sayfa bir gösterimdir. Asla işlem yapmaz ve cüzdan istemez.",
     "form": "Senin testin",
     "amount": "Başlangıç ($)",
-    "band": "Şu kadar kayınca dengele",
     "points": "{n} puan",
-    "bandNote": "Örnek: hedef %25 ve sınır 5 puan ise, %20’nin altında veya %30’un üstünde devreye girer.",
     "mix": "Hedef dağılım (%)",
     "sum": "Sayıların toplamı {sum}. %100’e göre ölçeklenir.",
-    "conservative": "Temkinli dağılım",
     "equal": "Eşit parçalar",
     "since": "Geçmişte başla",
     "year": "{n} yıl önce",
@@ -255,40 +252,102 @@
     "held": "Yalnızca tutulan",
     "tradesText": "{count} kez dengelendi. İşlemlerin toplam maliyeti {cost}.",
     "oneTrade": "Bir kez dengelendi. İşlemlerin toplam maliyeti {cost}.",
-    "noTrades": "Dağılım yeterince kaymadı, bu yüzden hiç işlem olmadı.",
+    "noTrades": "Hiçbir işlem kurallardan geçmedi.",
     "falls": "Yoldaki en büyük düşüş: dengelemeyle {rebalanced}, dengelemeden {held}.",
     "left": "Başlangıçta henüz işlem görmedikleri için dahil değil: {names}. Payları diğerlerine dağıtılır.",
     "none": "En az bir varlığa pay ver.",
     "chart": "Zaman içinde değer",
-    "driftTitle": "Dağılım nasıl kayar?",
-    "driftBody": "Hiç dengelemeseydin dağılımın bugün böyle olurdu.",
-    "heldNow": "Bugünkü pay, yalnızca tutulan",
     "target": "Hedef",
     "asset": "Varlık",
     "price": "Fiyat değişimi",
     "luckTitle": "Şans mıydı?",
-    "luckBody": "Tek bir başlangıç günü pek bir şey kanıtlamaz. Bu yüzden son beş yıldaki her başlangıç haftasını aynı süreyle deniyoruz.",
+    "luckBody": "Tek bir başlangıç günü pek bir şey kanıtlamaz. Bu yüzden son beş yılda iki hafta arayla başlangıç günlerini aynı süreyle deniyoruz. Bu dönemler çakışır, yani her biri ayrı bir kanıt değildir.",
     "luckCount": "{better} / {count}",
     "luckText": "{count} dönemin {better} tanesinde dengeleme, tutmanın üzerinde bitti.",
     "luckRange": "En kötü: {worst}. Orta: {middle}. En iyi: {best}.",
     "luckFew": "Bu uzunlukta karşılaştırma için çok az dönem var. Daha kısa bir süre seç.",
     "how": [
-      "Kural: haftada bir dağılıma bakarız. Bir varlık hedefinden fazla uzaklaştıysa her şey hedefe geri döner.",
-      "Maliyet: her işlem, ücretler ve fiyat farkları için işlem tutarının {cost} kadarına mal olur.",
-      "Tutma: aynı başlangıç ve aynı dağılım, ama hiçbir şey satılmaz.",
-      "Ne zaman işe yarar: fiyatlar inip çıkarken. Ne zaman zarar verir: bir varlık sürekli yükselirken, çünkü erken satılır.",
-      "Geriye bakış: bu dağılım Kasım 2026’da seçildi. Bu projelerin ayakta kaldığını zaten biliyorduk.",
-      "Dahil olmayanlar: vergiler, stake ödülleri ve iki hafta arasındaki fiyatlar."
+      "Basit kural: bir varlık hedefinden {band} puandan fazla uzaklaşırsa hedefe dön. Teknikler neyin, ne zaman ve ne kadar değişeceğini belirler.",
+      "Geleceğe bakmak yok: her gün, yalnızca bir önceki güne kadarki fiyatlarla karar verilir.",
+      "Ayarlar: araştırma notlarımızdan ve genel uygulamadan gelir. En iyi sayıları aramadık.",
+      "Maliyet: her işlem, ücretler ve fiyat farkları için satılan tutarın {cost} kadarına mal olur.",
+      "Geriye bakış: bu dağılım 2026’da seçildi. Bu projelerin ayakta kaldığını zaten biliyorduk. Bu, iki sonucu da daha iyi gösterir.",
+      "Dahil olmayanlar: vergiler ve gün içindeki fiyatlar."
     ],
     "note": "BariaSAFE bu varlıkların bazılarını tutuyor, yani tarafsız değiliz. Geçmiş sonuçlar geleceği göstermez. Bu sayfa bilgi verir, teklif veya yatırım tavsiyesi değildir. Otomatik dengeleme yol haritamızda; bugün çalışan bir sistem yok. Girdiğin bilgiler tarayıcında kalır.",
-    "textResult": "Temkinli dağılım, başlangıçta 1.000 $ ve 5 puanlık sınırla:",
+    "textResult": "Varsayılan dağılım, başlangıçta 1.000 $ ve tüm teknikler açıkken:",
     "textHead": [
       "Başlangıç",
-      "Dengelenen",
+      "Tüm teknikler",
+      "Basit kural",
       "Yalnızca tutulan",
-      "Fark",
-      "Dengelemenin daha yüksek bittiği dönemler"
-    ]
+      "Tutmaya göre fark",
+      "Daha yüksek bittiği başlangıç günleri"
+    ],
+    "loading": "Fiyatlar yükleniyor…",
+    "failed": "Fiyatlar yüklenemedi. Lütfen sayfayı yenile.",
+    "defaultMix": "Varsayılan dağılım",
+    "simple": "Yalnızca basit kural, {band} puanlık sınırla: {difference}.",
+    "oneTitle": "Tek bir varlığa mı bağlı?",
+    "one": "{name} olmasaydı sonuç {difference} yerine {without} olurdu. Başka hiçbir varlığın tek başına etkisi daha büyük değil.",
+    "techTitle": "Teknikler",
+    "techBody": "Araştırmamızdan on kural. Her birini açıp kapatabilirsin. Sayı, seçilen sürede sonuca kaç yüzde puanı eklediğini gösterir.",
+    "allOn": "Hepsi açık",
+    "allOff": "Hepsi kapalı: basit kural",
+    "effectNote": "Kurallar birbirini etkiler, bu yüzden sayılar toplanmaz. Bir dönemde zarar veren kural başka bir dönemde yardımcı olabilir.",
+    "techniques": {
+      "benefit": {
+        "name": "Beklenen fayda.",
+        "text": "Yalnızca son 90 günün dalgalanması, maliyetten büyük bir kazanç gösteriyorsa işlem yap."
+      },
+      "shield": {
+        "name": "Dolar kalkanı.",
+        "text": "Bitcoin 200 günlük ortalamasının altındayken en az %25 dolar tut."
+      },
+      "filter": {
+        "name": "Düşen varlık filtresi.",
+        "text": "200 günlük ortalamasının altında olan ve Bitcoin’in de gerisinde kalan varlığı alma."
+      },
+      "strength": {
+        "name": "Göreli güç.",
+        "text": "En güçlü üçte bir için hedefi yükselt, en zayıf üçte bir için düşür."
+      },
+      "volatility": {
+        "name": "Sakin veya dalgalı piyasa.",
+        "text": "Fiyatlar çok dalgalanırken 2,5 puanda, sakinken 6 puanda harekete geç."
+      },
+      "ranges": {
+        "name": "Kendi sınırları.",
+        "text": "Her varlığın kendi en düşük ve en yüksek payı vardır."
+      },
+      "winners": {
+        "name": "Kazananı bırak.",
+        "text": "Fazla büyüyenin yalnızca yarısını sat."
+      },
+      "half": {
+        "name": "Yarım işlemler.",
+        "text": "Her seferinde kaymanın yalnızca yarısını düzelt."
+      },
+      "pairs": {
+        "name": "Eşli varlıklar.",
+        "text": "Aave ile Chainlink veya Ethereum ile Aerodrome çok ayrışınca ucuz olana yönel."
+      },
+      "vote": {
+        "name": "Üç oy.",
+        "text": "Cesur, temkinli ve şüpheci üç kural oy verir. İkisi anlaşmalıdır."
+      }
+    },
+    "untestedTitle": "Burada denenmeyenler",
+    "untested": [
+      "Borsalar arası fiyat farkından işlem ve en iyi rotayı seçmek. Geçmiş günlük fiyatlar bunu gösteremez.",
+      "Haberler, olaylar ve piyasa havası. Bunların güvenilir bir geçmiş kaydı elimizde yok.",
+      "Toplu açık artırmalar ve düşük ağ ücretini beklemek. Bunlar varsaydığımız maliyeti düşürürdü.",
+      "Bekleyen dolarların faizi ve stake. Yalnızca tutan biri de bunları kazanabilir."
+    ],
+    "tokensTitle": "Daha çok mu, daha az mı token?",
+    "tokensBody": "Dengeleme, sahip olduğun token sayısını değiştirir. Burada her miktar yalnızca tutmayla karşılaştırılır.",
+    "tokens": "Token",
+    "part": "Bugünkü pay"
   },
   "roadmap": {
     "title": "Yol haritası",

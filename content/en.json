@@ -230,17 +230,14 @@
     "title": "Rebalancer: What Would It Have Changed? | BariaDAO",
     "description": "Choose a crypto mix and see, with real past prices, what automatic rebalancing would have changed compared with simply holding.",
     "h1": "Rebalancer",
-    "subtitle": "A look back, with real prices",
-    "intro": "Prices move, so a chosen mix drifts. Rebalancing sells some of what grew and buys what fell behind, until the mix is right again. See what that would have changed compared with doing nothing.",
+    "subtitle": "A look back, with real daily prices",
+    "intro": "Prices move, so a chosen mix drifts. Rebalancing sells some of what grew and buys what fell behind. This page tests a full set of rules, not only the simple one, against doing nothing.",
     "never": "This page is a demonstration. It never trades and never asks for a wallet.",
     "form": "Your test",
     "amount": "Start with ($)",
-    "band": "Rebalance when an asset drifts by",
-    "points": "{n} points",
-    "bandNote": "Example: with a 25% target and 5 points, it acts below 20% or above 30%.",
+    "points": "{n} pts",
     "mix": "Target mix (%)",
     "sum": "Your numbers add up to {sum}. They are scaled to 100%.",
-    "conservative": "Conservative mix",
     "equal": "Equal parts",
     "since": "Start in the past",
     "year": "{n} year ago",
@@ -255,40 +252,102 @@
     "held": "Only held",
     "tradesText": "It rebalanced {count} times. Trading cost {cost} in total.",
     "oneTrade": "It rebalanced once. Trading cost {cost} in total.",
-    "noTrades": "The mix never drifted far enough, so there were no trades.",
+    "noTrades": "No trade passed the rules.",
     "falls": "Largest fall on the way: {rebalanced} with rebalancing, {held} without.",
     "left": "Not included, because they did not trade yet at the start: {names}. The others share their part.",
     "none": "Give at least one asset a part.",
     "chart": "Value over time",
-    "driftTitle": "How the mix drifts",
-    "driftBody": "This is where your mix would be today if you had never rebalanced.",
-    "heldNow": "Mix today, only held",
     "target": "Target",
     "asset": "Asset",
     "price": "Price change",
     "luckTitle": "Was it luck?",
-    "luckBody": "One starting day proves little. So we test every starting week in the last five years, for the same length of time.",
+    "luckBody": "One starting day proves little. So we test starting days two weeks apart over the last five years, for the same length of time. These periods overlap, so they are not separate proofs.",
     "luckCount": "{better} of {count}",
     "luckText": "Rebalancing ended above holding in {better} of {count} periods.",
     "luckRange": "Worst: {worst}. Middle: {middle}. Best: {best}.",
     "luckFew": "There are too few periods of this length to compare. Choose a shorter time.",
     "how": [
-      "Rule: once a week we look at the mix. If any asset is too far from its target, everything goes back to the target.",
-      "Costs: each trade costs {cost} of the amount traded, for fees and price differences.",
-      "Holding: the same start and the same mix, but nothing is ever sold.",
-      "When it helps: prices that swing up and down. When it hurts: one asset that keeps rising, because it is sold too early.",
-      "Hindsight: this mix was chosen in November 2026. We already knew that these projects had survived.",
-      "Not included: taxes, staking rewards, and prices between two weeks."
+      "Simple rule: if any asset is more than {band} points from its target, go back to the target. The techniques change when, what and how much.",
+      "No looking ahead: each day decides with prices up to the day before.",
+      "Settings: they come from our research notes and general practice. We did not search for the best numbers.",
+      "Costs: each trade costs {cost} of the amount sold, for fees and price differences.",
+      "Hindsight: this mix was chosen in 2026. We already knew that these projects had survived. That makes both results look better.",
+      "Not included: taxes, and prices within a day."
     ],
     "note": "BariaSAFE holds some of these assets, so we are not neutral. Past results do not predict the future. This is information, not an offer or investment advice. An automatic rebalancer is on our roadmap; none is running today. What you enter stays in your browser.",
-    "textResult": "With the conservative mix, $1,000 at the start and a limit of 5 points:",
+    "textResult": "With the default mix, $1,000 at the start and all techniques on:",
     "textHead": [
       "Start",
-      "Rebalanced",
+      "All techniques",
+      "Simple rule",
       "Only held",
-      "Difference",
-      "Periods where rebalancing ended higher"
-    ]
+      "Difference to holding",
+      "Starting days where it ended higher"
+    ],
+    "loading": "Loading prices…",
+    "failed": "The prices could not be loaded. Please reload the page.",
+    "defaultMix": "Default mix",
+    "simple": "The simple rule alone, with a {band}-point limit: {difference}.",
+    "oneTitle": "Does it depend on one asset?",
+    "one": "Without {name}, the result would be {without} instead of {difference}. No other single asset matters more.",
+    "techTitle": "The techniques",
+    "techBody": "Ten rules from our research. Switch each one on or off. The number shows what it adds to the result for the chosen time, in percentage points.",
+    "allOn": "All on",
+    "allOff": "All off: simple rule",
+    "effectNote": "The rules work on each other, so the numbers do not add up. A rule that hurt in one period can help in another.",
+    "techniques": {
+      "benefit": {
+        "name": "Expected benefit.",
+        "text": "Trade only if swings in the last 90 days suggest a gain larger than the cost."
+      },
+      "shield": {
+        "name": "Dollar shield.",
+        "text": "Hold at least 25% in dollars while Bitcoin is below its 200-day average."
+      },
+      "filter": {
+        "name": "Falling asset filter.",
+        "text": "Do not buy an asset that is below its 200-day average and also behind Bitcoin."
+      },
+      "strength": {
+        "name": "Relative strength.",
+        "text": "Aim higher for the strongest third of assets and lower for the weakest third."
+      },
+      "volatility": {
+        "name": "Calm or wild market.",
+        "text": "Act at 2.5 points when prices swing a lot, and at 6 points when they are calm."
+      },
+      "ranges": {
+        "name": "Own limits.",
+        "text": "Each asset has its own lowest and highest part."
+      },
+      "winners": {
+        "name": "Let winners run.",
+        "text": "Sell only half of what grew too large."
+      },
+      "half": {
+        "name": "Half-size trades.",
+        "text": "Correct only half of the drift each time."
+      },
+      "pairs": {
+        "name": "Paired assets.",
+        "text": "When Aave and Chainlink, or Ethereum and Aerodrome, move far apart, lean towards the cheaper one."
+      },
+      "vote": {
+        "name": "Three votes.",
+        "text": "A bold, a careful and a doubting rule vote. Two must agree."
+      }
+    },
+    "untestedTitle": "Not tested here",
+    "untested": [
+      "Trading between exchanges for a price gap, and choosing the best route. Past daily prices cannot show this.",
+      "News, events and market mood. We have no reliable past record of them.",
+      "Batch auctions and waiting for low network fees. They would lower the cost we assume.",
+      "Interest on idle dollars and staking. Someone who only holds can earn them too."
+    ],
+    "tokensTitle": "More tokens or fewer?",
+    "tokensBody": "Rebalancing changes how many tokens you own. This compares each amount with only holding.",
+    "tokens": "Tokens",
+    "part": "Part today"
   },
   "roadmap": {
     "title": "Roadmap",

@@ -107,6 +107,7 @@ test("search engines and AI assistants get every language", () => {
     assert.ok(map.includes(`<loc>${site.url}/${lang.path}calculator/</loc>`));
     assert.doesNotMatch(read(`dist/${lang.path}calculator/index.md.txt`), /undefined|\[object|NaN/);
     assert.ok(map.includes(`<loc>${site.url}/${lang.path}rebalancer/</loc>`));
+    assert.doesNotMatch(read(`dist/${lang.path}rebalancer/index.html`), /\{(cost|band|n)\}<\/li>/);
     assert.doesNotMatch(read(`dist/${lang.path}rebalancer/index.md.txt`), /undefined|\[object|NaN|\{\w+\}/);
     const text = read(`dist/${lang.path}index.md.txt`);
     assert.ok(index.includes(`${site.url}/${lang.path}index.md.txt`));
