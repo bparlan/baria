@@ -117,7 +117,7 @@ ${Object.keys(cases)
     </section>
 
     <section class="wide roadmap">
-      <div class="heading"><h2>${esc(c.factsTitle)}</h2><p>${esc(c.factsBody)}</p></div>
+      <div class="heading"><h2>${esc(c.factsTitle)}</h2><p>${esc(c.factsBody)} <a href="../projects/">${esc(t.protocols.button)}</a></p></div>
 ${projects.map(card).join("\n")}
     </section>
 

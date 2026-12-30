@@ -11,12 +11,15 @@
 
 - [BariaDAO | Decentralised Collective Intelligence](https://baria.bparlan.com/index.md.txt): English
 - [Own the Rails: Crypto Infrastructure Calculator | BariaDAO](https://baria.bparlan.com/calculator/index.md.txt): English
+- [Projects We Use and Support | BariaDAO](https://baria.bparlan.com/projects/index.md.txt): English
 - [Rebalancer: What Would It Have Changed? | BariaDAO](https://baria.bparlan.com/rebalancer/index.md.txt): English
 - [BariaDAO | Merkeziyetsiz Kolektif Zekâ](https://baria.bparlan.com/tr/index.md.txt): Türkçe
 - [Own the Rails: Kripto Altyapı Hesaplayıcısı | BariaDAO](https://baria.bparlan.com/tr/calculator/index.md.txt): Türkçe
+- [Kullandığımız ve Desteklediğimiz Projeler | BariaDAO](https://baria.bparlan.com/tr/projects/index.md.txt): Türkçe
 - [Rebalancer: Portföyü Dengelemek Neyi Değiştirirdi? | BariaDAO](https://baria.bparlan.com/tr/rebalancer/index.md.txt): Türkçe
 - [BariaDAO | Αποκεντρωμένη Συλλογική Νοημοσύνη](https://baria.bparlan.com/el/index.md.txt): Ελληνικά
 - [Own the Rails: Υπολογιστής υποδομών crypto | BariaDAO](https://baria.bparlan.com/el/calculator/index.md.txt): Ελληνικά
+- [Έργα που χρησιμοποιούμε και στηρίζουμε | BariaDAO](https://baria.bparlan.com/el/projects/index.md.txt): Ελληνικά
 - [Rebalancer: Τι θα άλλαζε η εξισορρόπηση; | BariaDAO](https://baria.bparlan.com/el/rebalancer/index.md.txt): Ελληνικά
 
 ## Links

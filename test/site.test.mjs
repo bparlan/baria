@@ -31,7 +31,7 @@ for (const lang of site.languages) {
     for (const [, path] of html.matchAll(new RegExp(`(?:href|content)="${site.url}/([^"]*)"`, "g"))) {
       assert.ok(existsSync(at(`dist/${path === "" || path.endsWith("/") ? path + "index.html" : path}`)), `${path} is missing`);
     }
-    for (const tool of ["calculator", "rebalancer"]) {
+    for (const tool of ["calculator", "projects", "rebalancer"]) {
       assert.ok(html.includes(`href="./${tool}/"`), `the landing page links to ${tool}`);
       const page = read(`dist/${lang.path}${tool}/index.html`);
       assert.doesNotMatch(page, /undefined|NaN|\[object/);
@@ -48,6 +48,21 @@ for (const lang of site.languages) {
     }
   });
 }
+
+test("every listed project is explained in every language, with a card to jump to", () => {
+  const glossary = JSON.parse(read("content/glossary.json"));
+  const keys = glossary.groups.flatMap((g) => g.projects);
+  assert.deepEqual([...keys].sort(), Object.keys(glossary.projects).sort());
+  for (const lang of site.languages) {
+    const home = read(`dist/${lang.path}index.html`);
+    const page = read(`dist/${lang.path}projects/index.html`);
+    assert.doesNotMatch(read(`dist/${lang.path}projects/index.md.txt`), /undefined|\[object|NaN/);
+    for (const key of keys) {
+      assert.ok(home.includes(`href="./projects/#${key}"`), key);
+      assert.ok(page.includes(`id="${key}"`), key);
+    }
+  }
+});
 
 test("every signer links to the explorer, and one without a profile has no other detail", () => {
   const html = read("dist/index.html");
@@ -98,7 +113,7 @@ test("support signature is packaged the way EAS expects", () => {
 test("search engines and AI assistants get every language", () => {
   const map = read("dist/sitemap.xml");
   const index = read("dist/llms.txt");
-  for (const file of ["llms.txt", ...site.languages.flatMap((l) => [`${l.path}index.md.txt`, `${l.path}calculator/index.md.txt`, `${l.path}rebalancer/index.md.txt`])]) {
+  for (const file of ["llms.txt", ...site.languages.flatMap((l) => [`${l.path}index.md.txt`, `${l.path}calculator/index.md.txt`, `${l.path}rebalancer/index.md.txt`, `${l.path}projects/index.md.txt`])]) {
     assert.ok(read(`dist/${file}`).startsWith("\uFEFF#"), `${file} must start with the UTF-8 mark`);
   }
   assert.match(read("dist/robots.txt"), new RegExp(`Allow: /\\n\\nSitemap: ${site.url}/sitemap.xml`));

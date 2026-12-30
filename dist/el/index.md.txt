@@ -51,19 +51,32 @@ Source: https://baria.bparlan.com/el/
 
 [Δείτε τις όλες στο EAS](https://base.easscan.org/address/0x37Dd1341c168Cf89d640331fDb527E67478A678d)
 
-## Πρωτόκολλα που χρησιμοποιούμε
+## Χρησιμοποιούμε και στηρίζουμε
 
-Δίκτυα και πρωτόκολλα στα οποία λειτουργεί το ταμείο, μέσω των οποίων συναλλάσσεται ή των οποίων token κρατά. Η αναφορά τους δεν σημαίνει συνεργασία.
+Δίκτυα και έργα που το ταμείο χρησιμοποιεί ή κρατά, ή που παρακολουθούμε μακροπρόθεσμα. Επιλέξτε ένα για να διαβάσετε τι κάνει. Η αναφορά τους δεν σημαίνει συνεργασία.
 
-- [Safe](https://safe.global)
-- [Base](https://base.org)
-- [Arbitrum](https://arbitrum.io)
-- [Aerodrome](https://aerodrome.finance)
-- [CoW Swap](https://cow.fi)
-- [Uniswap](https://uniswap.org)
-- [YO](https://yo.xyz)
-- [Aave](https://aave.com)
-- [Morpho](https://morpho.org)
+- [Bitcoin](https://bitcoin.org): Ψηφιακός χρυσός
+- [Zcash](https://z.cash): Ιδιωτικό ψηφιακό χρήμα
+- [USDC](https://www.circle.com/usdc): Ψηφιακά δολάρια
+- [Ethereum](https://ethereum.org): Δίκτυο διακανονισμού
+- [Solana](https://solana.com): Γρήγορο δίκτυο συναλλαγών
+- [NEAR](https://near.org): Δίκτυο για συναλλαγές ανάμεσα σε blockchain
+- [Base](https://base.org): Δίκτυο χαμηλού κόστους πάνω στο Ethereum
+- [Arbitrum](https://arbitrum.io): Δίκτυο χαμηλού κόστους πάνω στο Ethereum
+- [Chainlink](https://chain.link): Πάροχος δεδομένων για αγορές
+- [Uniswap](https://uniswap.org): Ανταλλακτήριο
+- [Aave](https://aave.com): Τράπεζα δανείων
+- [Morpho](https://morpho.org): Υποδομή δανεισμού
+- [Ondo](https://ondo.finance): Ομόλογα και μετοχές σε blockchain
+- [Aerodrome](https://aerodrome.finance): Το κύριο ανταλλακτήριο της Base
+- [Curve](https://curve.finance): Ανταλλακτήριο για στοιχεία με παρόμοια τιμή
+- [CoW Swap](https://cow.fi): Ανταλλακτήριο που ψάχνει την καλύτερη συναλλαγή
+- [YO](https://yo.xyz): Υπηρεσία που αναζητά καλές αποδόσεις
+- [Safe](https://safe.global): Κοινό πορτοφόλι. Σε αυτό λειτουργεί το BariaSAFE
+- [Render](https://rendernetwork.com): Αγορά για υπολογιστές γραφικών
+- [Akash](https://akash.network): Αγορά για υπολογιστές cloud
+- [The Graph](https://thegraph.com): Ευρετήριο αναζήτησης για δεδομένα blockchain
+- [Bio Protocol](https://www.bio.xyz): Κοινή χρηματοδότηση για την επιστήμη
 
 ## Οδικός χάρτης
 

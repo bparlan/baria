@@ -73,7 +73,7 @@ export const studies = {
   needles(c, w, h, t, e, _, pointer) {
     const l = light(c);
     const gap = 13;
-    const [nx, ny] = [floor(w / gap), floor(h / gap)];
+    const [nx, ny] = [Math.ceil(w / gap) + 1, Math.ceil(h / gap) + 1];
     const [ox, oy] = [(w - (nx - 1) * gap) / 2, (h - (ny - 1) * gap) / 2];
     const fx = pointer ? pointer.x : w / 2 + cos(t * TAU) * w * 0.28;
     const fy = pointer ? pointer.y : h / 2 + sin(t * TAU * 2) * h * 0.26;
@@ -96,8 +96,8 @@ export const studies = {
   // Treasury tools: a landscape of values, one line in front of the other.
   ridges(c, w, h, t, e) {
     const rows = 24;
-    const width = min(w * 0.86, 460);
-    const left = (w - width) / 2;
+    const width = w + 4;
+    const left = -2;
     for (let r = 0; r < rows; r++) {
       const f = r / (rows - 1);
       const base = mix(h * 0.36, h * 0.95, f);
@@ -123,14 +123,16 @@ export const studies = {
   // Long-term saving: seeds placed by the golden angle, as in a sunflower. Growth passes through them in rings.
   seeds(c, w, h, t, e) {
     const l = light(c);
-    const count = 620;
-    const size = min(w, h) * 0.47;
+    const size = Math.hypot(w, h) / 2 + 6; // Far enough to reach the corners
+    const count = Math.round((size / 4.35) ** 2);
     for (let i = 1; i < count; i++) {
       const f = sqrt(i / count);
       const a = i * 2.399963 + sin(t * TAU) * 0.35 * (1 - f);
       const wave = max(0, cos((f * 2.5 - t * 2) * TAU)) ** 3;
       const r = f * size * (1 + 0.03 * wave * e);
-      l.dot(w / 2 + cos(a) * r, h / 2 + sin(a) * r, 0.55 + f * 0.75 + wave * mix(0.7, 1.7, e), 0.25 + 0.75 * wave);
+      const [x, y] = [w / 2 + cos(a) * r, h / 2 + sin(a) * r];
+      if (x < -4 || y < -4 || x > w + 4 || y > h + 4) continue;
+      l.dot(x, y, 0.6 + f * 0.6 + wave * mix(0.7, 1.7, e), 0.25 + 0.75 * wave);
     }
     l.fill();
   },
@@ -138,7 +140,7 @@ export const studies = {
   // Education: the curve of a pendulum drawing machine. Simple rules, a rich figure.
   pendulum(c, w, h, t, e) {
     const l = light(c, 10);
-    const [sx, sy] = [min(w * 0.42, h * 0.95), h * 0.44];
+    const [sx, sy] = [w * 0.56, h * 0.54];
     const phase = t * TAU;
     let last;
     const steps = 2600;
@@ -159,7 +161,7 @@ export const studies = {
   voices(c, w, h, t, e, _, pointer) {
     const l = light(c, 14);
     const gap = 5.5;
-    const [nx, ny] = [floor(w / gap), floor(h / gap)];
+    const [nx, ny] = [Math.ceil(w / gap) + 1, Math.ceil(h / gap) + 1];
     const [ox, oy] = [(w - (nx - 1) * gap) / 2, (h - (ny - 1) * gap) / 2];
     const one = [w * 0.31, h * 0.5];
     const two = pointer ? [pointer.x, pointer.y] : [w * 0.69, h * 0.5];
@@ -170,9 +172,8 @@ export const studies = {
         const d1 = Math.hypot(x - one[0], y - one[1]);
         const d2 = Math.hypot(x - two[0], y - two[1]);
         const sum = sin(d1 * wave - t * TAU * 5) * exp(-d1 / (w * 0.3)) + sin(d2 * wave - t * TAU * 5) * exp(-d2 / (w * 0.3));
-        const edge = smooth(max(0, 1 - ((x - w / 2) / (w * 0.5)) ** 2)) * smooth(max(0, 1 - ((y - h / 2) / (h * 0.5)) ** 2));
-        const v = max(0, sum * 0.95 + 0.1) * sqrt(edge);
-        if (edge > 0.02) l.dot(x, y, 0.35 + v * mix(1.4, 2.1, e), 0.1 * edge + v * 0.95);
+        const v = max(0, sum * 0.95 + 0.1);
+        l.dot(x, y, 0.35 + v * mix(1.4, 2.1, e), 0.1 + v * 0.95);
       }
     }
     l.fill();
@@ -181,7 +182,7 @@ export const studies = {
   // BariaRealm: a cube in four dimensions turning through itself, with the traces of where it was.
   realm(c, w, h, t, e) {
     const l = light(c, 16);
-    const size = min(w, h) * 0.36;
+    const size = Math.hypot(w, h) * 0.33;
     const trails = 16;
     for (let k = trails - 1; k >= 0; k--) {
       const a = (t - k * mix(0.0035, 0.007, e)) * TAU;
@@ -206,6 +207,53 @@ export const studies = {
       }
     }
     l.stroke(0.8);
+  },
+
+  // Projects: a turning globe. Every project is a bright point, tied to the others by arcs that carry light.
+  globe(c, w, h, t, e) {
+    const l = light(c, 14);
+    const size = min(w, h) * 0.38;
+    const turn = t * TAU;
+    const place = (i, count) => {
+      const y = 1 - (2 * (i + 0.5)) / count;
+      const r = sqrt(1 - y * y);
+      return [r * cos(i * 2.399963), y, r * sin(i * 2.399963)];
+    };
+    const project = ([x, y, z]) => {
+      const [px, pz] = [x * cos(turn) - z * sin(turn), x * sin(turn) + z * cos(turn)];
+      const [py, qz] = [y * cos(0.35) - pz * sin(0.35), y * sin(0.35) + pz * cos(0.35)];
+      return [w / 2 + px * size, h / 2 + py * size, qz];
+    };
+    for (let i = 0; i < 700; i++) {
+      const [x, y, z] = project(place(i, 700));
+      l.dot(x, y, 0.45, 0.06 + 0.2 * smooth((z + 1) / 2));
+    }
+    l.fill();
+    const lines = light(c, 14);
+    const nodes = Array.from({ length: 22 }, (_, i) => place(i, 22));
+    nodes.forEach((a, i) => {
+      for (const step of [3, 8]) {
+        const b = nodes[(i + step) % 22];
+        let last;
+        for (let k = 0; k <= 26; k++) {
+          const u = k / 26;
+          const p = a.map((v, axis) => v * (1 - u) + b[axis] * u);
+          const length = Math.hypot(...p);
+          const lift = 1 + 0.34 * sin(u * PI) * (step === 8 ? 1 : 0.6);
+          const q = project(p.map((v) => (v / length) * lift));
+          const run = exp(-((((u - t * 3 + dice[i * 5 + step] + 10) % 1) + 1) % 1) * 9);
+          if (last) lines.line(last[0], last[1], q[0], q[1], (0.05 + 0.2 * smooth((q[2] + 1.3) / 2.6)) + run * mix(0.25, 0.8, e) * smooth((q[2] + 1.3) / 2.6));
+          last = q;
+        }
+      }
+    });
+    lines.stroke(0.8);
+    const bright = light(c);
+    for (const node of nodes) {
+      const [x, y, z] = project(node);
+      bright.dot(x, y, mix(1.2, 2.6, smooth((z + 1) / 2)), 0.25 + 0.75 * smooth((z + 1) / 2));
+    }
+    bright.fill();
   },
 
   // Own the Rails: many tracks run through one narrow point and open again.
@@ -248,7 +296,7 @@ export const studies = {
   },
 };
 
-const SECONDS = { knot: 16, needles: 14, ridges: 12, seeds: 11, pendulum: 18, voices: 9, realm: 13, rails: 10, balance: 14 };
+const SECONDS = { knot: 16, needles: 14, ridges: 12, seeds: 11, pendulum: 18, voices: 9, realm: 13, rails: 10, balance: 14, globe: 20 };
 const still = matchMedia("(prefers-reduced-motion: reduce)");
 
 export function startStudies(options = {}) {
@@ -316,6 +364,14 @@ export function startStudies(options = {}) {
   }
   // The edge light runs only while it is seen. It joins the backdrop's own clock, so both always show the same colours.
   const backdrop = document.querySelector(".backdrop");
+  for (const area of document.querySelectorAll(".box:not(.hero), .tool")) {
+    const shine = () => area.classList.add("glow");
+    area.addEventListener("pointerenter", shine);
+    area.addEventListener("focusin", shine);
+    area.addEventListener("transitionend", (event) => {
+      if (event.target === area && event.pseudoElement === "::before" && getComputedStyle(area, "::before").opacity === "0") area.classList.remove("glow");
+    });
+  }
   document.addEventListener("animationstart", (event) => {
     if (event.animationName !== "rainbow" || !event.pseudoElement) return;
     const [clock] = backdrop.getAnimations();

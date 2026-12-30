@@ -1,0 +1,44 @@
+{
+  "groups": [
+    { "key": "money", "projects": ["bitcoin", "zcash", "usdc"] },
+    { "key": "networks", "projects": ["ethereum", "solana", "near", "base", "arbitrum"] },
+    { "key": "finance", "projects": ["chainlink", "uniswap", "aave", "morpho", "ondo", "aerodrome", "curve", "cowswap", "yo", "safe"] },
+    { "key": "computing", "projects": ["render", "akash", "graph", "bio"] }
+  ],
+  "projects": {
+    "bitcoin": { "name": "Bitcoin", "symbol": "BTC", "logo": "BTC.svg", "url": "https://bitcoin.org", "calculator": true },
+    "zcash": { "name": "Zcash", "symbol": "ZEC", "logo": "ZEC.svg", "url": "https://z.cash", "id": "zcash" },
+    "usdc": { "name": "USDC", "symbol": "USDC", "logo": "USDC.svg", "url": "https://www.circle.com/usdc", "id": "usd-coin", "stable": true },
+    "ethereum": { "name": "Ethereum", "symbol": "ETH", "logo": "ETH.svg", "url": "https://ethereum.org", "calculator": true },
+    "solana": { "name": "Solana", "symbol": "SOL", "logo": "SOL.svg", "url": "https://solana.com", "id": "solana", "fees": ["solana"] },
+    "near": { "name": "NEAR", "symbol": "NEAR", "logo": "NEAR.svg", "url": "https://near.org", "id": "near", "fees": ["near", "near-intents"] },
+    "base": { "name": "Base", "logo": "base.svg", "url": "https://base.org", "fees": ["base"] },
+    "arbitrum": { "name": "Arbitrum", "symbol": "ARB", "logo": "arbitrum.svg", "url": "https://arbitrum.io", "id": "arbitrum", "fees": ["arbitrum"] },
+    "chainlink": { "name": "Chainlink", "symbol": "LINK", "logo": "LINK.svg", "url": "https://chain.link", "calculator": true },
+    "uniswap": { "name": "Uniswap", "symbol": "UNI", "logo": "UNI.svg", "url": "https://uniswap.org", "calculator": true },
+    "aave": { "name": "Aave", "symbol": "AAVE", "logo": "AAVE.svg", "url": "https://aave.com", "calculator": true },
+    "morpho": { "name": "Morpho", "symbol": "MORPHO", "logo": "MORPHO.png", "url": "https://morpho.org", "calculator": true },
+    "ondo": { "name": "Ondo", "symbol": "ONDO", "logo": "ONDO.png", "dark": true, "url": "https://ondo.finance", "id": "ondo-finance", "fees": ["ondo-yield-assets", "ondo-global-markets"] },
+    "aerodrome": { "name": "Aerodrome", "symbol": "AERO", "logo": "AERO.svg", "url": "https://aerodrome.finance", "fees": ["aerodrome-v1", "aerodrome-slipstream", "aero-basic", "aero-slipstream"] },
+    "curve": { "name": "Curve", "symbol": "CRV", "logo": "CRV.svg", "url": "https://curve.finance", "id": "curve-dao-token", "fees": ["curve-dex"] },
+    "cowswap": { "name": "CoW Swap", "symbol": "COW", "logo": "cowswap.svg", "url": "https://cow.fi", "id": "cow-protocol" },
+    "yo": { "name": "YO", "symbol": "YO", "logo": "YO.png", "url": "https://yo.xyz" },
+    "safe": { "name": "Safe", "symbol": "SAFE", "logo": "safe.svg", "url": "https://safe.global", "id": "safe", "fees": ["safe"] },
+    "render": { "name": "Render", "symbol": "RENDER", "logo": "RENDER.svg", "url": "https://rendernetwork.com", "id": "render-token", "fees": ["render-network-bme"] },
+    "akash": { "name": "Akash", "symbol": "AKT", "logo": "AKT.svg", "url": "https://akash.network", "id": "akash-network" },
+    "graph": { "name": "The Graph", "symbol": "GRT", "logo": "GRT.svg", "url": "https://thegraph.com", "id": "the-graph" },
+    "bio": { "name": "Bio Protocol", "symbol": "BIO", "logo": "BIO.png", "url": "https://www.bio.xyz", "id": "bio-protocol" }
+  },
+  "sources": [
+    { "name": "DefiLlama", "url": "https://defillama.com" },
+    { "name": "CoinGecko", "url": "https://www.coingecko.com" },
+    { "name": "The Block on Aero", "url": "https://theblock.co/news/defi/2026-10-21-aerodrome-velodrome-merge-aero-421514" },
+    { "name": "Akash", "url": "https://akash.network/roadmap/aep-76/" },
+    { "name": "Render", "url": "https://know.rendernetwork.com/basics/burn-mint-equilibrium" },
+    { "name": "The Graph", "url": "https://thegraph.com/docs/en/tokenomics" },
+    { "name": "Safe Foundation", "url": "https://safefoundation.org/blog/safe-launches-safenet-beta" },
+    { "name": "YO", "url": "https://docs.yo.xyz/user-guides/usdyo-token" },
+    { "name": "Curve", "url": "https://news.curve.finance/crv-emission-rate-gets-a-cut-as-programmed/" },
+    { "name": "Blockworks on Ondo", "url": "https://blockworks.com/token-transparency/filing/ondo" }
+  ]
+}

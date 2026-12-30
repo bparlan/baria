@@ -1,0 +1,175 @@
+﻿# Kullandığımız ve Desteklediğimiz Projeler | BariaDAO
+
+Source: https://baria.bparlan.com/tr/projects/
+
+> BariaDAO portföyündeki her proje ne yapar, tutmak sana ne sağlar, değer tokena nasıl ulaşır ve ne ters gidebilir.
+
+Bunlar BariaDAO’nun kullandığı, tuttuğu veya uzun vadede izlediği projeler. Karşılaştırabilmen için her biri aynı şekilde anlatılıyor.
+
+## Para
+
+### [Bitcoin](https://bitcoin.org) (BTC)
+
+- Benzediği yapı: Dijital altın
+- Sahibine ne sağlar: Paranın kendisi. Geliri ve oy hakkı yoktur.
+- Değer tokena nasıl ulaşır: Geliri yoktur. Değeri sınırlı arzına ve insanların onu elinde tutmak istemesine dayanır.
+- Ana risk: Talep azalabilir ve beklerken hiçbir ödeme yapılmaz.
+
+### [Zcash](https://z.cash) (ZEC)
+
+- Benzediği yapı: Gizli dijital para
+- Sahibine ne sağlar: Yalnızca coin. Tutarı ve adresleri gizleyerek gönderebilirsin. Geliri yoktur.
+- Değer tokena nasıl ulaşır: Geliri yoktur. Bitcoin gibi en fazla 21 milyon adet olabilir. Değeri, insanların gizli para istemesine dayanır.
+- Ana risk: Gizli coinlere karşı kurallar, alıp satmayı zorlaştırabilir.
+
+### [USDC](https://www.circle.com/usdc) (USDC)
+
+- Benzediği yapı: Dijital dolar
+- Sahibine ne sağlar: Bir dolar değerinde kalmak için yapılmış bir coin. Karşılığındaki rezervleri Circle şirketi tutar.
+- Değer tokena nasıl ulaşır: Büyümesi amaçlanmaz. Rezervlerin faizini Circle kazanır, tutanlar kazanmaz.
+- Ana risk: Tek bir şirkete ve onun bankalarına bağlıdır. Mart 2023’te kısa süre bir doların altına düştü.
+
+## Ağlar
+
+### [Ethereum](https://ethereum.org) (ETH)
+
+- Benzediği yapı: Takas ve mutabakat ağı
+- Sahibine ne sağlar: Ağ ücretlerini öder ve ödül için stake edilebilir. Değişikliklerde resmî bir oy hakkı yoktur.
+- Değer tokena nasıl ulaşır: Kullanıcılar ücretleri ETH ile öder ve bir bölümü yakılır (yok edilir). Stake edenler ödül kazanır.
+- Ana risk: Üzerine kurulan ucuz ağlar artık ona çok az ödüyor.
+
+### [Solana](https://solana.com) (SOL)
+
+- Benzediği yapı: Hızlı bir işlem ağı
+- Sahibine ne sağlar: Ağ ücretlerini öder ve ödül için stake edilebilir.
+- Değer tokena nasıl ulaşır: Kullanıcılar ücretleri SOL ile öder ve bir kısmı yok edilir. Stake edenler, çoğu yeni tokenlardan gelen ödüller kazanır.
+- Ana risk: Kullanımının büyük kısmı kısa vadeli alım satımdır ve hızla kaybolabilir. Ağ geçmişte birkaç kez durdu.
+
+### [NEAR](https://near.org) (NEAR)
+
+- Benzediği yapı: Blokzincirler arası işlem ağı
+- Sahibine ne sağlar: Ağ ücretlerini öder, ödül için stake edilebilir ve oy hakkı verir.
+- Değer tokena nasıl ulaşır: Blokzincirler arası işlemlerin ücretleriyle NEAR satın alınır. Stake edenler yeni token kazanır.
+- Ana risk: Ağın kendisi az kazanır. Gelirin çoğu tek bir üründen gelir.
+
+### [Base](https://base.org)
+
+- Benzediği yapı: Ethereum üzerine kurulu düşük maliyetli ağ
+- Sahibine ne sağlar: Tutulacak bir şey yok. Resmî bir Base tokenı bulamadık. Bu adla satılan coinlere dikkat et.
+- Değer tokena nasıl ulaşır: Kullanıcılar ücretleri ETH ile öder. Gelirin çoğu, ağı işleten Coinbase şirketine gider.
+- Ana risk: Tek bir şirket işletir ve kurallarını değiştirebilir.
+
+### [Arbitrum](https://arbitrum.io) (ARB)
+
+- Benzediği yapı: Ethereum üzerine kurulu düşük maliyetli ağ
+- Sahibine ne sağlar: Ağın kuralları ve hazinesi için oy hakkı. Doğrudan ödeme yoktur.
+- Değer tokena nasıl ulaşır: Ücretler ortak hazineye gider. Nasıl kullanılacağına token sahipleri oy verir.
+- Ana risk: Piyasaya hâlâ yeni token giriyor ve benzer ağlar fiyatla rekabet ediyor.
+
+## Finans
+
+### [Chainlink](https://chain.link) (LINK)
+
+- Benzediği yapı: Piyasalar için veri sağlayıcısı
+- Sahibine ne sağlar: Yer olduğunda ödül için stake edilebilir. Oy hakkı ve gelirden doğrudan pay yoktur.
+- Değer tokena nasıl ulaşır: Gelir, bir rezerv için LINK almakta kullanılır. Stake edenler ayrı bir ödül kazanır ama yer sınırlıdır.
+- Ana risk: Piyasaya hâlâ çok sayıda yeni token giriyor.
+
+### [Uniswap](https://uniswap.org) (UNI)
+
+- Benzediği yapı: Borsa
+- Sahibine ne sağlar: Projenin kuralları, ücretleri ve hazinesi için oy hakkı. Doğrudan ödeme yoktur, ancak yakılan tokenlar senin payını büyütür.
+- Değer tokena nasıl ulaşır: İşlem ücretlerinin bir bölümü UNI yakmak için kullanılır.
+- Ana risk: Kullanıcılar hızla daha ucuz bir borsaya geçebilir.
+
+### [Aave](https://aave.com) (AAVE)
+
+- Benzediği yapı: Kredi bankası
+- Sahibine ne sağlar: Projenin kuralları ve hazinesi için oy hakkı. Doğrudan ödeme yoktur.
+- Değer tokena nasıl ulaşır: Gelir, AAVE satın alabilen ortak bir hazineye gider. Verilere göre Mayıs 2026’dan beri alım yok.
+- Ana risk: Batık krediler veya bir saldırı zarara yol açabilir.
+
+### [Morpho](https://morpho.org) (MORPHO)
+
+- Benzediği yapı: Kredi altyapısı
+- Sahibine ne sağlar: Ücretin devreye alınması dahil, proje için oy hakkı. Bugün geliri yoktur.
+- Değer tokena nasıl ulaşır: Bugün tokena hiçbir şey ulaşmıyor. Sahipleri oylamayla bir ücreti devreye alabilir.
+- Ana risk: Token hiçbir şey kazanmazken proje büyüyebilir.
+
+### [Ondo](https://ondo.finance) (ONDO)
+
+- Benzediği yapı: Blokzincirde tahvil ve hisse
+- Sahibine ne sağlar: Projenin bir bölümünde oy hakkı. Şirket veya sunduğu fonlar üzerinde hak vermez.
+- Değer tokena nasıl ulaşır: Bugün tokena ulaşan bir şey bulamadık. Token sahipleri bunu oylamayla değiştirebilir.
+- Ana risk: Token hiçbir şey kazanmazken iş büyüyebilir. Tokenların yaklaşık yarısı henüz piyasaya çıkmadı.
+
+### [Aerodrome](https://aerodrome.finance) (AERO)
+
+- Benzediği yapı: Base’deki ana borsa
+- Sahibine ne sağlar: Kilitlenen tokenlar, hangi havuzların ödül alacağını oylar.
+- Değer tokena nasıl ulaşır: İşlem ücretleri, tokenlarını kilitleyip oy verenlere gider.
+- Ana risk: Ödül olarak çok sayıda yeni token üretilir. Ekim 2026’da Velodrome ile birleşti ve yeni bir tokena geçmeye başladı; bu yüzden rakamlarını karşılaştırmak zor.
+
+### [Curve](https://curve.finance) (CRV)
+
+- Benzediği yapı: Fiyatı birbirine yakın varlıkların borsası
+- Sahibine ne sağlar: Kilitlenen tokenlar oy hakkı ve ücretlerden pay verir.
+- Değer tokena nasıl ulaşır: İşlem ücretlerinin bir kısmı CRV kilitleyenlere ödenir.
+- Ana risk: Her yıl azalsa da hâlâ her gün yeni token üretiliyor. Daha yeni borsalar onunla rekabet ediyor.
+
+### [CoW Swap](https://cow.fi) (COW)
+
+- Benzediği yapı: En iyi işlemi arayan borsa
+- Sahibine ne sağlar: Projenin kuralları ve hazinesi için oy hakkı. Doğrudan ödeme yoktur.
+- Değer tokena nasıl ulaşır: Proje geliriyle COW satın alabilir, ama yapıp yapmayacağına ve zamanına kendisi karar verir.
+- Ana risk: Alımlar garanti değildir ve başka hizmetler bu fikri kopyalayabilir.
+
+### [YO](https://yo.xyz) (YO)
+
+- Benzediği yapı: İyi getiri arayan bir hizmet
+- Sahibine ne sağlar: Oy vermek için tasarlandı. Çıktığında satılamıyor ve gönderilemiyordu.
+- Değer tokena nasıl ulaşır: Bugün tokena ulaşan bir şey bulamadık.
+- Ana risk: Kasaları birçok başka projeye bağlıdır. Birindeki hata kayba yol açabilir.
+
+### [Safe](https://safe.global) (SAFE)
+
+- Benzediği yapı: Ortak cüzdan. BariaSAFE bunun üzerinde çalışır
+- Sahibine ne sağlar: Proje için oy hakkı. İşlem denetimlerini desteklemek için stake edilebilir.
+- Değer tokena nasıl ulaşır: Stake edenler ödül kazanır; şimdilik bunu projenin kendi hazinesi öder.
+- Ana risk: Cüzdan ücretsizdir ve proje 2026 başında henüz kâr etmiyordu.
+
+## Bilgi işlem, veri ve bilim
+
+### [Render](https://rendernetwork.com) (RENDER)
+
+- Benzediği yapı: Grafik bilgisayarları pazarı
+- Sahibine ne sağlar: Bilgi işlem işlerini öder ve değişiklikler için oy hakkı verir.
+- Değer tokena nasıl ulaşır: Ödemede kullanılan tokenlar yok edilir. Bilgisayar sahipleri için yenileri üretilir.
+- Ana risk: Yok edilenden fazla token üretilirse her birinin değeri düşer.
+
+### [Akash](https://akash.network) (AKT)
+
+- Benzediği yapı: Bulut bilgisayarları pazarı
+- Sahibine ne sağlar: Ödül için stake edilebilir ve oy hakkı verir.
+- Değer tokena nasıl ulaşır: Kullanıcılar dolarla öder; bunun için AKT satın alınır ve yok edilir. Bir kısmı sonra yeni token olarak döner.
+- Ana risk: Dünyanın en büyük şirketlerinden bazılarıyla rekabet eder.
+
+### [The Graph](https://thegraph.com) (GRT)
+
+- Benzediği yapı: Blokzincir verisi için arama dizini
+- Sahibine ne sağlar: Ücret ve ödüllerden pay almak için veri sağlayıcılara devredilebilir.
+- Değer tokena nasıl ulaşır: Uygulamalar veri için öder ve bu ücretlerin %1’i yok edilir.
+- Ana risk: Her yıl ödül olarak yeni token üretilir. Kullanım bunu dengeleyecek kadar artmayabilir.
+
+### [Bio Protocol](https://www.bio.xyz) (BIO)
+
+- Benzediği yapı: Bilim için ortak finansman
+- Sahibine ne sağlar: Oy hakkı ve araştırma gruplarını destekleyip erken finansmanlarına katılma yolu.
+- Değer tokena nasıl ulaşır: Değeri, başarılı olan ve para kazanan araştırmalara dayanır.
+- Ana risk: Tıbbi araştırma yavaştır ve sık sık başarısız olur. Buradaki en riskli projelerden biridir.
+
+## Lütfen oku
+
+Burada yer almak ortaklık veya tavsiye anlamına gelmez. BariaSAFE bu tokenların bazılarını tutuyor, yani tarafsız değiliz. Bu sayfa bilgi verir, yatırım tavsiyesi değildir.
+
+Kaynaklar: [DefiLlama](https://defillama.com), [CoinGecko](https://www.coingecko.com), [The Block on Aero](https://theblock.co/news/defi/2026-10-21-aerodrome-velodrome-merge-aero-421514), [Akash](https://akash.network/roadmap/aep-76/), [Render](https://know.rendernetwork.com/basics/burn-mint-equilibrium), [The Graph](https://thegraph.com/docs/en/tokenomics), [Safe Foundation](https://safefoundation.org/blog/safe-launches-safenet-beta), [YO](https://docs.yo.xyz/user-guides/usdyo-token), [Curve](https://news.curve.finance/crv-emission-rate-gets-a-cut-as-programmed/), [Blockworks on Ondo](https://blockworks.com/token-transparency/filing/ondo)

@@ -55,17 +55,6 @@
     "api": "https://base.easscan.org",
     "view": "https://base.easscan.org/address/0x37Dd1341c168Cf89d640331fDb527E67478A678d"
   },
-  "protocols": [
-    { "name": "Safe", "url": "https://safe.global", "logo": "safe.svg" },
-    { "name": "Base", "url": "https://base.org", "logo": "base.svg" },
-    { "name": "Arbitrum", "url": "https://arbitrum.io", "logo": "arbitrum.svg" },
-    { "name": "Aerodrome", "url": "https://aerodrome.finance", "logo": "AERO.svg" },
-    { "name": "CoW Swap", "url": "https://cow.fi", "logo": "cowswap.svg" },
-    { "name": "Uniswap", "url": "https://uniswap.org", "logo": "UNI.svg" },
-    { "name": "YO", "url": "https://yo.xyz", "logo": "YO.png" },
-    { "name": "Aave", "url": "https://aave.com", "logo": "AAVE.svg" },
-    { "name": "Morpho", "url": "https://morpho.org", "logo": "MORPHO.png" }
-  ],
   "links": [
     { "name": "X", "url": "https://x.com/bparlan", "icon": "x" },
     { "name": "Telegram", "url": "https://t.me/bariadao", "icon": "telegram" },

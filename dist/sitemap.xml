@@ -49,6 +49,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/calculator/"/>
   </url>
   <url>
+    <loc>https://baria.bparlan.com/projects/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/tr/projects/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/"/>
+  </url>
+  <url>
+    <loc>https://baria.bparlan.com/el/projects/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/projects/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://baria.bparlan.com/tr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://baria.bparlan.com/el/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baria.bparlan.com/projects/"/>
+  </url>
+  <url>
     <loc>https://baria.bparlan.com/rebalancer/</loc>
     <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://baria.bparlan.com/rebalancer/"/>

@@ -51,19 +51,32 @@ What you sign: "I support BariaDAO: agents execute, humans decide. This signatur
 
 [See all on EAS](https://base.easscan.org/address/0x37Dd1341c168Cf89d640331fDb527E67478A678d)
 
-## Protocols we use
+## We use and support
 
-Networks and protocols the treasury runs on, trades through or holds. Listing them does not imply a partnership.
+Networks and projects the treasury uses or holds, or that we follow for the long term. Choose one to read what it does. Listing them does not imply a partnership.
 
-- [Safe](https://safe.global)
-- [Base](https://base.org)
-- [Arbitrum](https://arbitrum.io)
-- [Aerodrome](https://aerodrome.finance)
-- [CoW Swap](https://cow.fi)
-- [Uniswap](https://uniswap.org)
-- [YO](https://yo.xyz)
-- [Aave](https://aave.com)
-- [Morpho](https://morpho.org)
+- [Bitcoin](https://bitcoin.org): Digital gold
+- [Zcash](https://z.cash): Private digital money
+- [USDC](https://www.circle.com/usdc): Digital dollars
+- [Ethereum](https://ethereum.org): A settlement network
+- [Solana](https://solana.com): A fast settlement network
+- [NEAR](https://near.org): A network for trades between blockchains
+- [Base](https://base.org): A low-cost network built on Ethereum
+- [Arbitrum](https://arbitrum.io): A low-cost network built on Ethereum
+- [Chainlink](https://chain.link): A data provider for markets
+- [Uniswap](https://uniswap.org): An exchange
+- [Aave](https://aave.com): A bank for loans
+- [Morpho](https://morpho.org): Lending infrastructure
+- [Ondo](https://ondo.finance): Bonds and shares on blockchains
+- [Aerodrome](https://aerodrome.finance): The main exchange on Base
+- [Curve](https://curve.finance): An exchange for assets with similar prices
+- [CoW Swap](https://cow.fi): An exchange that searches for the best trade
+- [YO](https://yo.xyz): A service that looks for good yields
+- [Safe](https://safe.global): A shared wallet. BariaSAFE runs on it
+- [Render](https://rendernetwork.com): A marketplace for graphics computers
+- [Akash](https://akash.network): A marketplace for cloud computers
+- [The Graph](https://thegraph.com): A search index for blockchain data
+- [Bio Protocol](https://www.bio.xyz): Shared funding for science
 
 ## Roadmap
 

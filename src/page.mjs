@@ -117,7 +117,7 @@ ${body}
 // One study for each roadmap item, in the same order in every language.
 const ROADMAP = ["needles", "ridges", "seeds", "pendulum", "voices", "realm"];
 
-export function renderPage({ lang, t, site, history, brands, icons, version }) {
+export function renderPage({ lang, t, site, history, brands, glossary, icons, version }) {
   const [snapshotDate, snapshotValue] = history.at(-1);
   const snapshot = t.safe.snapshot.replace("{date}", longDate(lang, snapshotDate));
   const { safe, support } = site;
@@ -201,10 +201,12 @@ export function renderPage({ lang, t, site, history, brands, icons, version }) {
       <h2>${esc(t.protocols.title)}</h2>
       <p>${esc(t.protocols.body)}</p>
       <ul class="logos">
-${site.protocols
-  .map((p) => `        <li><a href="${p.url}" ${ext}>${logo(root, p.logo, 44)}<span>${esc(p.name)}</span></a></li>`)
+${glossary.groups
+  .flatMap((group) => group.projects)
+  .map((key) => `        <li><a href="./projects/#${key}">${logo(root, glossary.projects[key].logo, 40, glossary.projects[key].dark)}<span>${esc(glossary.projects[key].name)}</span></a></li>`)
   .join("\n")}
       </ul>
+      <p class="actions"><a class="button" href="./projects/">${esc(t.protocols.button)}</a></p>
     </section>
 
     <section class="box wide">

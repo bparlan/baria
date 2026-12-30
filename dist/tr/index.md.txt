@@ -51,19 +51,32 @@ Desteğini göstermek için cüzdanınla imza at. Ücretsizdir: gas ücreti ve i
 
 [Tümünü EAS’te gör](https://base.easscan.org/address/0x37Dd1341c168Cf89d640331fDb527E67478A678d)
 
-## Kullandığımız protokoller
+## Kullandıklarımız ve desteklediklerimiz
 
-Hazinenin üzerinde çalıştığı, işlem yaptığı veya varlığını tuttuğu ağlar ve protokoller. Burada yer almaları ortaklık anlamına gelmez.
+Hazinenin kullandığı veya tuttuğu, ya da uzun vadede izlediğimiz ağlar ve projeler. Ne yaptığını okumak için birini seç. Burada yer almaları ortaklık anlamına gelmez.
 
-- [Safe](https://safe.global)
-- [Base](https://base.org)
-- [Arbitrum](https://arbitrum.io)
-- [Aerodrome](https://aerodrome.finance)
-- [CoW Swap](https://cow.fi)
-- [Uniswap](https://uniswap.org)
-- [YO](https://yo.xyz)
-- [Aave](https://aave.com)
-- [Morpho](https://morpho.org)
+- [Bitcoin](https://bitcoin.org): Dijital altın
+- [Zcash](https://z.cash): Gizli dijital para
+- [USDC](https://www.circle.com/usdc): Dijital dolar
+- [Ethereum](https://ethereum.org): Takas ve mutabakat ağı
+- [Solana](https://solana.com): Hızlı bir işlem ağı
+- [NEAR](https://near.org): Blokzincirler arası işlem ağı
+- [Base](https://base.org): Ethereum üzerine kurulu düşük maliyetli ağ
+- [Arbitrum](https://arbitrum.io): Ethereum üzerine kurulu düşük maliyetli ağ
+- [Chainlink](https://chain.link): Piyasalar için veri sağlayıcısı
+- [Uniswap](https://uniswap.org): Borsa
+- [Aave](https://aave.com): Kredi bankası
+- [Morpho](https://morpho.org): Kredi altyapısı
+- [Ondo](https://ondo.finance): Blokzincirde tahvil ve hisse
+- [Aerodrome](https://aerodrome.finance): Base’deki ana borsa
+- [Curve](https://curve.finance): Fiyatı birbirine yakın varlıkların borsası
+- [CoW Swap](https://cow.fi): En iyi işlemi arayan borsa
+- [YO](https://yo.xyz): İyi getiri arayan bir hizmet
+- [Safe](https://safe.global): Ortak cüzdan. BariaSAFE bunun üzerinde çalışır
+- [Render](https://rendernetwork.com): Grafik bilgisayarları pazarı
+- [Akash](https://akash.network): Bulut bilgisayarları pazarı
+- [The Graph](https://thegraph.com): Blokzincir verisi için arama dizini
+- [Bio Protocol](https://www.bio.xyz): Bilim için ortak finansman
 
 ## Yol haritası
 

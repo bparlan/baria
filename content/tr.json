@@ -71,8 +71,9 @@
     "snapshot": "Kasa değeri {date} tarihine aittir."
   },
   "protocols": {
-    "title": "Kullandığımız protokoller",
-    "body": "Hazinenin üzerinde çalıştığı, işlem yaptığı veya varlığını tuttuğu ağlar ve protokoller. Burada yer almaları ortaklık anlamına gelmez."
+    "title": "Kullandıklarımız ve desteklediklerimiz",
+    "body": "Hazinenin kullandığı veya tuttuğu, ya da uzun vadede izlediğimiz ağlar ve projeler. Ne yaptığını okumak için birini seç. Burada yer almaları ortaklık anlamına gelmez.",
+    "button": "Tüm projelerin açıklaması"
   },
   "calculator": {
     "title": "Own the Rails: Kripto Altyapı Hesaplayıcısı | BariaDAO",
@@ -348,6 +349,123 @@
     "tokensBody": "Dengeleme, sahip olduğun token sayısını değiştirir. Burada her miktar yalnızca tutmayla karşılaştırılır.",
     "tokens": "Token",
     "part": "Bugünkü pay"
+  },
+  "projects": {
+    "title": "Kullandığımız ve Desteklediğimiz Projeler | BariaDAO",
+    "description": "BariaDAO portföyündeki her proje ne yapar, tutmak sana ne sağlar, değer tokena nasıl ulaşır ve ne ters gidebilir.",
+    "h1": "Projeler",
+    "subtitle": "Ne yaparlar ve tutmak sana ne sağlar",
+    "intro": "Bunlar BariaDAO’nun kullandığı, tuttuğu veya uzun vadede izlediği projeler. Karşılaştırabilmen için her biri aynı şekilde anlatılıyor.",
+    "note": "Burada yer almak ortaklık veya tavsiye anlamına gelmez. BariaSAFE bu tokenların bazılarını tutuyor, yani tarafsız değiliz. Bu sayfa bilgi verir, yatırım tavsiyesi değildir.",
+    "groups": {
+      "money": "Para",
+      "networks": "Ağlar",
+      "finance": "Finans",
+      "computing": "Bilgi işlem, veri ve bilim"
+    },
+    "noData": "veri yok",
+    "company": "Şirketin geliri",
+    "migrating": "yeni tokena geçiyor",
+    "noToken": "tokenı yok",
+    "dataNote": "Gelirler son 12 aya aittir. “Veri yok”, kaynaklarımızda sayı olmadığı anlamına gelir; sıfır demek değildir.",
+    "info": {
+      "zcash": {
+        "role": "Gizli dijital para",
+        "owns": "Yalnızca coin. Tutarı ve adresleri gizleyerek gönderebilirsin. Geliri yoktur.",
+        "route": "Geliri yoktur. Bitcoin gibi en fazla 21 milyon adet olabilir. Değeri, insanların gizli para istemesine dayanır.",
+        "risk": "Gizli coinlere karşı kurallar, alıp satmayı zorlaştırabilir."
+      },
+      "usdc": {
+        "role": "Dijital dolar",
+        "owns": "Bir dolar değerinde kalmak için yapılmış bir coin. Karşılığındaki rezervleri Circle şirketi tutar.",
+        "route": "Büyümesi amaçlanmaz. Rezervlerin faizini Circle kazanır, tutanlar kazanmaz.",
+        "risk": "Tek bir şirkete ve onun bankalarına bağlıdır. Mart 2023’te kısa süre bir doların altına düştü."
+      },
+      "solana": {
+        "role": "Hızlı bir işlem ağı",
+        "owns": "Ağ ücretlerini öder ve ödül için stake edilebilir.",
+        "route": "Kullanıcılar ücretleri SOL ile öder ve bir kısmı yok edilir. Stake edenler, çoğu yeni tokenlardan gelen ödüller kazanır.",
+        "risk": "Kullanımının büyük kısmı kısa vadeli alım satımdır ve hızla kaybolabilir. Ağ geçmişte birkaç kez durdu."
+      },
+      "near": {
+        "role": "Blokzincirler arası işlem ağı",
+        "owns": "Ağ ücretlerini öder, ödül için stake edilebilir ve oy hakkı verir.",
+        "route": "Blokzincirler arası işlemlerin ücretleriyle NEAR satın alınır. Stake edenler yeni token kazanır.",
+        "risk": "Ağın kendisi az kazanır. Gelirin çoğu tek bir üründen gelir."
+      },
+      "base": {
+        "role": "Ethereum üzerine kurulu düşük maliyetli ağ",
+        "owns": "Tutulacak bir şey yok. Resmî bir Base tokenı bulamadık. Bu adla satılan coinlere dikkat et.",
+        "route": "Kullanıcılar ücretleri ETH ile öder. Gelirin çoğu, ağı işleten Coinbase şirketine gider.",
+        "risk": "Tek bir şirket işletir ve kurallarını değiştirebilir."
+      },
+      "arbitrum": {
+        "role": "Ethereum üzerine kurulu düşük maliyetli ağ",
+        "owns": "Ağın kuralları ve hazinesi için oy hakkı. Doğrudan ödeme yoktur.",
+        "route": "Ücretler ortak hazineye gider. Nasıl kullanılacağına token sahipleri oy verir.",
+        "risk": "Piyasaya hâlâ yeni token giriyor ve benzer ağlar fiyatla rekabet ediyor."
+      },
+      "ondo": {
+        "role": "Blokzincirde tahvil ve hisse",
+        "owns": "Projenin bir bölümünde oy hakkı. Şirket veya sunduğu fonlar üzerinde hak vermez.",
+        "route": "Bugün tokena ulaşan bir şey bulamadık. Token sahipleri bunu oylamayla değiştirebilir.",
+        "risk": "Token hiçbir şey kazanmazken iş büyüyebilir. Tokenların yaklaşık yarısı henüz piyasaya çıkmadı."
+      },
+      "aerodrome": {
+        "role": "Base’deki ana borsa",
+        "owns": "Kilitlenen tokenlar, hangi havuzların ödül alacağını oylar.",
+        "route": "İşlem ücretleri, tokenlarını kilitleyip oy verenlere gider.",
+        "risk": "Ödül olarak çok sayıda yeni token üretilir. Ekim 2026’da Velodrome ile birleşti ve yeni bir tokena geçmeye başladı; bu yüzden rakamlarını karşılaştırmak zor."
+      },
+      "curve": {
+        "role": "Fiyatı birbirine yakın varlıkların borsası",
+        "owns": "Kilitlenen tokenlar oy hakkı ve ücretlerden pay verir.",
+        "route": "İşlem ücretlerinin bir kısmı CRV kilitleyenlere ödenir.",
+        "risk": "Her yıl azalsa da hâlâ her gün yeni token üretiliyor. Daha yeni borsalar onunla rekabet ediyor."
+      },
+      "cowswap": {
+        "role": "En iyi işlemi arayan borsa",
+        "owns": "Projenin kuralları ve hazinesi için oy hakkı. Doğrudan ödeme yoktur.",
+        "route": "Proje geliriyle COW satın alabilir, ama yapıp yapmayacağına ve zamanına kendisi karar verir.",
+        "risk": "Alımlar garanti değildir ve başka hizmetler bu fikri kopyalayabilir."
+      },
+      "yo": {
+        "role": "İyi getiri arayan bir hizmet",
+        "owns": "Oy vermek için tasarlandı. Çıktığında satılamıyor ve gönderilemiyordu.",
+        "route": "Bugün tokena ulaşan bir şey bulamadık.",
+        "risk": "Kasaları birçok başka projeye bağlıdır. Birindeki hata kayba yol açabilir."
+      },
+      "safe": {
+        "role": "Ortak cüzdan. BariaSAFE bunun üzerinde çalışır",
+        "owns": "Proje için oy hakkı. İşlem denetimlerini desteklemek için stake edilebilir.",
+        "route": "Stake edenler ödül kazanır; şimdilik bunu projenin kendi hazinesi öder.",
+        "risk": "Cüzdan ücretsizdir ve proje 2026 başında henüz kâr etmiyordu."
+      },
+      "render": {
+        "role": "Grafik bilgisayarları pazarı",
+        "owns": "Bilgi işlem işlerini öder ve değişiklikler için oy hakkı verir.",
+        "route": "Ödemede kullanılan tokenlar yok edilir. Bilgisayar sahipleri için yenileri üretilir.",
+        "risk": "Yok edilenden fazla token üretilirse her birinin değeri düşer."
+      },
+      "akash": {
+        "role": "Bulut bilgisayarları pazarı",
+        "owns": "Ödül için stake edilebilir ve oy hakkı verir.",
+        "route": "Kullanıcılar dolarla öder; bunun için AKT satın alınır ve yok edilir. Bir kısmı sonra yeni token olarak döner.",
+        "risk": "Dünyanın en büyük şirketlerinden bazılarıyla rekabet eder."
+      },
+      "graph": {
+        "role": "Blokzincir verisi için arama dizini",
+        "owns": "Ücret ve ödüllerden pay almak için veri sağlayıcılara devredilebilir.",
+        "route": "Uygulamalar veri için öder ve bu ücretlerin %1’i yok edilir.",
+        "risk": "Her yıl ödül olarak yeni token üretilir. Kullanım bunu dengeleyecek kadar artmayabilir."
+      },
+      "bio": {
+        "role": "Bilim için ortak finansman",
+        "owns": "Oy hakkı ve araştırma gruplarını destekleyip erken finansmanlarına katılma yolu.",
+        "route": "Değeri, başarılı olan ve para kazanan araştırmalara dayanır.",
+        "risk": "Tıbbi araştırma yavaştır ve sık sık başarısız olur. Buradaki en riskli projelerden biridir."
+      }
+    }
   },
   "roadmap": {
     "title": "Yol haritası",

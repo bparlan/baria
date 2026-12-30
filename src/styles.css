@@ -66,7 +66,8 @@ ul { list-style: none; }
 
 .box {
   min-width: 0;
-  padding: clamp(20px, 5vw, 40px);
+  --pad: clamp(20px, 5vw, 40px);
+  padding: var(--pad);
   border: 1px solid #fff;
   background: var(--paper);
   color: var(--ink);
@@ -74,9 +75,11 @@ ul { list-style: none; }
   position: relative;
 }
 
-/* Edge light: on hover the border becomes a slit onto the moving colours behind the page. */
+/* Edge light: on hover the border becomes a slit onto the moving colours behind the page.
+   The script adds "glow" and takes it away only when the light has faded, so the colours never jump. */
 .box::before, .tool::before {
   content: "";
+  z-index: 1;
   position: absolute;
   inset: -1px;
   padding: 3px;
@@ -88,9 +91,10 @@ ul { list-style: none; }
   transition: opacity 0.5s;
 }
 @media (hover: hover) {
-  .box:not(.hero):hover::before, .tool:hover::before { opacity: 1; animation: rainbow 18s ease infinite; }
+  .glow:not(.hero):hover::before { opacity: 1; }
 }
-.tool:focus-visible::before { opacity: 1; animation: rainbow 18s ease infinite; }
+.tool.glow:focus-visible::before { opacity: 1; }
+.glow::before { animation: rainbow 18s ease infinite; }
 
 h2, h3, .slogan, .banner { font-family: var(--serif); font-style: italic; font-weight: 400; line-height: 1.2; }
 h2 { font-size: 30px; margin-bottom: 20px; text-wrap: balance; }
@@ -169,8 +173,9 @@ th:first-child, td:first-child { padding-left: 0; text-align: left; }
 .rows li > :first-child { min-width: 0; overflow-wrap: anywhere; }
 .rows li > :last-child:not(:first-child) { flex: none; }
 
-.logos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 24px; }
-.logos a { display: grid; justify-items: center; gap: 8px; padding: 16px 4px; font-size: 15px; font-weight: 500; text-decoration: none; }
+.logos { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 24px; }
+.logos li { width: 104px; }
+.logos a { display: grid; justify-items: center; gap: 8px; padding: 14px 2px; font-size: 14px; font-weight: 500; text-decoration: none; }
 .logos a:hover { text-decoration: underline; }
 
 .roadmap { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); }
@@ -192,12 +197,10 @@ th:first-child, td:first-child { padding-left: 0; text-align: left; }
 
 footer { padding: 16px 0; text-align: center; }
 .brand { font-size: 40px; line-height: 1; }
-/* A red bar strikes through the name. On hover the front copy wipes away and the bar is left behind the letters. */
+/* A red bar lies behind the name and slips away on hover. */
 .brand a { position: relative; display: inline-block; isolation: isolate; text-decoration: none; }
-.brand a::before, .brand a::after { content: ""; position: absolute; inset-inline: -0.14em; top: 0.56em; height: 0.15em; background: #ff2400; }
-.brand a::before { z-index: -1; }
-.brand a::after { z-index: 1; transform-origin: right; transition: transform 0.45s cubic-bezier(0.7, 0, 0.2, 1); }
-.brand a:hover::after, .brand a:focus-visible::after { transform: scaleX(0); }
+.brand a::before { content: ""; position: absolute; z-index: -1; inset-inline: -0.14em; top: 0.56em; height: 0.15em; background: #ff2400; transform-origin: right; transition: transform 0.45s cubic-bezier(0.7, 0, 0.2, 1); }
+.brand a:hover::before, .brand a:focus-visible::before { transform: scaleX(0); }
 .brand b { font-weight: 900; letter-spacing: -0.03em; }
 
 @media (max-width: 640px) {
@@ -208,8 +211,8 @@ footer { padding: 16px 0; text-align: center; }
   .columns, .roadmap { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .backdrop, .box:not(.hero):hover::before, .tool:hover::before, .tool:focus-visible::before { animation: none; }
-  .box::before, .tool::before, .back svg, .brand a::after, .questions summary::after, .questions details::details-content { transition: none; }
+  .backdrop, .glow::before { animation: none; }
+  .box::before, .tool::before, .back svg, .brand a::before, .questions summary::after, .questions details::details-content { transition: none; }
 }
 
 .calc-title h1 { margin: 28px 0 16px; font-size: clamp(34px, 8vw, 60px); font-weight: 900; line-height: 1.05; letter-spacing: -0.03em; }
@@ -264,7 +267,10 @@ section > p + table { margin-top: 20px; }
 .tool span { display: block; padding: 0 12px 16px; }
 .study { display: block; width: 100%; height: 190px; margin: 0 0 18px; }
 #safe .study { height: 280px; margin: 4px 0 16px; }
-.calc-title .study { height: 170px; margin: 20px 0 0; }
+/* In the roadmap the drawing fills the box up to its border. */
+.roadmap .box:has(> .study) { padding-top: 0; overflow: clip; }
+.roadmap .study { width: calc(100% + 2 * var(--pad)); height: 250px; margin: 0 calc(-1 * var(--pad)) 18px; mask-image: linear-gradient(#000 78%, transparent); }
+.calc-title .study { height: 200px; margin: 16px 0 0; }
 .study + h1 { margin-top: 8px; }
 .asset { display: inline-flex; align-items: center; gap: 8px; }
 img { flex: none; object-fit: contain; }
@@ -305,3 +311,5 @@ fieldset.weights { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; 
   .weights input { padding-inline: 6px; font-size: 16px; }
   .techniques { font-size: 15px; }
 }
+.project { scroll-margin-top: 20px; }
+.project:target { border-color: transparent; outline: 3px solid var(--ink); outline-offset: -3px; }

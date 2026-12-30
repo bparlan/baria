@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-30",
+  "facts": {
+    "zcash": {
+      "marketCap": 14912382861,
+      "supplyGrowth": 3.7,
+      "revenue": null,
+      "toHolders": null
+    },
+    "usdc": {
+      "marketCap": 69107156814,
+      "supplyGrowth": null,
+      "revenue": null,
+      "toHolders": null
+    },
+    "solana": {
+      "marketCap": 35455351617,
+      "supplyGrowth": 6,
+      "revenue": 22549081,
+      "toHolders": 22549081
+    },
+    "near": {
+      "marketCap": 3041393822,
+      "supplyGrowth": 2.5,
+      "revenue": 12687386,
+      "toHolders": 11859884
+    },
+    "base": {
+      "marketCap": null,
+      "supplyGrowth": null,
+      "revenue": 47543283,
+      "toHolders": null
+    },
+    "arbitrum": {
+      "marketCap": 680464807,
+      "supplyGrowth": 25.9,
+      "revenue": 5987063,
+      "toHolders": null
+    },
+    "ondo": {
+      "marketCap": 708371965,
+      "supplyGrowth": 54,
+      "revenue": 96933,
+      "toHolders": 0
+    },
+    "aerodrome": {
+      "marketCap": null,
+      "supplyGrowth": null,
+      "revenue": 82030529,
+      "toHolders": 81581429
+    },
+    "curve": {
+      "marketCap": 206952612,
+      "supplyGrowth": 9.6,
+      "revenue": 21694395,
+      "toHolders": 21186653
+    },
+    "cowswap": {
+      "marketCap": 65653812,
+      "supplyGrowth": 4.5,
+      "revenue": null,
+      "toHolders": null
+    },
+    "yo": {
+      "marketCap": null,
+      "supplyGrowth": null,
+      "revenue": null,
+      "toHolders": null
+    },
+    "safe": {
+      "marketCap": 43187807,
+      "supplyGrowth": 18.5,
+      "revenue": 1510972,
+      "toHolders": 0
+    },
+    "render": {
+      "marketCap": 545406309,
+      "supplyGrowth": 7.1,
+      "revenue": 3274814,
+      "toHolders": 3111097
+    },
+    "akash": {
+      "marketCap": 106110035,
+      "supplyGrowth": 5.6,
+      "revenue": null,
+      "toHolders": null
+    },
+    "graph": {
+      "marketCap": 144636556,
+      "supplyGrowth": 4.3,
+      "revenue": null,
+      "toHolders": null
+    },
+    "bio": {
+      "marketCap": 26412032,
+      "supplyGrowth": 21.1,
+      "revenue": null,
+      "toHolders": null
+    }
+  }
+}

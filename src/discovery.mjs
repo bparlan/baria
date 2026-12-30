@@ -1,4 +1,5 @@
 import { SLICES } from "./model.js";
+import { projectParts } from "./projects-page.mjs";
 import { daysIn, everyStart, replay, TECHNIQUES, withoutOne } from "./rebalance.js";
 
 // Files for search engines and AI assistants, made from the same content as the page.
@@ -8,7 +9,7 @@ export const textAddress = (lang, slug = "") => `${lang.path}${slug}index.md.txt
 const list = (items) => items.map((i) => `- ${i}`).join("\n");
 const usd = (n) => `$${n.toFixed(2)}`;
 
-export function pageText({ lang, t, site, history }) {
+export function pageText({ lang, t, site, history, glossary }) {
   const { safe, support } = site;
   const [date, value] = history.at(-1);
   const signers = safe.signers.map((s) => `${s.name ? `[${s.name}](https://x.com/${s.x}) ` : ""}[…${s.address.slice(-4)}](${safe.explorer}/address/${s.address})`);
@@ -36,7 +37,7 @@ export function pageText({ lang, t, site, history }) {
     `[${t.support.view}](${support.view})`,
     `## ${t.protocols.title}`,
     t.protocols.body,
-    list(site.protocols.map((p) => `[${p.name}](${p.url})`)),
+    list(glossary.groups.flatMap((group) => group.projects).map((key) => `[${glossary.projects[key].name}](${glossary.projects[key].url}): ${(t.projects.info[key] ?? t.calculator.info[key]).role}`)),
     `## ${t.roadmap.title}`,
     t.roadmap.body,
     list(t.roadmap.items.map((i) => `${i.title}: ${i.body}`)),
@@ -145,6 +146,27 @@ export function rebalancerText({ lang, t, site, rebalancer, history5y }) {
   ].join("\n\n") + "\n";
 }
 
+export function projectsText({ lang, t, site, glossary, glossaryFacts, facts }) {
+  const g = t.projects;
+  const l = t.calculator.labels;
+  return [
+    `# ${g.title}`,
+    `Source: ${site.url}/${lang.path}projects/`,
+    `> ${g.description}`,
+    g.intro,
+    ...glossary.groups.flatMap((group) => [
+      `## ${g.groups[group.key]}`,
+      ...group.projects.flatMap((key) => {
+        const { p, info } = projectParts({ key, t, glossary, glossaryFacts, facts });
+        return [`### [${p.name}](${p.url})${p.symbol ? ` (${p.symbol})` : ""}`, list([`${l.role}: ${info.role}`, `${l.owns}: ${info.owns}`, `${l.route}: ${info.route}`, `${t.calculator.risk}: ${info.risk}`])];
+      }),
+    ]),
+    `## ${t.calculator.noteTitle}`,
+    g.note,
+    `${t.calculator.sources}: ${glossary.sources.map((s) => `[${s.name}](${s.url})`).join(", ")}`,
+  ].join("\n\n") + "\n";
+}
+
 export function llmsText({ site, texts, history }) {
   const t = texts.en;
   const [date, value] = history.at(-1);
@@ -157,7 +179,7 @@ export function llmsText({ site, texts, history }) {
       "Token: none. Deposits: not accepted",
       "Status: early. Roadmap items are not available yet",
     ]),
-    `## Pages\n\n${list(site.languages.flatMap((l) => [`[${texts[l.code].title}](${site.url}/${textAddress(l)}): ${l.name}`, `[${texts[l.code].calculator.title}](${site.url}/${textAddress(l, "calculator/")}): ${l.name}`, `[${texts[l.code].rebalancer.title}](${site.url}/${textAddress(l, "rebalancer/")}): ${l.name}`]))}`,
+    `## Pages\n\n${list(site.languages.flatMap((l) => [`[${texts[l.code].title}](${site.url}/${textAddress(l)}): ${l.name}`, `[${texts[l.code].calculator.title}](${site.url}/${textAddress(l, "calculator/")}): ${l.name}`, `[${texts[l.code].projects.title}](${site.url}/${textAddress(l, "projects/")}): ${l.name}`, `[${texts[l.code].rebalancer.title}](${site.url}/${textAddress(l, "rebalancer/")}): ${l.name}`]))}`,
     `## Links\n\n${list(site.links.map((l) => `[${l.name}](${l.url})`))}`,
   ].join("\n\n") + "\n";
 }
