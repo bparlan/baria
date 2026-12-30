@@ -1,6 +1,6 @@
 // Browser logic: reads the public state of BariaSAFE. The support signature lives in support.js.
-import { drawChart } from "./chart.js?v=28f830a0";
-import { startSupport } from "./support.js?v=28f830a0";
+import { drawChart } from "./chart.js?v=8ee4b2ed";
+import { startSupport } from "./support.js?v=8ee4b2ed";
 
 const { lang, safe, support, history, t } = JSON.parse(document.getElementById("page-data").textContent);
 const $ = (id) => document.getElementById(id);

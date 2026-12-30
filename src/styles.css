@@ -169,7 +169,12 @@ th:first-child, td:first-child { padding-left: 0; text-align: left; }
 
 footer { padding: 16px 0; text-align: center; }
 .brand { font-size: 40px; line-height: 1; }
-.brand a { text-decoration: none; }
+/* A red bar strikes through the name. On hover the front copy wipes away and the bar is left behind the letters. */
+.brand a { position: relative; display: inline-block; isolation: isolate; text-decoration: none; }
+.brand a::before, .brand a::after { content: ""; position: absolute; inset-inline: -0.14em; top: 0.56em; height: 0.15em; background: #ff2400; }
+.brand a::before { z-index: -1; }
+.brand a::after { z-index: 1; transform-origin: right; transition: transform 0.45s cubic-bezier(0.7, 0, 0.2, 1); }
+.brand a:hover::after, .brand a:focus-visible::after { transform: scaleX(0); }
 .brand b { font-weight: 900; letter-spacing: -0.03em; }
 
 @media (max-width: 640px) {
@@ -181,7 +186,7 @@ footer { padding: 16px 0; text-align: center; }
 }
 @media (prefers-reduced-motion: reduce) {
   .backdrop { animation: none; }
-  .box, .back svg { transition: none; }
+  .box, .back svg, .brand a::after { transition: none; }
 }
 
 .calc-title h1 { margin: 28px 0 16px; font-size: clamp(34px, 8vw, 60px); font-weight: 900; line-height: 1.05; letter-spacing: -0.03em; }
