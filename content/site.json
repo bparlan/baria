@@ -1,5 +1,6 @@
 {
   "url": "https://baria.bparlan.com",
+  "newsletter": "https://lists.bparlan.com/subscription/form#bariadao",
   "languages": [
     { "code": "en", "locale": "en_GB", "label": "EN", "name": "English", "path": "" },
     { "code": "tr", "locale": "tr_TR", "label": "TR", "name": "Türkçe", "path": "tr/" },

@@ -101,12 +101,17 @@ test("a view follows its rule: size and age, or money that keeps reaching holder
   assert.deepEqual(check("lab", 2026, 100, null), ["frontier"]);
 });
 
-test("the newsletter form is not connected: no address can leave the page", () => {
+test("newsletter sign-up is one plain link in every language, and the page has no email field", () => {
   for (const lang of site.languages) {
-    const form = read(`dist/${lang.path}index.html`).match(/<form id="newsletter-form">.*?<\/form>/s)[0];
-    assert.doesNotMatch(form, / (action|name)=/); // Without a name, a browser never sends the field, even without scripts
+    const html = read(`dist/${lang.path}index.html`);
+    const section = html.match(/<section[^>]* id="newsletter">.*?<\/section>/s)[0];
+    const links = section.match(/<a [^>]*>/g);
+    assert.equal(links.length, 1);
+    assert.ok(links[0].includes('href="https://lists.bparlan.com/subscription/form#bariadao"'));
+    assert.doesNotMatch(links[0], /target=/); // Opens in the same tab
+    assert.doesNotMatch(section, /<(form|input|script|iframe)/);
+    assert.doesNotMatch(html, /type="email"/);
   }
-  assert.doesNotMatch(read("src/newsletter.js"), /fetch|XMLHttpRequest|sendBeacon|localStorage/);
 });
 
 test("every signer links to the explorer, and one without a profile has no other detail", () => {

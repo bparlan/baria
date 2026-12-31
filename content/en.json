@@ -650,10 +650,8 @@
   "newsletter": {
     "title": "Letters from Baria",
     "body": "News about the treasury, new tools and what we learn on the way.",
-    "label": "Your email address",
-    "placeholder": "you@example.com",
     "button": "Sign up",
-    "soon": "Sign-up opens soon. Your address was not sent or saved."
+    "note": "One letter a month, no ads. You confirm by email first and can leave at any time. Sent by Barış Parlan with listmonk and delivered by Resend."
   },
   "join": {
     "title": "Join Baria",

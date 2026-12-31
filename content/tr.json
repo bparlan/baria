@@ -650,10 +650,8 @@
   "newsletter": {
     "title": "Baria’dan mektuplar",
     "body": "Hazineden haberler, yeni araçlar ve yolda öğrendiklerimiz.",
-    "label": "E-posta adresin",
-    "placeholder": "sen@example.com",
     "button": "Kaydol",
-    "soon": "Kayıt yakında açılıyor. Adresin gönderilmedi ve kaydedilmedi."
+    "note": "Ayda bir mektup, reklam yok. Önce e-posta ile onaylarsın, istediğin zaman ayrılırsın. Barış Parlan listmonk ile gönderir, Resend ulaştırır. Kayıt sayfası ve onay e-postası İngilizcedir."
   },
   "join": {
     "title": "Baria’ya katıl",

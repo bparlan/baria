@@ -2,7 +2,6 @@
 import { drawChart } from "./chart.js";
 import { brandImage } from "./brand.js";
 import { startStudies } from "./visuals.js";
-import { startNewsletter } from "./newsletter.js";
 import { startSupport } from "./support.js";
 import { startWall } from "./wall.js";
 
@@ -176,6 +175,5 @@ loadRecent().catch((error) => {
   console.error("Safe history:", error);
   $("safe-recent").replaceChildren(row(link(t.history, safe.app)));
 });
-startNewsletter({ t: t.newsletter });
 startSupport({ support, t: t.support, lang });
 startWall();

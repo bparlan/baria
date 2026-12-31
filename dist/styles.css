@@ -353,19 +353,8 @@ html { scroll-behavior: smooth; }
 
 .newsletter { padding-top: 0; }
 .newsletter .study { width: calc(100% + 2 * var(--pad)); height: 260px; margin: 0 calc(-1 * var(--pad)) 10px; mask-image: linear-gradient(#000 72%, transparent); }
-.newsletter form { max-width: 520px; margin: 28px auto 0; text-align: left; }
-.newsletter label { font-size: 14px; font-weight: 500; }
-.line { display: flex; margin-top: 6px; border: var(--line); }
-.line input { flex: 1; min-width: 0; min-height: 56px; padding: 8px 18px; border: 0; border-radius: 0; background: transparent; color: inherit; font: 200 20px var(--sans); }
-.line input::placeholder { color: inherit; opacity: 0.55; }
-.line input:focus-visible { outline: 0; }
-.line:has(input:focus-visible) { outline: 2px solid currentColor; outline-offset: 3px; }
-.line button { flex: none; border-width: 0 0 0 1px; }
-.newsletter .note { min-height: 1.4em; }
 @media (max-width: 480px) {
   .newsletter .study { height: 200px; }
-  .line { flex-direction: column; }
-  .line button { min-height: 52px; border-width: 1px 0 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

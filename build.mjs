@@ -30,7 +30,7 @@ const svgs = (dir) =>
   );
 const brands = json("content/brands.json");
 const icons = svgs("src/icons/");
-const scripts = ["app.js", "brand.js", "calculator.js", "chart.js", "eas.js", "model.js", "newsletter.js", "projects.js", "rebalance.js", "rebalancer.js", "support.js", "top.js", "visuals.js", "wall.js"];
+const scripts = ["app.js", "brand.js", "calculator.js", "chart.js", "eas.js", "model.js", "projects.js", "rebalance.js", "rebalancer.js", "support.js", "top.js", "visuals.js", "wall.js"];
 // Changes whenever the script or styles change, so caches never serve an old copy.
 const version = createHash("sha256").update([...scripts, "styles.css"].map((f) => text(`src/${f}`)).join("")).digest("hex").slice(0, 8);
 

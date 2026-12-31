@@ -1,8 +1,8 @@
 // Browser logic for /calculator/. Nothing that is typed here leaves the page.
-import { drawChart } from "./chart.js?v=8096f5d6";
-import { startStudies } from "./visuals.js?v=8096f5d6";
-import { brandName } from "./brand.js?v=8096f5d6";
-import { simulate, SLICES } from "./model.js?v=8096f5d6";
+import { drawChart } from "./chart.js?v=458c999e";
+import { startStudies } from "./visuals.js?v=458c999e";
+import { brandName } from "./brand.js?v=458c999e";
+import { simulate, SLICES } from "./model.js?v=458c999e";
 
 const { lang, today, targetDate, cases, inflation, floor, compare, projects, root, brands, t } = JSON.parse(document.getElementById("page-data").textContent);
 const $ = (id) => document.getElementById(id);
